@@ -1,0 +1,77 @@
+{
+ "id": "B168",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "walled-villa-2",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   9,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   15,
+   12,
+   24,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   -6,
+   9,
+   0,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 27,
+  "edges": 41,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   24.0,
+   30.0,
+   12.0
+  ],
+  "volume_m3": 4536.0,
+  "genus": 0,
+  "layout_signature": "18457b327e44e44f4f5200c53aec387b132805aaf328694300ee308173919816",
+  "graph_components": 1,
+  "graph_wl": "02b4af92b97e43133f1e7d574110bd7b"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 97,
+  "facade": "brick",
+  "pitched": null,
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.75,
+  "wall_rgb": "ac8674",
+  "glass_rgb": "558485",
+  "roof_rgb": null,
+  "terrace_rgb": "848f95",
+  "frame": "light"
+ },
+ "views": 13
+}

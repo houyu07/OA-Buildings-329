@@ -1,0 +1,86 @@
+{
+ "id": "B136",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-dairy-works-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   6,
+   -6,
+   24,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   12,
+   -12,
+   24,
+   -6,
+   3,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   12,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   0,
+   0,
+   6,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 66,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   30.0,
+   13.0
+  ],
+  "volume_m3": 4572.0,
+  "genus": 0,
+  "layout_signature": "b735d79fdf8d4681f30170259325c9a97a6716b96483c7160e6f3c5def804b25",
+  "graph_components": 1,
+  "graph_wl": "581d7bb2c74cbb550165f073d687e52a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 105,
+  "facade": "clapboard",
+  "pitched": "slate",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.06,
+  "wall_rgb": "93a9a4",
+  "glass_rgb": "566c80",
+  "roof_rgb": "505965",
+  "terrace_rgb": "969185",
+  "frame": "graphite"
+ },
+ "views": 12
+}

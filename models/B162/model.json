@@ -1,0 +1,77 @@
+{
+ "id": "B162",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "court-mariners",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   22,
+   12,
+   "hip_y",
+   4
+  ],
+  [
+   12,
+   10,
+   32,
+   22,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   -14,
+   0,
+   0,
+   12,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   22,
+   -6,
+   32,
+   10,
+   6,
+   "hip_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 33,
+  "edges": 54,
+  "triangles": 66,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.130435,
+  "extent_m": [
+   46.0,
+   28.0,
+   16.0
+  ],
+  "volume_m3": 7810.0,
+  "genus": 0,
+  "layout_signature": "f916ebb29a2cd0dff7f9e947d66f06ffbff331bab4f343306b7286371e717347",
+  "graph_components": 1,
+  "graph_wl": "24c7a2713ac044c78a5a37a5c434cdac"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 127,
+  "facade": "cedar",
+  "pitched": "shingle",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.67,
+  "wall_rgb": "a0673f",
+  "glass_rgb": "516c73",
+  "roof_rgb": "546569",
+  "terrace_rgb": "90827a",
+  "frame": "bronze"
+ },
+ "views": 12
+}

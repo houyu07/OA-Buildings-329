@@ -1,0 +1,77 @@
+{
+ "id": "B159",
+ "split": "train",
+ "family": "multi_block",
+ "name": "gallery-towers",
+ "parts": [
+  [
+   0,
+   0,
+   38,
+   16,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   10,
+   16,
+   24,
+   "flat",
+   0
+  ],
+  [
+   28,
+   0,
+   38,
+   16,
+   30,
+   "flat",
+   0
+  ],
+  [
+   12,
+   16,
+   26,
+   28,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 40,
+  "triangles": 52,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.052632,
+  "extent_m": [
+   38.0,
+   28.0,
+   30.0
+  ],
+  "volume_m3": 12384.0,
+  "genus": 0,
+  "layout_signature": "716058331abfae06e704064c1abd0480bebedb818307deaa55d6a36352d8db31",
+  "graph_components": 1,
+  "graph_wl": "204bb3532e14b53929e9643c469be913"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 291,
+  "facade": "brick",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.88,
+  "wall_rgb": "aa6546",
+  "glass_rgb": "6b8ea2",
+  "roof_rgb": null,
+  "terrace_rgb": "908878",
+  "frame": "bronze"
+ },
+ "views": 13
+}

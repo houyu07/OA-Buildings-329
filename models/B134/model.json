@@ -1,0 +1,77 @@
+{
+ "id": "B134",
+ "split": "train",
+ "family": "multi_block",
+ "name": "delta-quay-6",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   30,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   15,
+   30,
+   "flat",
+   0
+  ],
+  [
+   30,
+   15,
+   42,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   18,
+   9,
+   30,
+   21,
+   27,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 29,
+  "edges": 44,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   30.0,
+   30.0
+  ],
+  "volume_m3": 18144.0,
+  "genus": 0,
+  "layout_signature": "ed538a63fcacc1b74eb3a4864b334829c601eb8135894d9d40a6bcde410505f9",
+  "graph_components": 1,
+  "graph_wl": "3a804673de203398d17b4fb0ddf11730"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 351,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.46,
+  "wall_rgb": "426170",
+  "glass_rgb": "6d8ca6",
+  "roof_rgb": null,
+  "terrace_rgb": "858f95",
+  "frame": "bronze"
+ },
+ "views": 13
+}

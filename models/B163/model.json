@@ -1,0 +1,77 @@
+{
+ "id": "B163",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "office-bars",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   8,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   8,
+   24,
+   16,
+   15,
+   "flat",
+   0
+  ],
+  [
+   0,
+   16,
+   18,
+   24,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   24,
+   12,
+   32,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 27,
+  "edges": 41,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   30.0,
+   32.0,
+   15.0
+  ],
+  "volume_m3": 6912.0,
+  "genus": 0,
+  "layout_signature": "2f8a2e2938340d2e7cace443d25bee5937b77e813b125377b84bb74cd8176502",
+  "graph_components": 1,
+  "graph_wl": "baf7bd087e66051f7747ee50a091fb8a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 174,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 2.79,
+  "wall_rgb": "c2b49e",
+  "glass_rgb": "4d6e79",
+  "roof_rgb": null,
+  "terrace_rgb": "97927d",
+  "frame": "graphite"
+ },
+ "views": 13
+}

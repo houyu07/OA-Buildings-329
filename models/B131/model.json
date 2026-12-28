@@ -1,0 +1,77 @@
+{
+ "id": "B131",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "annex-belvedere-house",
+ "parts": [
+  [
+   0,
+   0,
+   20,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   -6,
+   -5,
+   0,
+   5,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   10,
+   8,
+   18,
+   3,
+   "flat",
+   0
+  ],
+  [
+   12,
+   10,
+   20,
+   18,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 46,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.115385,
+  "extent_m": [
+   26.0,
+   23.0,
+   12.0
+  ],
+  "volume_m3": 2604.0,
+  "genus": 0,
+  "layout_signature": "09966425244248e1956ee80ca3a63d7db420d1b1586f1eab353dd1266862a183",
+  "graph_components": 1,
+  "graph_wl": "c0317e8c5209fa2b16f0784f7cc8a215"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 97,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.53,
+  "wall_rgb": "bd8b63",
+  "glass_rgb": "5f7e8d",
+  "roof_rgb": "92473a",
+  "terrace_rgb": "878684",
+  "frame": "light"
+ },
+ "views": 12
+}

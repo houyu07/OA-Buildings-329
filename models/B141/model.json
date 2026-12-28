@@ -1,0 +1,77 @@
+{
+ "id": "B141",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "annex-valley-studio",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   20,
+   9,
+   "hip_y",
+   4
+  ],
+  [
+   -10,
+   0,
+   0,
+   10,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -10,
+   -8,
+   6,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   12,
+   2,
+   18,
+   8,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 47,
+  "triangles": 56,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   28.0,
+   28.0,
+   13.0
+  ],
+  "volume_m3": 3636.0,
+  "genus": 0,
+  "layout_signature": "df5fd5c98fc8bd2ef8563e12b97b4d68b2046d49da5a361b51af42be47bfd3d7",
+  "graph_components": 1,
+  "graph_wl": "2b24fe846e1974caaa51d708e7ebfc7a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 80,
+  "facade": "cedar",
+  "pitched": "folded_metal",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.31,
+  "wall_rgb": "b98752",
+  "glass_rgb": "57777a",
+  "roof_rgb": "5d6467",
+  "terrace_rgb": "a9a99c",
+  "frame": "graphite"
+ },
+ "views": 13
+}

@@ -1,0 +1,86 @@
+{
+ "id": "B154",
+ "split": "train",
+ "family": "multi_block",
+ "name": "canal-yards-4",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   9,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   9,
+   12,
+   30,
+   21,
+   "flat",
+   0
+  ],
+  [
+   30,
+   9,
+   42,
+   30,
+   15,
+   "flat",
+   0
+  ],
+  [
+   12,
+   21,
+   30,
+   30,
+   12,
+   "flat",
+   0
+  ],
+  [
+   12,
+   -9,
+   30,
+   9,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 56,
+  "triangles": 80,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   39.0,
+   21.0
+  ],
+  "volume_m3": 18792.0,
+  "genus": 1,
+  "layout_signature": "a42fac5a02e49d95d0fe7ac97c8d13c8c468af77762c65e31380f1882761f647",
+  "graph_components": 1,
+  "graph_wl": "2bf1adca634281aa537035afaece83f3"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 513,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.56,
+  "wall_rgb": "426260",
+  "glass_rgb": "679495",
+  "roof_rgb": null,
+  "terrace_rgb": "b1a695",
+  "frame": "graphite"
+ },
+ "views": 12
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B138",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "forked-hall-3",
+ "parts": [
+  [
+   0,
+   9,
+   36,
+   18,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   9,
+   27,
+   9,
+   "flat",
+   0
+  ],
+  [
+   27,
+   0,
+   36,
+   27,
+   15,
+   "flat",
+   0
+  ],
+  [
+   9,
+   12,
+   27,
+   18,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 55,
+  "triangles": 78,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   27.0,
+   18.0
+  ],
+  "volume_m3": 8667.0,
+  "genus": 0,
+  "layout_signature": "7b590ac52e363a40e634875a9e9782e4587920ecc83d3f5da63dcad68caf2abd",
+  "graph_components": 1,
+  "graph_wl": "1ee46260941c4e305ae667b733659869"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 331,
+  "facade": "stucco",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.39,
+  "wall_rgb": "cea88e",
+  "glass_rgb": "507477",
+  "roof_rgb": null,
+  "terrace_rgb": "918b7b",
+  "frame": "graphite"
+ },
+ "views": 12
+}

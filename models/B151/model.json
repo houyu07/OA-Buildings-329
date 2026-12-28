@@ -1,0 +1,77 @@
+{
+ "id": "B151",
+ "split": "val",
+ "family": "simple_pitched",
+ "name": "annex-river-parsonage",
+ "parts": [
+  [
+   0,
+   0,
+   14,
+   26,
+   6,
+   "shed_x",
+   4
+  ],
+  [
+   14,
+   -6,
+   24,
+   10,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   6,
+   0,
+   14,
+   3,
+   "flat",
+   0
+  ],
+  [
+   10,
+   26,
+   24,
+   32,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 52,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   30.0,
+   38.0,
+   10.0
+  ],
+  "volume_m3": 4520.0,
+  "genus": 0,
+  "layout_signature": "63dc444d27a643f1aa14aa753c9741f8bdccb8d04cf8ca0c6c167ce4e4af170e",
+  "graph_components": 1,
+  "graph_wl": "16a4dec125c7f2ff82bdd970b8538de4"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 101,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.36,
+  "wall_rgb": "a77c6b",
+  "glass_rgb": "518181",
+  "roof_rgb": "506770",
+  "terrace_rgb": "aaaaa0",
+  "frame": "graphite"
+ },
+ "views": 12
+}

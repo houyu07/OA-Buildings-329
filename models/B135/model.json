@@ -1,0 +1,78 @@
+{
+ "id": "B135",
+ "split": "test",
+ "family": "interconnected",
+ "name": "gallery-fork-6",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   18,
+   30,
+   "flat",
+   0
+  ],
+  [
+   30,
+   0,
+   42,
+   18,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   6,
+   30,
+   12,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   0,
+   18,
+   27,
+   30,
+   9,
+   "gable_x",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 33,
+  "edges": 50,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   30.0,
+   30.0
+  ],
+  "volume_m3": 16038.0,
+  "genus": 0,
+  "layout_signature": "7ef06d47e3721e73b38813c1e2b176217152b3931e29181690eda99f3c06df19",
+  "graph_components": 3,
+  "graph_wl": "e3ee906a2d0c0439feba61bed01e7a8d"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 571,
+  "facade": "rainscreen",
+  "pitched": "shingle",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.36,
+  "wall_rgb": "92513e",
+  "glass_rgb": "6b8495",
+  "roof_rgb": "4f5b5c",
+  "terrace_rgb": "837e81",
+  "frame": "bronze"
+ },
+ "views": 12
+}

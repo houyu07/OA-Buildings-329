@@ -1,0 +1,97 @@
+{
+ "id": "B150",
+ "split": "train",
+ "family": "interconnected",
+ "name": "bridge-hotel",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   12,
+   "flat",
+   0,
+   9
+  ],
+  [
+   12,
+   0,
+   26,
+   14,
+   24,
+   "flat",
+   0,
+   21
+  ],
+  [
+   0,
+   14,
+   38,
+   22,
+   6,
+   "flat",
+   0
+  ],
+  [
+   26,
+   -6,
+   38,
+   0,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 42,
+  "edges": 64,
+  "triangles": 96,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   28.0,
+   30.0
+  ],
+  "volume_m3": 13104.0,
+  "genus": 2,
+  "layout_signature": "bc161401694bd77fe2ad84ff9615a66c90374fc9d8095ecdbeab786088b83631",
+  "graph_components": 2,
+  "graph_wl": "53f41bd6a3f5116976f645edd2bd3950"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 302,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.81,
+  "wall_rgb": "9d9ca5",
+  "glass_rgb": "546e78",
+  "roof_rgb": null,
+  "terrace_rgb": "94867d",
+  "frame": "light"
+ },
+ "views": 12
+}

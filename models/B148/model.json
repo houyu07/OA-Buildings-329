@@ -1,0 +1,77 @@
+{
+ "id": "B148",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "reading-court-6",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   9,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   9,
+   9,
+   24,
+   9,
+   "flat",
+   0
+  ],
+  [
+   21,
+   9,
+   30,
+   24,
+   15,
+   "flat",
+   0
+  ],
+  [
+   21,
+   24,
+   36,
+   30,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 43,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   30.0,
+   15.0
+  ],
+  "volume_m3": 7290.0,
+  "genus": 0,
+  "layout_signature": "a93edaaaddff4133d979fa16d453aa828628fba180708a30e6bbcafcaaf32838",
+  "graph_components": 1,
+  "graph_wl": "af303ce07bdf258b49668662260116b9"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 175,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.69,
+  "wall_rgb": "44515e",
+  "glass_rgb": "7b8da6",
+  "roof_rgb": null,
+  "terrace_rgb": "a09e94",
+  "frame": "light"
+ },
+ "views": 13
+}

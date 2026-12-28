@@ -1,0 +1,77 @@
+{
+ "id": "B139",
+ "split": "val",
+ "family": "multi_block",
+ "name": "block-and-hall-3",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   24,
+   27,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   42,
+   24,
+   12,
+   "gable_y",
+   6
+  ],
+  [
+   12,
+   -9,
+   24,
+   12,
+   15,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 43,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   33.0,
+   27.0
+  ],
+  "volume_m3": 18900.0,
+  "genus": 0,
+  "layout_signature": "b9393cd3a2039ec63099f11f66fb8633957db811c2d99aac696fa14e2c04816c",
+  "graph_components": 1,
+  "graph_wl": "ab2282f1acc86515cc90b1430fea3121"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 442,
+  "facade": "glass",
+  "pitched": "pantile",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.51,
+  "wall_rgb": "445b75",
+  "glass_rgb": "729bae",
+  "roof_rgb": "50646d",
+  "terrace_rgb": "848383",
+  "frame": "light"
+ },
+ "views": 12
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B147",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-estate-hiphall",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "hip_x",
+   4
+  ],
+  [
+   24,
+   -8,
+   34,
+   20,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   -10,
+   0,
+   0,
+   10,
+   15,
+   "pyramid",
+   4
+  ],
+  [
+   6,
+   -6,
+   18,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 63,
+  "triangles": 74,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.045455,
+  "extent_m": [
+   44.0,
+   28.0,
+   19.0
+  ],
+  "volume_m3": 7021.3333,
+  "genus": 0,
+  "layout_signature": "b5a42361bee9ca818871a24e2ad49824cc4da51fd792985cbad9429c90d2ad5b",
+  "graph_components": 1,
+  "graph_wl": "b7bd2445204b3aaf550717746cacb731"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 151,
+  "facade": "brick",
+  "pitched": "folded_metal",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.12,
+  "wall_rgb": "a05d59",
+  "glass_rgb": "7f9aa2",
+  "roof_rgb": "4b5d61",
+  "terrace_rgb": "b3a790",
+  "frame": "graphite"
+ },
+ "views": 12
+}

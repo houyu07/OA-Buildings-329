@@ -1,0 +1,86 @@
+{
+ "id": "B143",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "rail-court-4",
+ "parts": [
+  [
+   0,
+   0,
+   36,
+   9,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   9,
+   9,
+   21,
+   12,
+   "flat",
+   0
+  ],
+  [
+   15,
+   9,
+   21,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   27,
+   9,
+   36,
+   21,
+   12,
+   "flat",
+   0
+  ],
+  [
+   27,
+   9,
+   36,
+   15,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 56,
+  "triangles": 72,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   24.0,
+   18.0
+  ],
+  "volume_m3": 6912.0,
+  "genus": 0,
+  "layout_signature": "eef4f6d2c4e447f91a97b4ffc3a50975b47c6ad2e01efbcfa7546439739428c0",
+  "graph_components": 1,
+  "graph_wl": "313a0e6cbb5573067ec777b26896f768"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 297,
+  "facade": "rainscreen",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.38,
+  "wall_rgb": "c0895d",
+  "glass_rgb": "5d7288",
+  "roof_rgb": null,
+  "terrace_rgb": "b1a89a",
+  "frame": "light"
+ },
+ "views": 12
+}

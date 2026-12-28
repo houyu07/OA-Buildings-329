@@ -1,0 +1,86 @@
+{
+ "id": "B161",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "pyramid-reading-room",
+ "parts": [
+  [
+   0,
+   0,
+   16,
+   16,
+   9,
+   "pyramid",
+   5
+  ],
+  [
+   -6,
+   4,
+   0,
+   12,
+   3,
+   "flat",
+   0
+  ],
+  [
+   16,
+   4,
+   22,
+   12,
+   3,
+   "flat",
+   0
+  ],
+  [
+   4,
+   -6,
+   12,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   4,
+   16,
+   12,
+   22,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 41,
+  "edges": 64,
+  "triangles": 78,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   28.0,
+   28.0,
+   14.0
+  ],
+  "volume_m3": 3306.6667,
+  "genus": 0,
+  "layout_signature": "40c3565672e4a5ac2a563e53c4400c655a59b9ec6d001c68931e20378dae60e1",
+  "graph_components": 1,
+  "graph_wl": "7ec20e6f39d0b789a1dd04498c1252e9"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 63,
+  "facade": "cedar",
+  "pitched": "tile",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.99,
+  "wall_rgb": "a76a49",
+  "glass_rgb": "557176",
+  "roof_rgb": "57646f",
+  "terrace_rgb": "b6ac9b",
+  "frame": "bronze"
+ },
+ "views": 12
+}

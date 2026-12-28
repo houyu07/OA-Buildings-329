@@ -1,0 +1,88 @@
+{
+ "id": "B160",
+ "split": "train",
+ "family": "interconnected",
+ "name": "portals-4",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   18,
+   30,
+   "flat",
+   0
+  ],
+  [
+   30,
+   0,
+   42,
+   18,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   30,
+   6,
+   12,
+   "flat",
+   0,
+   9
+  ],
+  [
+   12,
+   12,
+   30,
+   18,
+   24,
+   "flat",
+   0,
+   21
+  ],
+  [
+   30,
+   18,
+   42,
+   30,
+   21,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 35,
+  "edges": 53,
+  "triangles": 74,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   30.0,
+   30.0
+  ],
+  "volume_m3": 15984.0,
+  "genus": 1,
+  "layout_signature": "7a209b0f15e65a71cee012f431c0351ef295df0a925c805c4d4a12671d82807b",
+  "graph_components": 1,
+  "graph_wl": "308f4e1bacde62d99d00ce4865d1c70d"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 545,
+  "facade": "stucco",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.42,
+  "wall_rgb": "c9a289",
+  "glass_rgb": "5d7782",
+  "roof_rgb": null,
+  "terrace_rgb": "999784",
+  "frame": "light"
+ },
+ "views": 12
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B166",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-gate-court-hip",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "hip_x",
+   4
+  ],
+  [
+   0,
+   -6,
+   6,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   18,
+   -6,
+   24,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -4,
+   -12,
+   28,
+   -6,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 55,
+  "triangles": 70,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 4080.0,
+  "genus": 1,
+  "layout_signature": "8f9acb60215646a87d8d1864e56c6a179a2b4ca2dcbf7c93282adc8976bf247f",
+  "graph_components": 1,
+  "graph_wl": "10810ac105e318bfeb68167029aacc1a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 103,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.11,
+  "wall_rgb": "9d5a58",
+  "glass_rgb": "7599a7",
+  "roof_rgb": "4e5e61",
+  "terrace_rgb": "b8a594",
+  "frame": "light"
+ },
+ "views": 12
+}

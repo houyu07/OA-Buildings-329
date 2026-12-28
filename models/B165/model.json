@@ -1,0 +1,88 @@
+{
+ "id": "B165",
+ "split": "train",
+ "family": "interconnected",
+ "name": "right-angle-link-5",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   18,
+   30,
+   "flat",
+   0
+  ],
+  [
+   24,
+   24,
+   42,
+   36,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   6,
+   36,
+   12,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   30,
+   12,
+   36,
+   24,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   0,
+   24,
+   24,
+   36,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   36.0,
+   30.0
+  ],
+  "volume_m3": 14904.0,
+  "genus": 0,
+  "layout_signature": "706a4a44633f2a10885fa6bc885d7f787662bb3ff38ccaa6f2ab0924acff08b8",
+  "graph_components": 3,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 427,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.96,
+  "wall_rgb": "bfa78e",
+  "glass_rgb": "657c89",
+  "roof_rgb": null,
+  "terrace_rgb": "b8a695",
+  "frame": "bronze"
+ },
+ "views": 12
+}

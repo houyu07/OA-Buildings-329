@@ -1,0 +1,77 @@
+{
+ "id": "B142",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "court-timber-exchange",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   12,
+   6,
+   "hip_x",
+   4
+  ],
+  [
+   8,
+   12,
+   24,
+   20,
+   9,
+   "gable_x",
+   3
+  ],
+  [
+   8,
+   20,
+   16,
+   32,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   24,
+   -8,
+   32,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 58,
+  "triangles": 72,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.075,
+  "extent_m": [
+   32.0,
+   40.0,
+   12.0
+  ],
+  "volume_m3": 5232.0,
+  "genus": 0,
+  "layout_signature": "a83ffc635a2f384eebd617f1c6766db9f95205307957b206deac778377baaff5",
+  "graph_components": 1,
+  "graph_wl": "a008fffeffb151e3c5600a08822cdfee"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 83,
+  "facade": "stucco",
+  "pitched": "seam",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.59,
+  "wall_rgb": "c3c4ac",
+  "glass_rgb": "667f97",
+  "roof_rgb": "415c62",
+  "terrace_rgb": "859194",
+  "frame": "bronze"
+ },
+ "views": 12
+}

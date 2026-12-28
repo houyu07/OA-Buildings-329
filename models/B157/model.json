@@ -1,0 +1,77 @@
+{
+ "id": "B157",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "court-harvest-yard",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   12,
+   9,
+   "hip_x",
+   4
+  ],
+  [
+   4,
+   -12,
+   12,
+   0,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   18,
+   -20,
+   26,
+   0,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   -8,
+   0,
+   0,
+   8,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 58,
+  "triangles": 70,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   32.0,
+   13.0
+  ],
+  "volume_m3": 5976.0,
+  "genus": 0,
+  "layout_signature": "027405a8eaf258764608b96c025dcadc7c32486e0b92a64e441fa5e205c3831c",
+  "graph_components": 1,
+  "graph_wl": "e969fceff57f8f9189b65a690f993c7a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 133,
+  "facade": "stucco",
+  "pitched": "seam",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 2.71,
+  "wall_rgb": "c09e80",
+  "glass_rgb": "52777e",
+  "roof_rgb": "7f493d",
+  "terrace_rgb": "7b7e76",
+  "frame": "bronze"
+ },
+ "views": 12
+}

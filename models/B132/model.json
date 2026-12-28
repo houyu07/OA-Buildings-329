@@ -1,0 +1,77 @@
+{
+ "id": "B132",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-chapel-hiphall",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   12,
+   -10,
+   20,
+   4,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   -8,
+   0,
+   0,
+   8,
+   12,
+   "pyramid",
+   4
+  ],
+  [
+   32,
+   0,
+   38,
+   8,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 29,
+  "edges": 50,
+  "triangles": 62,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.065217,
+  "extent_m": [
+   46.0,
+   18.0,
+   16.0
+  ],
+  "volume_m3": 3501.3333,
+  "genus": 0,
+  "layout_signature": "c696c5833a996587dda49a561372903d8b7508c9a10fd588f516b3b8cbe5231c",
+  "graph_components": 1,
+  "graph_wl": "ca1a05bd497fabd14c9b1f694863f5fd"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 83,
+  "facade": "brick",
+  "pitched": "pantile",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.53,
+  "wall_rgb": "ad6046",
+  "glass_rgb": "67899d",
+  "roof_rgb": "614343",
+  "terrace_rgb": "968c85",
+  "frame": "light"
+ },
+ "views": 13
+}

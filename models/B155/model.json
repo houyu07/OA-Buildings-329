@@ -1,0 +1,78 @@
+{
+ "id": "B155",
+ "split": "train",
+ "family": "interconnected",
+ "name": "colonnade-2",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   18,
+   30,
+   "flat",
+   0
+  ],
+  [
+   30,
+   0,
+   42,
+   18,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   30,
+   18,
+   24,
+   "flat",
+   0,
+   18
+  ],
+  [
+   0,
+   18,
+   42,
+   27,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 46,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   27.0,
+   30.0
+  ],
+  "volume_m3": 17658.0,
+  "genus": 1,
+  "layout_signature": "98423432f59363ced56fb31db1f6b8f0171462b8c0812075251bd56aa8278781",
+  "graph_components": 1,
+  "graph_wl": "3128bd38fcdd828e66eba448d06dbc8d"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 352,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.63,
+  "wall_rgb": "c7b49c",
+  "glass_rgb": "697a92",
+  "roof_rgb": null,
+  "terrace_rgb": "acafa6",
+  "frame": "bronze"
+ },
+ "views": 13
+}

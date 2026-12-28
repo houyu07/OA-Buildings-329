@@ -1,0 +1,77 @@
+{
+ "id": "B152",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-tower-yard-hipwings",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   24,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   18,
+   0,
+   28,
+   24,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   10,
+   0,
+   18,
+   8,
+   15,
+   "pyramid",
+   4
+  ],
+  [
+   10,
+   16,
+   18,
+   24,
+   9,
+   "gable_x",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 35,
+  "edges": 61,
+  "triangles": 76,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   28.0,
+   24.0,
+   19.0
+  ],
+  "volume_m3": 5217.3333,
+  "genus": 1,
+  "layout_signature": "fe447c3383286b1e41db4a50089e85fd4a067b5f09e817932db86974af1d42f0",
+  "graph_components": 1,
+  "graph_wl": "9eb3a018da3d02b66fa20efae840224c"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 143,
+  "facade": "clapboard",
+  "pitched": "slate",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 2.86,
+  "wall_rgb": "8baaa1",
+  "glass_rgb": "54687d",
+  "roof_rgb": "585d70",
+  "terrace_rgb": "7c8b91",
+  "frame": "graphite"
+ },
+ "views": 12
+}

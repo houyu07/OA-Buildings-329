@@ -1,0 +1,77 @@
+{
+ "id": "B144",
+ "split": "train",
+ "family": "multi_block",
+ "name": "atlas-house-4",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   30,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   27,
+   "flat",
+   0
+  ],
+  [
+   18,
+   18,
+   30,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   -9,
+   12,
+   0,
+   30,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 40,
+  "triangles": 50,
+  "min_edge_m": 9.0,
+  "min_edge_relative": 0.230769,
+  "extent_m": [
+   39.0,
+   30.0,
+   27.0
+  ],
+  "volume_m3": 15768.0,
+  "genus": 0,
+  "layout_signature": "0994f71a330db35c63b4424fd53b111a78a7ba92577edac06a40b67aac286083",
+  "graph_components": 1,
+  "graph_wl": "9df709fa659256fb5bff575ee3b54c2f"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 471,
+  "facade": "brick",
+  "pitched": null,
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.31,
+  "wall_rgb": "9f5852",
+  "glass_rgb": "7b9fa6",
+  "roof_rgb": null,
+  "terrace_rgb": "808a8e",
+  "frame": "graphite"
+ },
+ "views": 13
+}
