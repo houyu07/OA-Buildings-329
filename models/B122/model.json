@@ -1,0 +1,77 @@
+{
+ "id": "B122",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-transept-hipwings",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   12,
+   -10,
+   20,
+   18,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   12,
+   -18,
+   20,
+   -10,
+   12,
+   "pyramid",
+   4
+  ],
+  [
+   -6,
+   0,
+   0,
+   8,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 66,
+  "triangles": 80,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   36.0,
+   16.0
+  ],
+  "volume_m3": 4117.3333,
+  "genus": 0,
+  "layout_signature": "622cb260e9fd576b4ef89d24b07e38a8e6ecc09637e55ed246c4bfe93497c393",
+  "graph_components": 1,
+  "graph_wl": "5b17f24154816389b258682988efc40d"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 97,
+  "facade": "cedar",
+  "pitched": "seam",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.37,
+  "wall_rgb": "c18655",
+  "glass_rgb": "5a7883",
+  "roof_rgb": "5c615f",
+  "terrace_rgb": "898981",
+  "frame": "graphite"
+ },
+ "views": 13
+}

@@ -1,0 +1,70 @@
+{
+ "id": "B101",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "schoolhouse",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   9,
+   -5,
+   15,
+   0,
+   12,
+   "flat",
+   0
+  ],
+  [
+   -4,
+   0,
+   0,
+   10,
+   3,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   28,
+   10,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 43,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   15.0,
+   12.0
+  ],
+  "volume_m3": 2400.0,
+  "genus": 0,
+  "layout_signature": "9290517d0baac0282dbdd9b8bc53fe7c8d682dc5bb539f6b5353ad03fa18c3d9",
+  "graph_components": 1,
+  "graph_wl": "3296575c2ddcc36277988b86696432ba"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 73,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

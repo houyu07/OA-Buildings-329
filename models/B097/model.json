@@ -1,0 +1,70 @@
+{
+ "id": "B097",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "rail-depot",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   24,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   10,
+   0,
+   20,
+   24,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   20,
+   0,
+   30,
+   24,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   0,
+   -8,
+   30,
+   0,
+   9,
+   "gable_x",
+   2
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 39,
+  "triangles": 50,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   30.0,
+   32.0,
+   11.0
+  ],
+  "volume_m3": 7800.0,
+  "genus": 0,
+  "layout_signature": "d25fcc898fbf86d0f54daa4ea2297f034dfd9efe40ab80e50afa171d9953d2ce",
+  "graph_components": 1,
+  "graph_wl": "4bd57b6df27e7c3af6373a1c5c616821"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 99,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

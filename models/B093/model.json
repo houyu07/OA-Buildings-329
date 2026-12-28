@@ -1,0 +1,79 @@
+{
+ "id": "B093",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "serpentine",
+ "parts": [
+  [
+   0,
+   0,
+   9,
+   24,
+   9,
+   "flat",
+   0
+  ],
+  [
+   9,
+   15,
+   18,
+   24,
+   9,
+   "flat",
+   0
+  ],
+  [
+   18,
+   0,
+   27,
+   24,
+   9,
+   "flat",
+   0
+  ],
+  [
+   27,
+   0,
+   36,
+   9,
+   9,
+   "flat",
+   0
+  ],
+  [
+   36,
+   0,
+   45,
+   24,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 56,
+  "min_edge_m": 9.0,
+  "min_edge_relative": 0.2,
+  "extent_m": [
+   45.0,
+   24.0,
+   9.0
+  ],
+  "volume_m3": 7290.0,
+  "genus": 0,
+  "layout_signature": "57e272e46c1f52486a61fab250d9ef4c6215a4aa3518371bc7c8ac3c5156d535",
+  "graph_components": 1,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 281,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

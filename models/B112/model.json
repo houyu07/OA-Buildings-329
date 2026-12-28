@@ -1,0 +1,61 @@
+{
+ "id": "B112",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-cascade",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   20,
+   9,
+   "gable_y",
+   4
+  ],
+  [
+   12,
+   0,
+   24,
+   10,
+   6,
+   "gable_x",
+   2
+  ],
+  [
+   24,
+   0,
+   32,
+   15,
+   4,
+   "gable_y",
+   2
+  ]
+ ],
+ "geometry": {
+  "vertices": 27,
+  "edges": 41,
+  "triangles": 52,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.0625,
+  "extent_m": [
+   32.0,
+   20.0,
+   13.0
+  ],
+  "volume_m3": 4080.0,
+  "genus": 0,
+  "layout_signature": "7619fee7ec746fd9802e82d5692a21f8a25a56b2a6a9937c2d93212b0530ec45",
+  "graph_components": 1,
+  "graph_wl": "1cbf0fdc3ccabfec421b916595ad0792"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 86,
+  "facade": "lime",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

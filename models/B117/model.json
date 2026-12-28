@@ -1,0 +1,70 @@
+{
+ "id": "B117",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "terraced-mill",
+ "parts": [
+  [
+   0,
+   0,
+   26,
+   10,
+   9,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   -7,
+   26,
+   0,
+   4,
+   "shed_y",
+   3
+  ],
+  [
+   0,
+   10,
+   26,
+   17,
+   4,
+   "shed_y",
+   3
+  ],
+  [
+   26,
+   0,
+   34,
+   10,
+   6,
+   "gable_y",
+   2
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 54,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.058824,
+  "extent_m": [
+   34.0,
+   24.0,
+   12.0
+  ],
+  "volume_m3": 5292.0,
+  "genus": 0,
+  "layout_signature": "99021d825b53cf66127235b066b42a0a78607f77f4ce5cd336d7a13ecefe80ff",
+  "graph_components": 1,
+  "graph_wl": "74304baa53b69f377776c7cfd1ef1c26"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 76,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

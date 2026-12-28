@@ -1,0 +1,86 @@
+{
+ "id": "B123",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "zig-court-6",
+ "parts": [
+  [
+   0,
+   0,
+   9,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   9,
+   15,
+   24,
+   24,
+   9,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   33,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   33,
+   0,
+   42,
+   9,
+   9,
+   "flat",
+   0
+  ],
+  [
+   9,
+   24,
+   24,
+   30,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 51,
+  "triangles": 62,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   30.0,
+   12.0
+  ],
+  "volume_m3": 8208.0,
+  "genus": 0,
+  "layout_signature": "f2d9aabdd6752c19b095ae5814aa80d1c3761a80f7ce08acbc3e276bd41e9fc1",
+  "graph_components": 1,
+  "graph_wl": "bba6c3d33baa129c33a7e91abb3a8c7a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 258,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.72,
+  "wall_rgb": "a9b6b0",
+  "glass_rgb": "546d73",
+  "roof_rgb": null,
+  "terrace_rgb": "7f8478",
+  "frame": "graphite"
+ },
+ "views": 12
+}

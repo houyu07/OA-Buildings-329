@@ -1,0 +1,70 @@
+{
+ "id": "B096",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "tool-library",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   18,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   -5,
+   -4,
+   0,
+   5,
+   4,
+   "flat",
+   0
+  ],
+  [
+   0,
+   -4,
+   7,
+   0,
+   4,
+   "flat",
+   0
+  ],
+  [
+   10,
+   11,
+   15,
+   18,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 41,
+  "triangles": 50,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.090909,
+  "extent_m": [
+   20.0,
+   22.0,
+   9.0
+  ],
+  "volume_m3": 1697.0,
+  "genus": 0,
+  "layout_signature": "06afc8b6b912aa8fda6683be48c97721f5d2a67b7bfdd7b2190e811a8d3a408a",
+  "graph_components": 1,
+  "graph_wl": "8d8d96f1e4ad008f195ffb632afd93cb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 41,
+  "facade": "lime",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

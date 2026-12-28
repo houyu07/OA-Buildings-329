@@ -1,0 +1,71 @@
+{
+ "id": "B105",
+ "split": "val",
+ "family": "interconnected",
+ "name": "junction-house",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   16,
+   0,
+   22,
+   14,
+   21,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 40,
+  "edges": 60,
+  "triangles": 76,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   14.0,
+   30.0
+  ],
+  "volume_m3": 11484.0,
+  "genus": 0,
+  "layout_signature": "7852d47f73f4954723ff65932ad98f140674866a15027f59c730ea8bc0cbaa42",
+  "graph_components": 5,
+  "graph_wl": "fc553126eddbc815b89011d2c3d63b62"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 431,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

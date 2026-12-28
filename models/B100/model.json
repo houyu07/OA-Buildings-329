@@ -1,0 +1,81 @@
+{
+ "id": "B100",
+ "split": "train",
+ "family": "interconnected",
+ "name": "arcade",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   16,
+   27,
+   "flat",
+   0
+  ],
+  [
+   20,
+   0,
+   30,
+   16,
+   27,
+   "flat",
+   0
+  ],
+  [
+   40,
+   0,
+   50,
+   16,
+   27,
+   "flat",
+   0
+  ],
+  [
+   10,
+   0,
+   20,
+   16,
+   21,
+   "flat",
+   0,
+   15
+  ],
+  [
+   30,
+   0,
+   40,
+   16,
+   21,
+   "flat",
+   0,
+   15
+  ]
+ ],
+ "geometry": {
+  "vertices": 40,
+  "edges": 60,
+  "triangles": 76,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.12,
+  "extent_m": [
+   50.0,
+   16.0,
+   27.0
+  ],
+  "volume_m3": 14880.0,
+  "genus": 0,
+  "layout_signature": "e878e6df8a059f765a77aff63eab319c4b0e636164a572a016a12975da21e0c5",
+  "graph_components": 1,
+  "graph_wl": "fc553126eddbc815b89011d2c3d63b62"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 515,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

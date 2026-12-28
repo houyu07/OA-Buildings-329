@@ -1,0 +1,82 @@
+{
+ "id": "B120",
+ "split": "train",
+ "family": "interconnected",
+ "name": "switchback",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   12,
+   38,
+   26,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   22,
+   10,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   16,
+   10,
+   22,
+   22,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   22,
+   16,
+   26,
+   22,
+   18,
+   "flat",
+   0,
+   15
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 68,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   26.0,
+   30.0
+  ],
+  "volume_m3": 9540.0,
+  "genus": 0,
+  "layout_signature": "80ef8b9b60cb75a296cc651502499e2412ab5638340241046ba60b45f58fbc1f",
+  "graph_components": 3,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 487,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

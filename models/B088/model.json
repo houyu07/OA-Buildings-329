@@ -1,0 +1,61 @@
+{
+ "id": "B088",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "north-light",
+ "parts": [
+  [
+   0,
+   0,
+   28,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   12,
+   "flat",
+   0
+  ],
+  [
+   12,
+   8,
+   28,
+   20,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 21,
+  "edges": 32,
+  "triangles": 38,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   28.0,
+   20.0,
+   12.0
+  ],
+  "volume_m3": 4800.0,
+  "genus": 0,
+  "layout_signature": "4bd79071787a716bcf441c6fb2914af84cfea498331f3ec47f2ebfd15af5814e",
+  "graph_components": 1,
+  "graph_wl": "5876eec23f9d99ca6d04e6c6c7b3af00"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 167,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

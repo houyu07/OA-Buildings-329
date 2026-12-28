@@ -1,0 +1,81 @@
+{
+ "id": "B085",
+ "split": "train",
+ "family": "interconnected",
+ "name": "slab-court",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   32,
+   24,
+   "flat",
+   0
+  ],
+  [
+   28,
+   0,
+   40,
+   32,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   28,
+   10,
+   12,
+   "flat",
+   0,
+   9
+  ],
+  [
+   12,
+   22,
+   28,
+   28,
+   12,
+   "flat",
+   0,
+   9
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   33,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 54,
+  "triangles": 72,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.075,
+  "extent_m": [
+   40.0,
+   32.0,
+   33.0
+  ],
+  "volume_m3": 20304.0,
+  "genus": 1,
+  "layout_signature": "08c68ff20c18bf89f4562c2b0494bef03762f750adcb1c26be17b30d67d55e25",
+  "graph_components": 4,
+  "graph_wl": "64af3f6f495ff6d2bf71434d51c93ffa"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 795,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

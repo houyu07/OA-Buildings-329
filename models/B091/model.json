@@ -1,0 +1,61 @@
+{
+ "id": "B091",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "roof-gallery",
+ "parts": [
+  [
+   0,
+   0,
+   18,
+   12,
+   6,
+   "shed_y",
+   4
+  ],
+  [
+   5,
+   12,
+   13,
+   17,
+   12,
+   "flat",
+   0
+  ],
+  [
+   -5,
+   0,
+   0,
+   8,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 37,
+  "triangles": 46,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.086957,
+  "extent_m": [
+   23.0,
+   17.0,
+   12.0
+  ],
+  "volume_m3": 2328.0,
+  "genus": 0,
+  "layout_signature": "de6235145ea5272cf668d349d50df12fe9619d26ac44adeeac8be43325c0b6de",
+  "graph_components": 1,
+  "graph_wl": "990ad7505014ada67e6cb7f3f396a02f"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 72,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

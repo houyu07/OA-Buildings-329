@@ -1,0 +1,70 @@
+{
+ "id": "B092",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "gable-fork",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   -8,
+   10,
+   5,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   20,
+   5,
+   30,
+   18,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   12,
+   -6,
+   18,
+   4,
+   6,
+   "gable_y",
+   1.8
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 55,
+  "triangles": 66,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.066667,
+  "extent_m": [
+   30.0,
+   26.0,
+   9.0
+  ],
+  "volume_m3": 3753.8,
+  "genus": 0,
+  "layout_signature": "1705f6e19071db9cf3279a2b47fa4dcb9c749904939e4dc067ea21bdb7f8924c",
+  "graph_components": 1,
+  "graph_wl": "b4c42d28da0a163bf65f4176473a6de0"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 83,
+  "facade": "lime",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

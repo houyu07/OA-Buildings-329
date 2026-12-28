@@ -1,0 +1,79 @@
+{
+ "id": "B108",
+ "split": "test",
+ "family": "flat_roof",
+ "name": "double-court",
+ "parts": [
+  [
+   0,
+   0,
+   34,
+   6,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   16,
+   34,
+   22,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   6,
+   6,
+   16,
+   9,
+   "flat",
+   0
+  ],
+  [
+   14,
+   6,
+   20,
+   16,
+   9,
+   "flat",
+   0
+  ],
+  [
+   28,
+   6,
+   34,
+   16,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 64,
+  "min_edge_m": 8.0,
+  "min_edge_relative": 0.235294,
+  "extent_m": [
+   34.0,
+   22.0,
+   9.0
+  ],
+  "volume_m3": 5292.0,
+  "genus": 2,
+  "layout_signature": "a9a5548afdf4f89f252926d6c3e4b3b1fe4cccf48c616ae630b0c83dc9d026a5",
+  "graph_components": 3,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 203,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

@@ -1,0 +1,79 @@
+{
+ "id": "B114",
+ "split": "train",
+ "family": "multi_block",
+ "name": "diagonal-towers",
+ "parts": [
+  [
+   0,
+   0,
+   34,
+   30,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   14,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   20,
+   16,
+   34,
+   30,
+   27,
+   "flat",
+   0
+  ],
+  [
+   0,
+   14,
+   10,
+   30,
+   12,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   34,
+   16,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 62,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.117647,
+  "extent_m": [
+   34.0,
+   30.0,
+   27.0
+  ],
+  "volume_m3": 16272.0,
+  "genus": 0,
+  "layout_signature": "1c287fe5c20e24b68b9d6b12080aebed17abca1a99086784cd75a359abc2c8d0",
+  "graph_components": 1,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 583,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

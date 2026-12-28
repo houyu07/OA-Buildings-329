@@ -1,0 +1,12 @@
+newmtl facade
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd textures/facade.png
+
+newmtl terrace
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd textures/terrace.png
+

@@ -1,0 +1,97 @@
+{
+ "id": "B125",
+ "split": "train",
+ "family": "interconnected",
+ "name": "triple-wharf-4",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   15,
+   24,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   36,
+   15,
+   30,
+   "flat",
+   0
+  ],
+  [
+   48,
+   0,
+   60,
+   15,
+   21,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   24,
+   6,
+   15,
+   "flat",
+   0,
+   12
+  ],
+  [
+   36,
+   3,
+   48,
+   12,
+   15,
+   "flat",
+   0,
+   12
+  ],
+  [
+   24,
+   15,
+   36,
+   24,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 44,
+  "edges": 66,
+  "triangles": 88,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.05,
+  "extent_m": [
+   60.0,
+   24.0,
+   30.0
+  ],
+  "volume_m3": 15336.0,
+  "genus": 0,
+  "layout_signature": "d025d992b74dca58f8360c184bf90509318c7894ce9917a094f313703bcdea1a",
+  "graph_components": 3,
+  "graph_wl": "49dfcc9f6d2784425b7aaa002d5b6994"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 580,
+  "facade": "stucco",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.53,
+  "wall_rgb": "cfa787",
+  "glass_rgb": "536e7d",
+  "roof_rgb": null,
+  "terrace_rgb": "b8a893",
+  "frame": "graphite"
+ },
+ "views": 12
+}

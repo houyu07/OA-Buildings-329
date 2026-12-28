@@ -1,0 +1,70 @@
+{
+ "id": "B099",
+ "split": "train",
+ "family": "multi_block",
+ "name": "factory-court",
+ "parts": [
+  [
+   0,
+   0,
+   36,
+   14,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   14,
+   10,
+   34,
+   12,
+   "gable_y",
+   3
+  ],
+  [
+   13,
+   14,
+   23,
+   34,
+   12,
+   "gable_y",
+   3
+  ],
+  [
+   26,
+   14,
+   36,
+   34,
+   12,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 59,
+  "triangles": 74,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   34.0,
+   15.0
+  ],
+  "volume_m3": 12636.0,
+  "genus": 0,
+  "layout_signature": "deef9d995db9f4162ab39fb89f62d65014d3726ca8c5bdac226372df02d62882",
+  "graph_components": 1,
+  "graph_wl": "bac6d7c6934404188f6265e86f5f1553"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 302,
+  "facade": "panel",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

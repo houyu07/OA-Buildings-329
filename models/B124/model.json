@@ -1,0 +1,86 @@
+{
+ "id": "B124",
+ "split": "val",
+ "family": "multi_block",
+ "name": "diagonal-plaza-3",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   24,
+   9,
+   "flat",
+   0
+  ],
+  [
+   18,
+   12,
+   42,
+   36,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   27,
+   "flat",
+   0
+  ],
+  [
+   30,
+   24,
+   42,
+   36,
+   21,
+   "flat",
+   0
+  ],
+  [
+   30,
+   12,
+   42,
+   24,
+   30,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 45,
+  "triangles": 66,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   42.0,
+   36.0,
+   30.0
+  ],
+  "volume_m3": 17064.0,
+  "genus": 0,
+  "layout_signature": "910d3fccd25afd2220ef8cb8371a29c72b10d8fc96eb933dcbaafe591dcd01fe",
+  "graph_components": 1,
+  "graph_wl": "9c051f8a3951e3688b406aa0db58b5ad"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 335,
+  "facade": "stucco",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.44,
+  "wall_rgb": "cac4b6",
+  "glass_rgb": "608297",
+  "roof_rgb": null,
+  "terrace_rgb": "898675",
+  "frame": "bronze"
+ },
+ "views": 13
+}

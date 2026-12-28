@@ -1,0 +1,79 @@
+{
+ "id": "B109",
+ "split": "train",
+ "family": "multi_block",
+ "name": "south-campus",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   32,
+   18,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   38,
+   12,
+   12,
+   "flat",
+   0
+  ],
+  [
+   12,
+   20,
+   38,
+   32,
+   12,
+   "flat",
+   0
+  ],
+  [
+   28,
+   0,
+   38,
+   12,
+   24,
+   "flat",
+   0
+  ],
+  [
+   22,
+   20,
+   32,
+   32,
+   21,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 74,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.157895,
+  "extent_m": [
+   38.0,
+   32.0,
+   24.0
+  ],
+  "volume_m3": 16920.0,
+  "genus": 0,
+  "layout_signature": "86fc1897754dca46699092e5919a67f11a2ee1ae47bda948726716dc2afb8a7d",
+  "graph_components": 1,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 625,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

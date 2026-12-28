@@ -1,0 +1,70 @@
+{
+ "id": "B086",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "street-market",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   10,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   2,
+   -4,
+   8,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   10,
+   -4,
+   15,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   17,
+   -4,
+   22,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 53,
+  "triangles": 64,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   24.0,
+   14.0,
+   9.0
+  ],
+  "volume_m3": 1942.0,
+  "genus": 0,
+  "layout_signature": "12df0b5d456c84fbfdc72e13054f0c2cf50e04fa2b1e455533221f868c24d744",
+  "graph_components": 1,
+  "graph_wl": "f4c6e046b7cda46ff03d22f62e41505a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 51,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

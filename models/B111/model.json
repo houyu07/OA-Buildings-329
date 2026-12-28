@@ -1,0 +1,70 @@
+{
+ "id": "B111",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "music-room",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   16,
+   9,
+   "gable_y",
+   3
+  ],
+  [
+   -6,
+   4,
+   0,
+   16,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -10,
+   8,
+   -6,
+   16,
+   3,
+   "flat",
+   0
+  ],
+  [
+   10,
+   0,
+   16,
+   6,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.115385,
+  "extent_m": [
+   26.0,
+   16.0,
+   12.0
+  ],
+  "volume_m3": 2316.0,
+  "genus": 0,
+  "layout_signature": "5894a86b01074a7ca8e69a80f5d2386174c3d7a2230256afc33d1fdfff373743",
+  "graph_components": 1,
+  "graph_wl": "5831c8fc3ad47cc8d187cc073de512b5"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 63,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

@@ -1,0 +1,70 @@
+{
+ "id": "B119",
+ "split": "train",
+ "family": "multi_block",
+ "name": "train-terminal",
+ "parts": [
+  [
+   0,
+   0,
+   40,
+   16,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   16,
+   24,
+   "flat",
+   0
+  ],
+  [
+   28,
+   0,
+   40,
+   16,
+   24,
+   "flat",
+   0
+  ],
+  [
+   4,
+   16,
+   36,
+   30,
+   9,
+   "hip_x",
+   4
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 42,
+  "triangles": 52,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   40.0,
+   30.0,
+   24.0
+  ],
+  "volume_m3": 16317.3333,
+  "genus": 0,
+  "layout_signature": "8bacb273c8355d3db19b69ed9c46cacb694325ef981ca6ff499d35cc8732b40a",
+  "graph_components": 1,
+  "graph_wl": "d65c5c265efd65732ceb79aa46a99083"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 346,
+  "facade": "panel",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

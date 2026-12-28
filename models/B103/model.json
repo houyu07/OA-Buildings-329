@@ -1,0 +1,70 @@
+{
+ "id": "B103",
+ "split": "test",
+ "family": "flat_roof",
+ "name": "roof-terrace",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   18,
+   9,
+   "flat",
+   0
+  ],
+  [
+   3,
+   4,
+   21,
+   14,
+   15,
+   "flat",
+   0
+  ],
+  [
+   6,
+   -5,
+   18,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   18,
+   8,
+   24,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 56,
+  "min_edge_m": 5.0,
+  "min_edge_relative": 0.172414,
+  "extent_m": [
+   24.0,
+   29.0,
+   15.0
+  ],
+  "volume_m3": 5760.0,
+  "genus": 0,
+  "layout_signature": "bd5a5736be83abc985be24045d312b8d86d1b8e08a47b74a4522b312b53ca8a2",
+  "graph_components": 2,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 150,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

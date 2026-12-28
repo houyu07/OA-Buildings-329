@@ -1,0 +1,77 @@
+{
+ "id": "B121",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "annex-observatory-lodge",
+ "parts": [
+  [
+   0,
+   0,
+   28,
+   10,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   -8,
+   -6,
+   0,
+   6,
+   12,
+   "flat",
+   0
+  ],
+  [
+   28,
+   4,
+   36,
+   16,
+   9,
+   "flat",
+   0
+  ],
+  [
+   8,
+   -8,
+   20,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 57,
+  "triangles": 68,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.068182,
+  "extent_m": [
+   44.0,
+   24.0,
+   12.0
+  ],
+  "volume_m3": 4354.0,
+  "genus": 0,
+  "layout_signature": "b866987e52cbd175a50f7b0905be884a0116e7dec99fde06ae6368ffb51a612d",
+  "graph_components": 1,
+  "graph_wl": "fdcbaf87865e13299d69e3ffacdba471"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 136,
+  "facade": "ashlar",
+  "pitched": "folded_metal",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.14,
+  "wall_rgb": "bcb093",
+  "glass_rgb": "526d80",
+  "roof_rgb": "935c3a",
+  "terrace_rgb": "78888e",
+  "frame": "graphite"
+ },
+ "views": 12
+}

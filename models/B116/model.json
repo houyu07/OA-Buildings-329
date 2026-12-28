@@ -1,0 +1,70 @@
+{
+ "id": "B116",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "covered-market",
+ "parts": [
+  [
+   0,
+   0,
+   22,
+   12,
+   9,
+   "gable_x",
+   4
+  ],
+  [
+   0,
+   -6,
+   22,
+   0,
+   4,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   22,
+   18,
+   4,
+   "flat",
+   0
+  ],
+  [
+   7,
+   -10,
+   15,
+   -6,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 39,
+  "triangles": 52,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   22.0,
+   28.0,
+   13.0
+  ],
+  "volume_m3": 4056.0,
+  "genus": 0,
+  "layout_signature": "fa2f433c0182d5eb83e097f198860243f282b1e91127551699a9a82985bfddb0",
+  "graph_components": 1,
+  "graph_wl": "5f98e492f5589f87f949903b3b5b3d84"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 63,
+  "facade": "lime",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

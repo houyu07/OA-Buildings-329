@@ -1,0 +1,62 @@
+{
+ "id": "B090",
+ "split": "train",
+ "family": "interconnected",
+ "name": "pitched-link",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   20,
+   18,
+   "gable_y",
+   4
+  ],
+  [
+   26,
+   0,
+   38,
+   20,
+   18,
+   "gable_y",
+   4
+  ],
+  [
+   12,
+   6,
+   26,
+   14,
+   12,
+   "flat",
+   0,
+   9
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 52,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   20.0,
+   22.0
+  ],
+  "volume_m3": 9936.0,
+  "genus": 0,
+  "layout_signature": "e6028fc58bf41e46a09f6637c6c142d5af82d6a16cf0b6da3543f91dc2e4729c",
+  "graph_components": 3,
+  "graph_wl": "80cbdbd1d890ae41bee4e387bc5f50e3"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 397,
+  "facade": "glass",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

@@ -1,0 +1,70 @@
+{
+ "id": "B106",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "coach-hall",
+ "parts": [
+  [
+   0,
+   0,
+   20,
+   12,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   0,
+   12,
+   20,
+   17,
+   3,
+   "flat",
+   0
+  ],
+  [
+   0,
+   17,
+   6,
+   22,
+   3,
+   "flat",
+   0
+  ],
+  [
+   14,
+   17,
+   20,
+   22,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 35,
+  "triangles": 48,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.136364,
+  "extent_m": [
+   20.0,
+   22.0,
+   9.0
+  ],
+  "volume_m3": 2208.0,
+  "genus": 0,
+  "layout_signature": "30d79fdc2091e16b9d098758af8525a884d01ecc6d75313b976e185021cf1eb3",
+  "graph_components": 1,
+  "graph_wl": "e64ce80784b5a2f1ce261b999300ed42"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 53,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

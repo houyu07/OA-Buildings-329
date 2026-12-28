@@ -1,0 +1,70 @@
+{
+ "id": "B102",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-and-tower",
+ "parts": [
+  [
+   0,
+   0,
+   26,
+   10,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   8,
+   -12,
+   18,
+   10,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   0,
+   10,
+   8,
+   18,
+   12,
+   "pyramid",
+   3
+  ],
+  [
+   18,
+   10,
+   26,
+   15,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 59,
+  "triangles": 68,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   26.0,
+   30.0,
+   15.0
+  ],
+  "volume_m3": 3752.0,
+  "genus": 0,
+  "layout_signature": "fc7e21dcec6d0c43210e2cb9e41e23503939e3bca5b4cfc823fc530f5449f533",
+  "graph_components": 1,
+  "graph_wl": "bef58351ad52f0adfade57039b282824"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 107,
+  "facade": "panel",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

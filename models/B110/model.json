@@ -1,0 +1,81 @@
+{
+ "id": "B110",
+ "split": "train",
+ "family": "interconnected",
+ "name": "sky-court",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   26,
+   8,
+   24,
+   "flat",
+   0,
+   18
+  ],
+  [
+   12,
+   22,
+   26,
+   30,
+   24,
+   "flat",
+   0,
+   18
+  ],
+  [
+   0,
+   0,
+   38,
+   30,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 66,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.157895,
+  "extent_m": [
+   38.0,
+   30.0,
+   24.0
+  ],
+  "volume_m3": 21144.0,
+  "genus": 2,
+  "layout_signature": "f33e694023108af6b67a21d5b0b5f7afa9eaacc1a9da50cafe4006b7d6f18a9e",
+  "graph_components": 2,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 479,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

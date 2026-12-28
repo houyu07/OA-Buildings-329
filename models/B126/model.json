@@ -1,0 +1,77 @@
+{
+ "id": "B126",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-wharf-gallery-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   -6,
+   -6,
+   30,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   4,
+   -12,
+   10,
+   -6,
+   6,
+   "flat",
+   0
+  ],
+  [
+   14,
+   -12,
+   20,
+   -6,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 60,
+  "triangles": 72,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 4248.0,
+  "genus": 0,
+  "layout_signature": "59478adf272c09092daafd43502c0e12a3a0b2590f0cc72b894a26080f146f53",
+  "graph_components": 1,
+  "graph_wl": "ae12d8002342e820fdd3a3be562b8964"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 131,
+  "facade": "stucco",
+  "pitched": "seam",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.6,
+  "wall_rgb": "bdc3ac",
+  "glass_rgb": "536889",
+  "roof_rgb": "77554b",
+  "terrace_rgb": "869892",
+  "frame": "bronze"
+ },
+ "views": 12
+}

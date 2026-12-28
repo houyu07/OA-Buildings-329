@@ -1,0 +1,80 @@
+{
+ "id": "B095",
+ "split": "train",
+ "family": "interconnected",
+ "name": "crown-deck",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   26,
+   14,
+   30,
+   "flat",
+   0,
+   24
+  ],
+  [
+   3,
+   3,
+   9,
+   11,
+   36,
+   "flat",
+   0
+  ],
+  [
+   29,
+   3,
+   35,
+   11,
+   36,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 66,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.157895,
+  "extent_m": [
+   38.0,
+   14.0,
+   36.0
+  ],
+  "volume_m3": 11832.0,
+  "genus": 0,
+  "layout_signature": "26371f07748704a75729e8b8536da135a4b7cb67e670e3e14d27b817f4ee2cb9",
+  "graph_components": 3,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 403,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

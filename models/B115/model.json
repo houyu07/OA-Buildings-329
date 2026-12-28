@@ -1,0 +1,90 @@
+{
+ "id": "B115",
+ "split": "train",
+ "family": "interconnected",
+ "name": "paired-bays",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   0,
+   -7,
+   12,
+   0,
+   15,
+   "flat",
+   0
+  ],
+  [
+   26,
+   -7,
+   38,
+   0,
+   15,
+   "flat",
+   0
+  ],
+  [
+   12,
+   -7,
+   26,
+   0,
+   12,
+   "flat",
+   0,
+   9
+  ]
+ ],
+ "geometry": {
+  "vertices": 40,
+  "edges": 60,
+  "triangles": 88,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   21.0,
+   30.0
+  ],
+  "volume_m3": 12642.0,
+  "genus": 1,
+  "layout_signature": "d87f96ec09496e8c4841f1147bdd69670604c3e6e43872e012b23a2877e609f3",
+  "graph_components": 2,
+  "graph_wl": "fc553126eddbc815b89011d2c3d63b62"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 410,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

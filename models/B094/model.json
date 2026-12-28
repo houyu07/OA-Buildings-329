@@ -1,0 +1,61 @@
+{
+ "id": "B094",
+ "split": "train",
+ "family": "multi_block",
+ "name": "paired-pavilions",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   22,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   4,
+   18,
+   18,
+   18,
+   "pyramid",
+   4
+  ],
+  [
+   24,
+   4,
+   38,
+   18,
+   24,
+   "pyramid",
+   4
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 44,
+  "triangles": 48,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   42.0,
+   22.0,
+   28.0
+  ],
+  "volume_m3": 11946.6667,
+  "genus": 0,
+  "layout_signature": "6f1bdff2ca2201b857efab219f270cbf981b40ebe9341fd6a12157c9427130bd",
+  "graph_components": 3,
+  "graph_wl": "fa5f47351bf191c3bdddb097be826c85"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 291,
+  "facade": "panel",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}
