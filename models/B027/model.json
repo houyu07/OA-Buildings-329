@@ -1,0 +1,52 @@
+{
+ "id": "B027",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "hip-and-valley",
+ "parts": [
+  [
+   0,
+   0,
+   26,
+   10,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   8,
+   -12,
+   18,
+   10,
+   6,
+   "hip_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 20,
+  "edges": 35,
+  "triangles": 36,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.230769,
+  "extent_m": [
+   26.0,
+   22.0,
+   9.0
+  ],
+  "volume_m3": 2800.0,
+  "genus": 0,
+  "layout_signature": "30f309e927903ff77c721c61c2ff16e51d6d566ddbed0ec4ebaa77d9f3d503b0",
+  "graph_components": 1,
+  "graph_wl": "37700e3ebaf12b25740d21f0ad0c5b06"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 61,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

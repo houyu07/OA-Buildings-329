@@ -1,0 +1,62 @@
+{
+ "id": "B015",
+ "split": "train",
+ "family": "interconnected",
+ "name": "gateway",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   12,
+   3,
+   26,
+   11,
+   30,
+   "flat",
+   0,
+   24
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 44,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   14.0,
+   30.0
+  ],
+  "volume_m3": 10752.0,
+  "genus": 0,
+  "layout_signature": "9834c3bb0bd5f9d692a8d25c285b46e3424af66624963b32366e9ae85f25f35b",
+  "graph_components": 1,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 367,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

@@ -1,0 +1,79 @@
+{
+ "id": "B039",
+ "split": "train",
+ "family": "multi_block",
+ "name": "research-institute",
+ "parts": [
+  [
+   0,
+   0,
+   40,
+   12,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   10,
+   32,
+   15,
+   "flat",
+   0
+  ],
+  [
+   15,
+   12,
+   25,
+   28,
+   18,
+   "flat",
+   0
+  ],
+  [
+   30,
+   12,
+   40,
+   32,
+   15,
+   "flat",
+   0
+  ],
+  [
+   12,
+   -8,
+   28,
+   0,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 42,
+  "edges": 66,
+  "triangles": 84,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.075,
+  "extent_m": [
+   40.0,
+   40.0,
+   18.0
+  ],
+  "volume_m3": 14736.0,
+  "genus": 0,
+  "layout_signature": "c3e120f904021213102296b4e19d236021843b01e9407dc29c094d8f7d1bdceb",
+  "graph_components": 1,
+  "graph_wl": "a0309c154ce9fb967a853d8e98c9df8e"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 417,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

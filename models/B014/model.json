@@ -1,0 +1,70 @@
+{
+ "id": "B014",
+ "split": "train",
+ "family": "multi_block",
+ "name": "hotel-plaza",
+ "parts": [
+  [
+   0,
+   0,
+   40,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   24,
+   27,
+   "flat",
+   0
+  ],
+  [
+   24,
+   12,
+   40,
+   24,
+   18,
+   "flat",
+   0
+  ],
+  [
+   18,
+   0,
+   40,
+   8,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 48,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   40.0,
+   24.0,
+   27.0
+  ],
+  "volume_m3": 15168.0,
+  "genus": 0,
+  "layout_signature": "5bfebafe371c87dfd26a65f6107a87417789300b48ed5e9c3cff337a212da8f1",
+  "graph_components": 1,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 397,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

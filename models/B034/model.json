@@ -1,0 +1,70 @@
+{
+ "id": "B034",
+ "split": "train",
+ "family": "multi_block",
+ "name": "three-corners",
+ "parts": [
+  [
+   0,
+   0,
+   34,
+   34,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   21,
+   "flat",
+   0
+  ],
+  [
+   22,
+   0,
+   34,
+   12,
+   27,
+   "flat",
+   0
+  ],
+  [
+   0,
+   22,
+   12,
+   34,
+   33,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 39,
+  "triangles": 52,
+  "min_edge_m": 9.0,
+  "min_edge_relative": 0.264706,
+  "extent_m": [
+   34.0,
+   34.0,
+   33.0
+  ],
+  "volume_m3": 18180.0,
+  "genus": 0,
+  "layout_signature": "031e7d01f6f153fffa5ebd06f220f49a3fdbf745c23d9d92a10b831021ddfe26",
+  "graph_components": 1,
+  "graph_wl": "abe837eb3c4582d08ab12e4a776b1474"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 635,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

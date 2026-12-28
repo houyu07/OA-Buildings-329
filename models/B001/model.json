@@ -1,0 +1,61 @@
+{
+ "id": "B001",
+ "split": "val",
+ "family": "simple_pitched",
+ "name": "orchard-house",
+ "parts": [
+  [
+   0,
+   0,
+   16,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   3,
+   -5,
+   11,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   16,
+   0,
+   21,
+   7,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 46,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   21.0,
+   15.0,
+   9.0
+  ],
+  "volume_m3": 1425.0,
+  "genus": 0,
+  "layout_signature": "d2304528c2ea9e6f73ec755998472003de8e3c7f8e77bd3bfb9f8a101d04ad34",
+  "graph_components": 1,
+  "graph_wl": "ae58bd81582291b258a7dfa9d29fb91d"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 39,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

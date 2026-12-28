@@ -1,0 +1,61 @@
+{
+ "id": "B017",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "double-nave",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   20,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   10,
+   0,
+   20,
+   20,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   5,
+   -6,
+   15,
+   0,
+   4,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 33,
+  "triangles": 42,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.153846,
+  "extent_m": [
+   20.0,
+   26.0,
+   9.0
+  ],
+  "volume_m3": 3240.0,
+  "genus": 0,
+  "layout_signature": "5755d5aa69e32390c519d9dffcb859f19f54dbfcebd851912fe2d97424ff2d09",
+  "graph_components": 1,
+  "graph_wl": "298907aff95da97ee380bb7bcd9bfd70"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 54,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

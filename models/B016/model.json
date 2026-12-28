@@ -1,0 +1,61 @@
+{
+ "id": "B016",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "station-house",
+ "parts": [
+  [
+   0,
+   0,
+   22,
+   10,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   0,
+   -5,
+   6,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   16,
+   -5,
+   22,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 35,
+  "triangles": 42,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.136364,
+  "extent_m": [
+   22.0,
+   15.0,
+   9.0
+  ],
+  "volume_m3": 1780.0,
+  "genus": 0,
+  "layout_signature": "fcd1ae9c2a93cee533c19e575a1bb988f447dea3c9714378d86594147a49f899",
+  "graph_components": 1,
+  "graph_wl": "a8152d1a9c4dc4733be7f245e7c15399"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 47,
+  "facade": "lime",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

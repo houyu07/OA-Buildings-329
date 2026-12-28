@@ -1,0 +1,61 @@
+{
+ "id": "B008",
+ "split": "val",
+ "family": "flat_roof",
+ "name": "split-wing",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   22,
+   8,
+   9,
+   "flat",
+   0
+  ],
+  [
+   -8,
+   14,
+   0,
+   24,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 20,
+  "edges": 30,
+  "triangles": 40,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   24.0,
+   12.0
+  ],
+  "volume_m3": 4656.0,
+  "genus": 0,
+  "layout_signature": "67ef80247bfc5746d9bd28c23d5d7c80414af5c7c05409a9e208fce2de9b677f",
+  "graph_components": 1,
+  "graph_wl": "5f06b139acae712dcea8a46d9c65cb18"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 189,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

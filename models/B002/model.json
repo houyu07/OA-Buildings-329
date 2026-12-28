@@ -1,0 +1,52 @@
+{
+ "id": "B002",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "cross-gable",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   7,
+   -8,
+   17,
+   5,
+   6,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 20,
+  "edges": 32,
+  "triangles": 36,
+  "min_edge_m": 5.83095,
+  "min_edge_relative": 0.242956,
+  "extent_m": [
+   24.0,
+   18.0,
+   9.0
+  ],
+  "volume_m3": 2425.0,
+  "genus": 0,
+  "layout_signature": "6799f0c6b15ceb55e265cdade683d6f77deb81d542a3e7fe01c3e699a7f2b6fa",
+  "graph_components": 1,
+  "graph_wl": "0db17dd48e4c741688e591b0218db89f"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 53,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

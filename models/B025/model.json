@@ -1,0 +1,71 @@
+{
+ "id": "B025",
+ "split": "train",
+ "family": "interconnected",
+ "name": "deck-and-podium",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   -3,
+   -3,
+   41,
+   17,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 80,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.068182,
+  "extent_m": [
+   44.0,
+   20.0,
+   30.0
+  ],
+  "volume_m3": 13092.0,
+  "genus": 1,
+  "layout_signature": "a39a6263bbc9ca049bfa79abd546a8ebdbfb8d7044e50c86935b560be3f4e6f7",
+  "graph_components": 4,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 365,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

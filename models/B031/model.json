@@ -1,0 +1,61 @@
+{
+ "id": "B031",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "studio-court",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   16,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   10,
+   0,
+   19,
+   5,
+   3,
+   "flat",
+   0
+  ],
+  [
+   10,
+   10,
+   16,
+   16,
+   4,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 33,
+  "triangles": 42,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.105263,
+  "extent_m": [
+   19.0,
+   16.0,
+   9.0
+  ],
+  "volume_m3": 1479.0,
+  "genus": 0,
+  "layout_signature": "84f9626b16b64912742e0d3c7f20747a37a7aa98596a4c051ec3efa71b1ea3b1",
+  "graph_components": 1,
+  "graph_wl": "43c66e6331c1fed027056683cd0aee3a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 40,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

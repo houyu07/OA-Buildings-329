@@ -1,0 +1,61 @@
+{
+ "id": "B006",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "wharf-lodge",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   18,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   -6,
+   3,
+   0,
+   14,
+   4,
+   "flat",
+   0
+  ],
+  [
+   2,
+   18,
+   8,
+   21,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 41,
+  "triangles": 48,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.095238,
+  "extent_m": [
+   16.0,
+   21.0,
+   9.0
+  ],
+  "volume_m3": 1618.0,
+  "genus": 0,
+  "layout_signature": "328b34c6e860be5af3402991abdba31774a4c1280c0f49ce102acd5f48dbcbcd",
+  "graph_components": 1,
+  "graph_wl": "16ad35139330bceddb0e62fbc7700187"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 38,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

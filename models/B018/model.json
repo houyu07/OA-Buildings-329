@@ -1,0 +1,88 @@
+{
+ "id": "B018",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "inset-atrium",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   7,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   17,
+   24,
+   24,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   7,
+   7,
+   17,
+   9,
+   "flat",
+   0
+  ],
+  [
+   17,
+   7,
+   24,
+   17,
+   9,
+   "flat",
+   0
+  ],
+  [
+   7,
+   7,
+   17,
+   17,
+   3,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   7,
+   7,
+   15,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 21,
+  "edges": 33,
+  "triangles": 54,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.25,
+  "extent_m": [
+   24.0,
+   24.0,
+   15.0
+  ],
+  "volume_m3": 4878.0,
+  "genus": 0,
+  "layout_signature": "1c117f8c1971449de03adeb05b286049f6cace2123522a7bb1c324ca87dd41fa",
+  "graph_components": 1,
+  "graph_wl": "314fc380a8599cc2f3e62e724a3afde6"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 207,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

@@ -1,0 +1,70 @@
+{
+ "id": "B009",
+ "split": "test",
+ "family": "multi_block",
+ "name": "civic-centre",
+ "parts": [
+  [
+   0,
+   0,
+   38,
+   14,
+   15,
+   "flat",
+   0
+  ],
+  [
+   0,
+   14,
+   10,
+   30,
+   12,
+   "flat",
+   0
+  ],
+  [
+   28,
+   14,
+   38,
+   30,
+   12,
+   "flat",
+   0
+  ],
+  [
+   14,
+   -7,
+   24,
+   0,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   37.0,
+   15.0
+  ],
+  "volume_m3": 12450.0,
+  "genus": 0,
+  "layout_signature": "b51e3ddc62e4fd96c0953ea6bcc1474a8516b4f8a88f01909b1705da6cc84b76",
+  "graph_components": 1,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 297,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

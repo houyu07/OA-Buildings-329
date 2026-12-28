@@ -1,0 +1,70 @@
+{
+ "id": "B042",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "glassworks",
+ "parts": [
+  [
+   0,
+   0,
+   20,
+   8,
+   6,
+   "shed_y",
+   3
+  ],
+  [
+   0,
+   8,
+   20,
+   16,
+   6,
+   "shed_y",
+   3
+  ],
+  [
+   0,
+   16,
+   20,
+   24,
+   6,
+   "shed_y",
+   3
+  ],
+  [
+   20,
+   4,
+   26,
+   20,
+   4,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 50,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.115385,
+  "extent_m": [
+   26.0,
+   24.0,
+   9.0
+  ],
+  "volume_m3": 3984.0,
+  "genus": 0,
+  "layout_signature": "29a4195e635c4f899809a5b8004eca659aef46f1b99f73085ada9dde15b789e2",
+  "graph_components": 1,
+  "graph_wl": "169560f2e4817ea3c3ffb5f791e7717d"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 77,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

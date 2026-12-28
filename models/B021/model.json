@@ -1,0 +1,52 @@
+{
+ "id": "B021",
+ "split": "val",
+ "family": "simple_pitched",
+ "name": "mill-office",
+ "parts": [
+  [
+   0,
+   0,
+   18,
+   12,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   13,
+   -4,
+   20,
+   4,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 20,
+  "edges": 30,
+  "triangles": 36,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   20.0,
+   16.0,
+   12.0
+  ],
+  "volume_m3": 2152.0,
+  "genus": 0,
+  "layout_signature": "fdbff99edf3fbbf3a660a06bcd8c0ec131b86413e67286c3240673505f9fde92",
+  "graph_components": 1,
+  "graph_wl": "223e62fe69bfb9e5e50fef2712722d33"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 67,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

@@ -1,0 +1,52 @@
+{
+ "id": "B007",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "hipped-transept",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   10,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   7,
+   -8,
+   17,
+   18,
+   6,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 29,
+  "edges": 50,
+  "triangles": 54,
+  "min_edge_m": 5.83095,
+  "min_edge_relative": 0.224267,
+  "extent_m": [
+   24.0,
+   26.0,
+   9.0
+  ],
+  "volume_m3": 3000.0,
+  "genus": 0,
+  "layout_signature": "b87cec99fd8f5740fcae3b39e24ea16171b00efa5af0b9847c083e2e27eb6490",
+  "graph_components": 1,
+  "graph_wl": "80a960910fed52fe83da84d062e54068"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 63,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

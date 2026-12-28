@@ -1,0 +1,70 @@
+{
+ "id": "B029",
+ "split": "train",
+ "family": "multi_block",
+ "name": "highrise-cluster",
+ "parts": [
+  [
+   0,
+   0,
+   44,
+   22,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   3,
+   12,
+   19,
+   24,
+   "flat",
+   0
+  ],
+  [
+   16,
+   3,
+   28,
+   19,
+   36,
+   "flat",
+   0
+  ],
+  [
+   32,
+   3,
+   44,
+   19,
+   24,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.068182,
+  "extent_m": [
+   44.0,
+   22.0,
+   36.0
+  ],
+  "volume_m3": 18480.0,
+  "genus": 0,
+  "layout_signature": "0c7d1b3f6cb4579e029d1d02bc876be35d1f8514961136ebba42fefc1fc3287a",
+  "graph_components": 2,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 743,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

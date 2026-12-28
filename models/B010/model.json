@@ -1,0 +1,72 @@
+{
+ "id": "B010",
+ "split": "train",
+ "family": "interconnected",
+ "name": "twin-decks",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   12,
+   "flat",
+   0,
+   9
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   24,
+   "flat",
+   0,
+   21
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   14.0,
+   30.0
+  ],
+  "volume_m3": 10080.0,
+  "genus": 1,
+  "layout_signature": "f19b1a210ca0e9913de43c3f0e5bf9ae580a0fd8bb82a8ef0653d1cf9bc8e3f2",
+  "graph_components": 4,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 509,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

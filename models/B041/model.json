@@ -1,0 +1,61 @@
+{
+ "id": "B041",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "porch-house",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   18,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   2,
+   -4,
+   10,
+   0,
+   4,
+   "flat",
+   0
+  ],
+  [
+   4,
+   -7,
+   8,
+   -4,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 41,
+  "triangles": 48,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.08,
+  "extent_m": [
+   12.0,
+   25.0,
+   9.0
+  ],
+  "volume_m3": 1714.88,
+  "genus": 0,
+  "layout_signature": "43c09b8bee54194d149fab70b4174b9727624d4625e838467008ad3b24930a0e",
+  "graph_components": 1,
+  "graph_wl": "3742cb31b696c44eee15cf58ad2b866c"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 42,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

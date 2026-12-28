@@ -1,0 +1,70 @@
+{
+ "id": "B026",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "cloister-lodge",
+ "parts": [
+  [
+   0,
+   0,
+   18,
+   10,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   -4,
+   -5,
+   0,
+   10,
+   3,
+   "flat",
+   0
+  ],
+  [
+   0,
+   -5,
+   10,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   18,
+   2,
+   22,
+   8,
+   4,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 41,
+  "triangles": 48,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.076923,
+  "extent_m": [
+   26.0,
+   15.0,
+   9.0
+  ],
+  "volume_m3": 1726.0,
+  "genus": 0,
+  "layout_signature": "2db774b6dc41ab09e3252b773149f61a32e54d7c08f6ad1373884f1e29143e26",
+  "graph_components": 1,
+  "graph_wl": "ec0fb5e134f980b1c53700046a5866f7"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 44,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

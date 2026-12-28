@@ -1,0 +1,61 @@
+{
+ "id": "B033",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "inland-terminal",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   20,
+   0,
+   30,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   10,
+   7,
+   20,
+   17,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 44,
+  "min_edge_m": 7.0,
+  "min_edge_relative": 0.233333,
+  "extent_m": [
+   30.0,
+   24.0,
+   12.0
+  ],
+  "volume_m3": 6660.0,
+  "genus": 0,
+  "layout_signature": "593056360369640d40cbd93dbdb0b1db73d881721f8a67369d54b85dc8988b92",
+  "graph_components": 1,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 207,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

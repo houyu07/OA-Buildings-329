@@ -1,0 +1,70 @@
+{
+ "id": "B028",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "railway-office",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   10,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   10,
+   8,
+   20,
+   12,
+   "flat",
+   0
+  ],
+  [
+   12,
+   10,
+   20,
+   20,
+   9,
+   "flat",
+   0
+  ],
+  [
+   24,
+   10,
+   32,
+   20,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 29,
+  "edges": 44,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   20.0,
+   12.0
+  ],
+  "volume_m3": 5040.0,
+  "genus": 0,
+  "layout_signature": "d7bcf7c7c461f6c646c04cf72eb68b64e19d4a3144530805c51b49cc3190af1e",
+  "graph_components": 1,
+  "graph_wl": "5d7af3327ea2e8b3c26fb413aafadecb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 162,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

@@ -1,0 +1,80 @@
+{
+ "id": "B035",
+ "split": "test",
+ "family": "interconnected",
+ "name": "transit-hub",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   26,
+   14,
+   18,
+   "flat",
+   0,
+   12
+  ],
+  [
+   0,
+   -8,
+   12,
+   0,
+   12,
+   "flat",
+   0
+  ],
+  [
+   26,
+   14,
+   38,
+   22,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 46,
+  "triangles": 60,
+  "min_edge_m": 8.0,
+  "min_edge_relative": 0.210526,
+  "extent_m": [
+   38.0,
+   30.0,
+   30.0
+  ],
+  "volume_m3": 13056.0,
+  "genus": 0,
+  "layout_signature": "cc572b72a292d5de62bd547c099242c3521e62c1bacd9307132092637722df7d",
+  "graph_components": 1,
+  "graph_wl": "40a8cba47270ad85b81ee07a5b9d99d4"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 393,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

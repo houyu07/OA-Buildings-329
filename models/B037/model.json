@@ -1,0 +1,61 @@
+{
+ "id": "B037",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "offset-transepts",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   3,
+   -8,
+   13,
+   5,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   17,
+   5,
+   27,
+   20,
+   6,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 49,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   28.0,
+   9.0
+  ],
+  "volume_m3": 3650.0,
+  "genus": 0,
+  "layout_signature": "5299bcadd3a3c9f26aa3387a46f0342d6c7d58b31d8fae564456bff0e4a0fd4f",
+  "graph_components": 1,
+  "graph_wl": "4c6fffb63a1b3e071d415b149194bba4"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 71,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

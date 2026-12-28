@@ -1,0 +1,61 @@
+{
+ "id": "B013",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "stepped-library",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   4,
+   24,
+   18,
+   12,
+   "flat",
+   0
+  ],
+  [
+   8,
+   8,
+   24,
+   18,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 20,
+  "edges": 30,
+  "triangles": 36,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.166667,
+  "extent_m": [
+   24.0,
+   18.0,
+   18.0
+  ],
+  "volume_m3": 5232.0,
+  "genus": 0,
+  "layout_signature": "cd670611a2ee461cdbfcbe923ac8388827b80be65e5bb6c5ff5d74fe2882a1f9",
+  "graph_components": 1,
+  "graph_wl": "5f06b139acae712dcea8a46d9c65cb18"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 203,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

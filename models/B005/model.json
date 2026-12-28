@@ -1,0 +1,62 @@
+{
+ "id": "B005",
+ "split": "test",
+ "family": "interconnected",
+ "name": "sky-gallery",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   18,
+   "flat",
+   0,
+   15
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 44,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   14.0,
+   30.0
+  ],
+  "volume_m3": 9828.0,
+  "genus": 0,
+  "layout_signature": "c8f5803c70558f9fbcd607c2794f252672b34eb1c19e1cbf25497197534dc5bd",
+  "graph_components": 3,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 501,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

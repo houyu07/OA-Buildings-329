@@ -1,0 +1,61 @@
+{
+ "id": "B036",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "granary",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   10,
+   9,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   -6,
+   24,
+   0,
+   4,
+   "shed_y",
+   3
+  ],
+  [
+   -6,
+   2,
+   0,
+   8,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 33,
+  "triangles": 40,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.066667,
+  "extent_m": [
+   30.0,
+   16.0,
+   12.0
+  ],
+  "volume_m3": 3528.0,
+  "genus": 0,
+  "layout_signature": "26c22f10b4c401ad500e9f4c2696f2a595fa45eb024cae254ceb8349a18b98f1",
+  "graph_components": 1,
+  "graph_wl": "aeb31d5598340b4d7c02ef600e7828ca"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 65,
+  "facade": "lime",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

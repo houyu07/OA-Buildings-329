@@ -1,0 +1,61 @@
+{
+ "id": "B004",
+ "split": "train",
+ "family": "multi_block",
+ "name": "twin-slab",
+ "parts": [
+  [
+   0,
+   0,
+   40,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   4,
+   16,
+   16,
+   33,
+   "flat",
+   0
+  ],
+  [
+   24,
+   4,
+   36,
+   16,
+   27,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 44,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.15,
+  "extent_m": [
+   40.0,
+   20.0,
+   33.0
+  ],
+  "volume_m3": 11712.0,
+  "genus": 0,
+  "layout_signature": "259c6a6a5c590e0e362008774f1c75fd868d445c2d038e3dccfc409c4effa8f1",
+  "graph_components": 3,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 339,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

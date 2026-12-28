@@ -1,0 +1,61 @@
+{
+ "id": "B022",
+ "split": "val",
+ "family": "complex_pitched",
+ "name": "manor",
+ "parts": [
+  [
+   0,
+   0,
+   26,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   -5,
+   10,
+   15,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   16,
+   -5,
+   26,
+   15,
+   6,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 61,
+  "triangles": 72,
+  "min_edge_m": 5.0,
+  "min_edge_relative": 0.192308,
+  "extent_m": [
+   26.0,
+   20.0,
+   9.0
+  ],
+  "volume_m3": 3550.0,
+  "genus": 0,
+  "layout_signature": "659593b2454a51c1f66fd8c3298a652eba3ce842cacd6e8de87d9ad0e4c1744f",
+  "graph_components": 1,
+  "graph_wl": "0cf35531c38599a818dde9b8faa52b8c"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 75,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

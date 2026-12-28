@@ -1,0 +1,70 @@
+{
+ "id": "B038",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "ring-theatre",
+ "parts": [
+  [
+   0,
+   0,
+   28,
+   8,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   20,
+   28,
+   28,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   8,
+   8,
+   20,
+   12,
+   "flat",
+   0
+  ],
+  [
+   20,
+   8,
+   28,
+   20,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 40,
+  "triangles": 58,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   28.0,
+   28.0,
+   12.0
+  ],
+  "volume_m3": 5760.0,
+  "genus": 1,
+  "layout_signature": "523af76d56f7908ced0717ef6f0aa75e9a01d421260031eabe149428ed643570",
+  "graph_components": 1,
+  "graph_wl": "5e202f7584208b1635b6301ed0b64c28"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 179,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

@@ -1,0 +1,71 @@
+{
+ "id": "B020",
+ "split": "test",
+ "family": "interconnected",
+ "name": "corner-link",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   26,
+   6,
+   15,
+   "flat",
+   0,
+   12
+  ],
+  [
+   26,
+   14,
+   38,
+   22,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   22.0,
+   30.0
+  ],
+  "volume_m3": 10476.0,
+  "genus": 0,
+  "layout_signature": "512a6bc6d03f5aec910909c802a1e081850811436071646e14dfb22dfbc238b4",
+  "graph_components": 1,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 354,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

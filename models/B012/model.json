@@ -1,0 +1,61 @@
+{
+ "id": "B012",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "gable-court",
+ "parts": [
+  [
+   0,
+   0,
+   28,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   -11,
+   10,
+   5,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   18,
+   -11,
+   28,
+   5,
+   6,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 39,
+  "triangles": 46,
+  "min_edge_m": 5.0,
+  "min_edge_relative": 0.178571,
+  "extent_m": [
+   28.0,
+   21.0,
+   9.0
+  ],
+  "volume_m3": 3800.0,
+  "genus": 0,
+  "layout_signature": "1b54039ddcb662c25faa329a94dfdfd9089e979be7e2eb03d527c5b435255e63",
+  "graph_components": 1,
+  "graph_wl": "7066e801682859c0a9020d298c8e2fbb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 79,
+  "facade": "lime",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

@@ -1,0 +1,70 @@
+{
+ "id": "B003",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "pocket-court",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   9,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   9,
+   7,
+   20,
+   12,
+   "flat",
+   0
+  ],
+  [
+   17,
+   9,
+   24,
+   20,
+   12,
+   "flat",
+   0
+  ],
+  [
+   8,
+   -4,
+   16,
+   0,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 50,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.166667,
+  "extent_m": [
+   24.0,
+   24.0,
+   12.0
+  ],
+  "volume_m3": 4632.0,
+  "genus": 0,
+  "layout_signature": "938c5f08bf1192b2cfc6e7a3e8e34d8c65c98320a4e747ec5bb63259d4097e3e",
+  "graph_components": 1,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 159,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

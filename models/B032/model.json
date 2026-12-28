@@ -1,0 +1,61 @@
+{
+ "id": "B032",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "parish-house",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   5,
+   -8,
+   15,
+   5,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   18,
+   -6,
+   24,
+   0,
+   12,
+   "pyramid",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 47,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.125,
+  "extent_m": [
+   24.0,
+   18.0,
+   15.0
+  ],
+  "volume_m3": 2893.0,
+  "genus": 0,
+  "layout_signature": "691a80a6251bdceaa1f6c983a08f3272a6257eacc59ed2121526813b5f2db280",
+  "graph_components": 1,
+  "graph_wl": "cbbc9352c460995f277f2f60bfe6ca08"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 117,
+  "facade": "glass",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

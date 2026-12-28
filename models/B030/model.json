@@ -1,0 +1,72 @@
+{
+ "id": "B030",
+ "split": "val",
+ "family": "interconnected",
+ "name": "step-bridge",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   3,
+   26,
+   11,
+   15,
+   "flat",
+   0,
+   12
+  ],
+  [
+   16,
+   3,
+   22,
+   11,
+   18,
+   "flat",
+   0,
+   15
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   14.0,
+   30.0
+  ],
+  "volume_m3": 10056.0,
+  "genus": 0,
+  "layout_signature": "a432bb74ae52d36d29c009251dc201ff2316f9173a07954578a6217edfff3312",
+  "graph_components": 3,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 355,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

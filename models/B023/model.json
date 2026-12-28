@@ -1,0 +1,52 @@
+{
+ "id": "B023",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "broad-cross",
+ "parts": [
+  [
+   0,
+   6,
+   28,
+   15,
+   12,
+   "flat",
+   0
+  ],
+  [
+   9,
+   0,
+   19,
+   21,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 44,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.214286,
+  "extent_m": [
+   28.0,
+   21.0,
+   12.0
+  ],
+  "volume_m3": 4464.0,
+  "genus": 0,
+  "layout_signature": "81c7a157116c61ea23672711cb7204f84e937e240197da81ca8e3880f2382843",
+  "graph_components": 1,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 135,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}
