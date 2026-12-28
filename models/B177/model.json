@@ -1,0 +1,77 @@
+{
+ "id": "B177",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-choristers-gables",
+ "parts": [
+  [
+   0,
+   0,
+   28,
+   10,
+   9,
+   "gable_x",
+   3
+  ],
+  [
+   10,
+   -14,
+   18,
+   0,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   0,
+   10,
+   8,
+   18,
+   12,
+   "pyramid",
+   3
+  ],
+  [
+   20,
+   10,
+   28,
+   18,
+   12,
+   "pyramid",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 61,
+  "triangles": 72,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   28.0,
+   32.0,
+   15.0
+  ],
+  "volume_m3": 5444.0,
+  "genus": 0,
+  "layout_signature": "92ccc74da4a0a08aef8d5c7ca9bfd3e747fe7df3204063490107d13cee695e67",
+  "graph_components": 1,
+  "graph_wl": "f83fc030c17ec8c36afe732b19174b2c"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 147,
+  "facade": "cedar",
+  "pitched": "shingle",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 3.18,
+  "wall_rgb": "aa7d61",
+  "glass_rgb": "557182",
+  "roof_rgb": "515667",
+  "terrace_rgb": "808078",
+  "frame": "bronze"
+ },
+ "views": 12
+}

@@ -1,0 +1,78 @@
+{
+ "id": "B200",
+ "split": "train",
+ "family": "interconnected",
+ "name": "river-span-4",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   24,
+   21,
+   "gable_y",
+   4
+  ],
+  [
+   30,
+   0,
+   42,
+   24,
+   21,
+   "gable_y",
+   4
+  ],
+  [
+   12,
+   6,
+   30,
+   12,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   0,
+   24,
+   42,
+   33,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 52,
+  "triangles": 72,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   33.0,
+   25.0
+  ],
+  "volume_m3": 16974.0,
+  "genus": 1,
+  "layout_signature": "4d95e638f0f755ba2609d16bc9a0a152ea1560f8dae6d9eaab4986c02ce10e8e",
+  "graph_components": 2,
+  "graph_wl": "d4c7d99e707c38c2e7fc2e0d6a2813f8"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 511,
+  "facade": "stucco",
+  "pitched": "slate",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.3,
+  "wall_rgb": "d3be9a",
+  "glass_rgb": "4a737b",
+  "roof_rgb": "a24c30",
+  "terrace_rgb": "958b7e",
+  "frame": "light"
+ },
+ "views": 12
+}

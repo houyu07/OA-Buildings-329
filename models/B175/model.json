@@ -1,0 +1,98 @@
+{
+ "id": "B175",
+ "split": "train",
+ "family": "interconnected",
+ "name": "stepped-causeway-1",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   18,
+   30,
+   "flat",
+   0
+  ],
+  [
+   30,
+   12,
+   42,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   3,
+   24,
+   9,
+   15,
+   "flat",
+   0,
+   12
+  ],
+  [
+   18,
+   9,
+   24,
+   21,
+   15,
+   "flat",
+   0,
+   12
+  ],
+  [
+   24,
+   15,
+   30,
+   21,
+   15,
+   "flat",
+   0,
+   12
+  ],
+  [
+   0,
+   0,
+   12,
+   9,
+   39,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 54,
+  "triangles": 76,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   30.0,
+   39.0
+  ],
+  "volume_m3": 13176.0,
+  "genus": 0,
+  "layout_signature": "5b3b2d33f1762fd2fadb3190b96170a5c213f2b4b8cb9d88e318e7537d569e50",
+  "graph_components": 3,
+  "graph_wl": "64af3f6f495ff6d2bf71434d51c93ffa"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 337,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.52,
+  "wall_rgb": "3c5b5a",
+  "glass_rgb": "6e9e9b",
+  "roof_rgb": null,
+  "terrace_rgb": "a19d9a",
+  "frame": "light"
+ },
+ "views": 12
+}

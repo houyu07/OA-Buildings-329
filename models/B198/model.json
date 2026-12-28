@@ -1,0 +1,86 @@
+{
+ "id": "B198",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "rail-court-2",
+ "parts": [
+  [
+   0,
+   0,
+   36,
+   9,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   9,
+   9,
+   21,
+   12,
+   "flat",
+   0
+  ],
+  [
+   15,
+   9,
+   21,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   27,
+   9,
+   36,
+   21,
+   12,
+   "flat",
+   0
+  ],
+  [
+   12,
+   -6,
+   24,
+   0,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 40,
+  "edges": 62,
+  "triangles": 80,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   30.0,
+   12.0
+  ],
+  "volume_m3": 7236.0,
+  "genus": 0,
+  "layout_signature": "674cfa511be5f381d3ec71c9722cc83f992e5e43607612c9a6c1a127842b69fc",
+  "graph_components": 1,
+  "graph_wl": "c5dcb317de026f2b9acb4904b8dd08ff"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 287,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.33,
+  "wall_rgb": "beb895",
+  "glass_rgb": "4c6873",
+  "roof_rgb": null,
+  "terrace_rgb": "b7a99a",
+  "frame": "bronze"
+ },
+ "views": 12
+}

@@ -1,0 +1,88 @@
+{
+ "id": "B210",
+ "split": "train",
+ "family": "interconnected",
+ "name": "right-angle-link-3",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   18,
+   30,
+   "flat",
+   0
+  ],
+  [
+   24,
+   24,
+   42,
+   36,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   6,
+   36,
+   12,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   30,
+   12,
+   36,
+   24,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   0,
+   0,
+   12,
+   9,
+   36,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   36.0,
+   36.0
+  ],
+  "volume_m3": 12960.0,
+  "genus": 0,
+  "layout_signature": "479e24a666a7c5348e1b55ed377c2c61e41eb0c8efb1e5563a5877e9950189f2",
+  "graph_components": 3,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 407,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 2.86,
+  "wall_rgb": "cbb798",
+  "glass_rgb": "627c8b",
+  "roof_rgb": null,
+  "terrace_rgb": "94918b",
+  "frame": "bronze"
+ },
+ "views": 12
+}

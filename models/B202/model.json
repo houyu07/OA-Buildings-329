@@ -1,0 +1,86 @@
+{
+ "id": "B202",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-spurs-hiphall",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   0,
+   -10,
+   8,
+   4,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   12,
+   -10,
+   20,
+   4,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   12,
+   4,
+   20,
+   18,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   24,
+   4,
+   32,
+   18,
+   6,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 39,
+  "edges": 66,
+  "triangles": 82,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.125,
+  "extent_m": [
+   32.0,
+   28.0,
+   9.0
+  ],
+  "volume_m3": 4352.0,
+  "genus": 0,
+  "layout_signature": "577b32c9745ec97b0329756373b4390a3ce857b9a991f0fc1b9164f04bc7508d",
+  "graph_components": 1,
+  "graph_wl": "a35e77416846a9f4f7dddbf588f90fc0"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 91,
+  "facade": "cedar",
+  "pitched": "slate",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.33,
+  "wall_rgb": "a5663e",
+  "glass_rgb": "547174",
+  "roof_rgb": "54636d",
+  "terrace_rgb": "b4a492",
+  "frame": "bronze"
+ },
+ "views": 12
+}

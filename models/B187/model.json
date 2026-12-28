@@ -1,0 +1,86 @@
+{
+ "id": "B187",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-arcade-gables",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   4,
+   8,
+   18,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   24,
+   4,
+   32,
+   18,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   8,
+   8,
+   24,
+   12,
+   3,
+   "flat",
+   0
+  ],
+  [
+   12,
+   -8,
+   20,
+   0,
+   12,
+   "pyramid",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 39,
+  "edges": 65,
+  "triangles": 80,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   26.0,
+   15.0
+  ],
+  "volume_m3": 4176.0,
+  "genus": 0,
+  "layout_signature": "d6d829c3adf9c0da0c2f155f1e1a3d4ad5702723688ecc77535964f63b979e95",
+  "graph_components": 1,
+  "graph_wl": "1d2d87a0ab1cd62fe50069c962654a04"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 121,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.75,
+  "wall_rgb": "9c5b50",
+  "glass_rgb": "7ea1a3",
+  "roof_rgb": "46575a",
+  "terrace_rgb": "b7b09f",
+  "frame": "light"
+ },
+ "views": 12
+}

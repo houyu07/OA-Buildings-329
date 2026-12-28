@@ -1,0 +1,77 @@
+{
+ "id": "B186",
+ "split": "val",
+ "family": "simple_pitched",
+ "name": "annex-vintner-hall",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   12,
+   6,
+   "gable_x",
+   4
+  ],
+  [
+   0,
+   -6,
+   16,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   14,
+   -12,
+   26,
+   -6,
+   6,
+   "flat",
+   0
+  ],
+  [
+   24,
+   12,
+   30,
+   18,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 49,
+  "triangles": 62,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.066667,
+  "extent_m": [
+   30.0,
+   30.0,
+   10.0
+  ],
+  "volume_m3": 3924.0,
+  "genus": 0,
+  "layout_signature": "8084cb4687644ac04d700b5186b1f07c37a39b0a93f7d9c2feab7002e955f5c2",
+  "graph_components": 1,
+  "graph_wl": "1f81cfe49c743d5a154038ef3921ecec"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 88,
+  "facade": "ashlar",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.43,
+  "wall_rgb": "b6ac9a",
+  "glass_rgb": "5e7687",
+  "roof_rgb": "655d58",
+  "terrace_rgb": "95837c",
+  "frame": "light"
+ },
+ "views": 12
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B209",
+ "split": "test",
+ "family": "multi_block",
+ "name": "depot-square-6",
+ "parts": [
+  [
+   0,
+   0,
+   48,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   24,
+   27,
+   "flat",
+   0
+  ],
+  [
+   36,
+   0,
+   48,
+   24,
+   21,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   36,
+   12,
+   12,
+   "hip_x",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 35,
+  "triangles": 44,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.125,
+  "extent_m": [
+   48.0,
+   24.0,
+   27.0
+  ],
+  "volume_m3": 19368.0,
+  "genus": 0,
+  "layout_signature": "f08835f62fe8235f5a75529b073a9805e9d58d83bb037dd3eb2079f6f3192013",
+  "graph_components": 1,
+  "graph_wl": "3c8af885ac52746cd7f9139801ec49bd"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 399,
+  "facade": "panel",
+  "pitched": "seam",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 2.98,
+  "wall_rgb": "b18a70",
+  "glass_rgb": "526e83",
+  "roof_rgb": "685550",
+  "terrace_rgb": "928477",
+  "frame": "bronze"
+ },
+ "views": 13
+}

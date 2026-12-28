@@ -1,0 +1,86 @@
+{
+ "id": "B206",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-double-court-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   0,
+   -8,
+   6,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   18,
+   -8,
+   24,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   6,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   18,
+   12,
+   24,
+   20,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 68,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   24.0,
+   28.0,
+   13.0
+  ],
+  "volume_m3": 4032.0,
+  "genus": 0,
+  "layout_signature": "9f993abd6f587ba4147adb26e8d2705b16726ca6c5d323b336faf39f53abd0aa",
+  "graph_components": 1,
+  "graph_wl": "d9b0682cd060ab53d143cfb7617f1793"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 117,
+  "facade": "clapboard",
+  "pitched": "shingle",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.94,
+  "wall_rgb": "869f9e",
+  "glass_rgb": "556c79",
+  "roof_rgb": "4e5c69",
+  "terrace_rgb": "bcaf9d",
+  "frame": "light"
+ },
+ "views": 12
+}

@@ -1,0 +1,97 @@
+{
+ "id": "B180",
+ "split": "train",
+ "family": "interconnected",
+ "name": "branching-footbridge",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   16,
+   30,
+   "flat",
+   0
+  ],
+  [
+   30,
+   0,
+   42,
+   16,
+   21,
+   "flat",
+   0
+  ],
+  [
+   15,
+   30,
+   27,
+   42,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   5,
+   30,
+   11,
+   15,
+   "flat",
+   0,
+   12
+  ],
+  [
+   18,
+   11,
+   24,
+   30,
+   15,
+   "flat",
+   0,
+   12
+  ],
+  [
+   0,
+   16,
+   12,
+   26,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 44,
+  "edges": 66,
+  "triangles": 88,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   42.0,
+   30.0
+  ],
+  "volume_m3": 15426.0,
+  "genus": 0,
+  "layout_signature": "231f4486c5da37746915c5208e922f0d55f445ac5307e26e9c4f3d0e6d8c185a",
+  "graph_components": 4,
+  "graph_wl": "49dfcc9f6d2784425b7aaa002d5b6994"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 520,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 2.76,
+  "wall_rgb": "aba095",
+  "glass_rgb": "5d7786",
+  "roof_rgb": null,
+  "terrace_rgb": "8d8974",
+  "frame": "bronze"
+ },
+ "views": 12
+}

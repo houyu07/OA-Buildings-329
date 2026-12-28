@@ -1,0 +1,77 @@
+{
+ "id": "B172",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-rendezvous-hiphall",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   10,
+   9,
+   "hip_x",
+   3
+  ],
+  [
+   24,
+   0,
+   34,
+   24,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   0,
+   14,
+   24,
+   24,
+   9,
+   "hip_x",
+   3
+  ],
+  [
+   -10,
+   7,
+   0,
+   17,
+   12,
+   "pyramid",
+   4
+  ]
+ ],
+ "geometry": {
+  "vertices": 39,
+  "edges": 67,
+  "triangles": 80,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.068182,
+  "extent_m": [
+   44.0,
+   24.0,
+   16.0
+  ],
+  "volume_m3": 8073.3333,
+  "genus": 1,
+  "layout_signature": "e490cfb447d55e8095aed364becb6a4c75f741e48dd6b8a24d2e32877378a9c8",
+  "graph_components": 1,
+  "graph_wl": "483de722acf544530349b729b25211e6"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 229,
+  "facade": "stucco",
+  "pitched": "seam",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.6,
+  "wall_rgb": "cbc7b8",
+  "glass_rgb": "618499",
+  "roof_rgb": "445c64",
+  "terrace_rgb": "8a949b",
+  "frame": "bronze"
+ },
+ "views": 12
+}

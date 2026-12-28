@@ -1,0 +1,68 @@
+{
+ "id": "B207",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-t-library-hiphall",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   12,
+   -10,
+   20,
+   4,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   0,
+   8,
+   12,
+   14,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 43,
+  "triangles": 50,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   24.0,
+   9.0
+  ],
+  "volume_m3": 2720.0,
+  "genus": 0,
+  "layout_signature": "0f014b4ddcef7d85b4848ff5c33affdab3dcc62a0942779baecb7acf3ed3790f",
+  "graph_components": 1,
+  "graph_wl": "134c9c4dcd645eb47cb2e1f6e99cfaf1"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 57,
+  "facade": "stucco",
+  "pitched": "seam",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.47,
+  "wall_rgb": "c6c3b2",
+  "glass_rgb": "657f9b",
+  "roof_rgb": "436565",
+  "terrace_rgb": "a5a29a",
+  "frame": "bronze"
+ },
+ "views": 12
+}

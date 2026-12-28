@@ -1,0 +1,77 @@
+{
+ "id": "B173",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "civic-stair-2",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   21,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   21,
+   0,
+   30,
+   30,
+   18,
+   "flat",
+   0
+  ],
+  [
+   6,
+   -6,
+   24,
+   0,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 46,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   30.0,
+   36.0,
+   18.0
+  ],
+  "volume_m3": 9720.0,
+  "genus": 0,
+  "layout_signature": "069ab0ad60531eea75f918f72bbc401d7a4ab8f4ccd57d80aff2bf594c249d0e",
+  "graph_components": 1,
+  "graph_wl": "1b824205c31e050a289e58dfbe2dbf4b"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 195,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.33,
+  "wall_rgb": "a7a698",
+  "glass_rgb": "597787",
+  "roof_rgb": null,
+  "terrace_rgb": "aeaca3",
+  "frame": "bronze"
+ },
+ "views": 13
+}

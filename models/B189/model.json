@@ -1,0 +1,86 @@
+{
+ "id": "B189",
+ "split": "train",
+ "family": "multi_block",
+ "name": "coastal-terrace-5",
+ "parts": [
+  [
+   0,
+   0,
+   48,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   15,
+   12,
+   30,
+   "flat",
+   0
+  ],
+  [
+   18,
+   0,
+   30,
+   12,
+   24,
+   "flat",
+   0
+  ],
+  [
+   33,
+   0,
+   48,
+   12,
+   18,
+   "flat",
+   0
+  ],
+  [
+   0,
+   18,
+   24,
+   24,
+   15,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 51,
+  "triangles": 68,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.0625,
+  "extent_m": [
+   48.0,
+   24.0,
+   30.0
+  ],
+  "volume_m3": 17280.0,
+  "genus": 0,
+  "layout_signature": "b4312eb6fa449e9e6ff01de6799da406dd062aee72b5ca1fd15688431a355b15",
+  "graph_components": 1,
+  "graph_wl": "2e9a50a8c2d52f063dd94cdf7a098a25"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 377,
+  "facade": "rainscreen",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.55,
+  "wall_rgb": "995948",
+  "glass_rgb": "728e99",
+  "roof_rgb": null,
+  "terrace_rgb": "7f8c91",
+  "frame": "bronze"
+ },
+ "views": 12
+}

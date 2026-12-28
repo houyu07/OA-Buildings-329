@@ -1,0 +1,77 @@
+{
+ "id": "B188",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "marina-kiosk-5",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   12,
+   9,
+   "flat",
+   0
+  ],
+  [
+   9,
+   -6,
+   21,
+   18,
+   12,
+   "flat",
+   0
+  ],
+  [
+   12,
+   -6,
+   18,
+   18,
+   15,
+   "flat",
+   0
+  ],
+  [
+   21,
+   12,
+   27,
+   18,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 35,
+  "edges": 53,
+  "triangles": 76,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   24.0,
+   15.0
+  ],
+  "volume_m3": 6264.0,
+  "genus": 0,
+  "layout_signature": "6d718528d6bfd9098a52b634ca2329643ff31111b1db4964607ecfb4ab199948",
+  "graph_components": 1,
+  "graph_wl": "0888c7476d88638385a7ccce01790d18"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 125,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.72,
+  "wall_rgb": "c4b096",
+  "glass_rgb": "597382",
+  "roof_rgb": null,
+  "terrace_rgb": "a7a89a",
+  "frame": "bronze"
+ },
+ "views": 12
+}

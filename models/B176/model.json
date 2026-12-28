@@ -1,0 +1,86 @@
+{
+ "id": "B176",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-hill-lodge-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   -8,
+   0,
+   0,
+   12,
+   6,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   32,
+   12,
+   3,
+   "flat",
+   0
+  ],
+  [
+   8,
+   -8,
+   16,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   8,
+   12,
+   16,
+   20,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.075,
+  "extent_m": [
+   40.0,
+   28.0,
+   13.0
+  ],
+  "volume_m3": 4608.0,
+  "genus": 0,
+  "layout_signature": "26f9b69af29c5da9b15876e0b3c15ce65723503a0fccc300cb50db739ead9e46",
+  "graph_components": 1,
+  "graph_wl": "62cdd29a27a74699d33c6c5c949abfdf"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 89,
+  "facade": "rainscreen",
+  "pitched": "folded_metal",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.65,
+  "wall_rgb": "62807b",
+  "glass_rgb": "94aeb2",
+  "roof_rgb": "52626b",
+  "terrace_rgb": "8d8375",
+  "frame": "graphite"
+ },
+ "views": 12
+}

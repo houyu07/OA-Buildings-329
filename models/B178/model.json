@@ -1,0 +1,77 @@
+{
+ "id": "B178",
+ "split": "val",
+ "family": "flat_roof",
+ "name": "harbor-stacks-3",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   12,
+   12,
+   24,
+   24,
+   15,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   30,
+   9,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 23,
+  "edges": 35,
+  "triangles": 48,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   24.0,
+   15.0
+  ],
+  "volume_m3": 7290.0,
+  "genus": 0,
+  "layout_signature": "5ff7349e860cd389953b21a83cdd423b5f74b4c5a7bf0ff4e07c758bdbd7c2a9",
+  "graph_components": 1,
+  "graph_wl": "259e529f99e5d523e97805283ae24d06"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 207,
+  "facade": "brick",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.37,
+  "wall_rgb": "a47a67",
+  "glass_rgb": "5a8883",
+  "roof_rgb": null,
+  "terrace_rgb": "7e8177",
+  "frame": "light"
+ },
+ "views": 12
+}

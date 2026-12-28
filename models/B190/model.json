@@ -1,0 +1,78 @@
+{
+ "id": "B190",
+ "split": "val",
+ "family": "interconnected",
+ "name": "suspended-court-6",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   36,
+   27,
+   "flat",
+   0
+  ],
+  [
+   30,
+   0,
+   42,
+   36,
+   21,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   30,
+   9,
+   18,
+   "flat",
+   0,
+   12
+  ],
+  [
+   12,
+   12,
+   24,
+   24,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   36.0,
+   27.0
+  ],
+  "volume_m3": 23004.0,
+  "genus": 0,
+  "layout_signature": "d491bf62c63af2dfdd203d3408cbc1c2b06c18113d0710204bfb6d16f7523db4",
+  "graph_components": 1,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 444,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.47,
+  "wall_rgb": "515d6e",
+  "glass_rgb": "8292b0",
+  "roof_rgb": null,
+  "terrace_rgb": "81827c",
+  "frame": "graphite"
+ },
+ "views": 12
+}

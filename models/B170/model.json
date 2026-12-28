@@ -1,0 +1,87 @@
+{
+ "id": "B170",
+ "split": "train",
+ "family": "interconnected",
+ "name": "exhibition-link",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   0,
+   14,
+   38,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   12,
+   14,
+   26,
+   24,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 56,
+  "triangles": 80,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   24.0,
+   30.0
+  ],
+  "volume_m3": 15228.0,
+  "genus": 1,
+  "layout_signature": "1acb541642556fa65d1a7e2fecaa29ca6a516075954d80e947a31119fac3f598",
+  "graph_components": 2,
+  "graph_wl": "b7b07594d8d90fbd48a8a48b00a036a6"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 541,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.47,
+  "wall_rgb": "3c556d",
+  "glass_rgb": "779aae",
+  "roof_rgb": null,
+  "terrace_rgb": "a6a898",
+  "frame": "bronze"
+ },
+ "views": 12
+}

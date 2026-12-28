@@ -1,0 +1,77 @@
+{
+ "id": "B197",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-double-court-hiphall",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   0,
+   -10,
+   8,
+   4,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   24,
+   -10,
+   32,
+   4,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   12,
+   4,
+   20,
+   18,
+   6,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 50,
+  "triangles": 62,
+  "min_edge_m": 5.0,
+  "min_edge_relative": 0.15625,
+  "extent_m": [
+   32.0,
+   28.0,
+   9.0
+  ],
+  "volume_m3": 3736.0,
+  "genus": 0,
+  "layout_signature": "338828ca1718e4db3f9b454235298a2ec78bf82869d80ab78ec4ddb596c716dc",
+  "graph_components": 1,
+  "graph_wl": "6d6203731766bb9d2254b17e30d97753"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 81,
+  "facade": "clapboard",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.39,
+  "wall_rgb": "7e95a5",
+  "glass_rgb": "5a6a86",
+  "roof_rgb": "485967",
+  "terrace_rgb": "828c90",
+  "frame": "light"
+ },
+ "views": 13
+}

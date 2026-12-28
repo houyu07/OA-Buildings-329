@@ -1,0 +1,97 @@
+{
+ "id": "B205",
+ "split": "val",
+ "family": "interconnected",
+ "name": "staggered-canal-link",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   28,
+   24,
+   "flat",
+   0
+  ],
+  [
+   24,
+   16,
+   34,
+   44,
+   30,
+   "flat",
+   0
+  ],
+  [
+   10,
+   18,
+   24,
+   25,
+   15,
+   "flat",
+   0,
+   9
+  ],
+  [
+   0,
+   0,
+   18,
+   10,
+   12,
+   "flat",
+   0
+  ],
+  [
+   12,
+   10,
+   18,
+   18,
+   12,
+   "flat",
+   0,
+   9
+  ],
+  [
+   16,
+   34,
+   24,
+   44,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 42,
+  "edges": 63,
+  "triangles": 90,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.045455,
+  "extent_m": [
+   34.0,
+   44.0,
+   30.0
+  ],
+  "volume_m3": 17532.0,
+  "genus": 1,
+  "layout_signature": "4cda048c58defc7ff9d51d8587a6d507bed0ff8e9926036685bb2fe59b8a2127",
+  "graph_components": 2,
+  "graph_wl": "10e74d789e7114cd994857213db8853a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 484,
+  "facade": "rainscreen",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.15,
+  "wall_rgb": "587a74",
+  "glass_rgb": "90b0af",
+  "roof_rgb": null,
+  "terrace_rgb": "869996",
+  "frame": "light"
+ },
+ "views": 12
+}

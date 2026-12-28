@@ -1,0 +1,86 @@
+{
+ "id": "B171",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-civic-entry-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   -8,
+   0,
+   0,
+   12,
+   6,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   32,
+   12,
+   6,
+   "flat",
+   0
+  ],
+  [
+   6,
+   -12,
+   18,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   10,
+   -6,
+   14,
+   0,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 72,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.075,
+  "extent_m": [
+   40.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 4824.0,
+  "genus": 0,
+  "layout_signature": "ff2456d429cf0b342846ef75ce5eaa746f4e094d80fd6571ba87ce7edd0f1474",
+  "graph_components": 1,
+  "graph_wl": "27c14347cd80067f4e6654b6e5c874ee"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 112,
+  "facade": "brick",
+  "pitched": "folded_metal",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.19,
+  "wall_rgb": "be8860",
+  "glass_rgb": "5f7b83",
+  "roof_rgb": "8e4533",
+  "terrace_rgb": "a8a99d",
+  "frame": "graphite"
+ },
+ "views": 12
+}

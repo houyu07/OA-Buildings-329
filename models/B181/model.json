@@ -1,0 +1,77 @@
+{
+ "id": "B181",
+ "split": "val",
+ "family": "simple_pitched",
+ "name": "hall-timber-yard-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   -8,
+   2,
+   0,
+   10,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -14,
+   -4,
+   -8,
+   16,
+   3,
+   "flat",
+   0
+  ],
+  [
+   24,
+   -4,
+   30,
+   16,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 56,
+  "triangles": 68,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.045455,
+  "extent_m": [
+   44.0,
+   20.0,
+   13.0
+  ],
+  "volume_m3": 4632.0,
+  "genus": 0,
+  "layout_signature": "2376468329a5ad0d612dd4f066e4192ed344ff72dbcc162ecdf4075118a5a2ce",
+  "graph_components": 1,
+  "graph_wl": "b50374367efecf671736c0c498160c77"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 122,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.14,
+  "wall_rgb": "a56145",
+  "glass_rgb": "628b95",
+  "roof_rgb": "6b4946",
+  "terrace_rgb": "7e8f8f",
+  "frame": "light"
+ },
+ "views": 12
+}

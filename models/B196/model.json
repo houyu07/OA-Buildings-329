@@ -1,0 +1,77 @@
+{
+ "id": "B196",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-valley-museum-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   8,
+   -6,
+   16,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   -12,
+   24,
+   -6,
+   3,
+   "flat",
+   0
+  ],
+  [
+   4,
+   12,
+   20,
+   16,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 52,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   24.0,
+   28.0,
+   13.0
+  ],
+  "volume_m3": 4080.0,
+  "genus": 0,
+  "layout_signature": "3107c23d6f1b032d49c1b2444499cb55c4be5b81aa7b14e02f98416b2ca4ff87",
+  "graph_components": 1,
+  "graph_wl": "c4eba7cdc2c4e11e982ed0dc19e303eb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 123,
+  "facade": "cedar",
+  "pitched": "shingle",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.65,
+  "wall_rgb": "b1876a",
+  "glass_rgb": "50757b",
+  "roof_rgb": "5a5c64",
+  "terrace_rgb": "b3af9b",
+  "frame": "bronze"
+ },
+ "views": 12
+}

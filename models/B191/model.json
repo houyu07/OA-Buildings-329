@@ -1,0 +1,86 @@
+{
+ "id": "B191",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-west-galleries-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   -6,
+   -6,
+   0,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -12,
+   -6,
+   -6,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   -12,
+   12,
+   -6,
+   18,
+   3,
+   "flat",
+   0
+  ],
+  [
+   24,
+   2,
+   30,
+   10,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 58,
+  "triangles": 76,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.047619,
+  "extent_m": [
+   42.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 4392.0,
+  "genus": 0,
+  "layout_signature": "121bcb7cd6733b5369846e1aaa6cf1fb59a7282533eb02f9ba62e3aa94966e96",
+  "graph_components": 1,
+  "graph_wl": "ee06ab6dd9754b9eb4a30ecd6046aa33"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 103,
+  "facade": "stucco",
+  "pitched": "folded_metal",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.58,
+  "wall_rgb": "b5bda6",
+  "glass_rgb": "4f6b88",
+  "roof_rgb": "77574a",
+  "terrace_rgb": "afa292",
+  "frame": "light"
+ },
+ "views": 12
+}

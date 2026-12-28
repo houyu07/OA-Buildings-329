@@ -1,0 +1,86 @@
+{
+ "id": "B169",
+ "split": "train",
+ "family": "multi_block",
+ "name": "dormitory-cluster",
+ "parts": [
+  [
+   0,
+   0,
+   44,
+   22,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   24,
+   "flat",
+   0
+  ],
+  [
+   16,
+   10,
+   28,
+   22,
+   24,
+   "flat",
+   0
+  ],
+  [
+   32,
+   0,
+   44,
+   12,
+   24,
+   "flat",
+   0
+  ],
+  [
+   0,
+   22,
+   44,
+   30,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 52,
+  "triangles": 68,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.136364,
+  "extent_m": [
+   44.0,
+   30.0,
+   24.0
+  ],
+  "volume_m3": 17808.0,
+  "genus": 0,
+  "layout_signature": "b058bd9dd8c370ab1cccced908eb3ff3859ccd5f62047309c26af2c7905308ce",
+  "graph_components": 1,
+  "graph_wl": "286d7dc846ca9f8c550718b5eefc2abd"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 441,
+  "facade": "rainscreen",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.92,
+  "wall_rgb": "924f3b",
+  "glass_rgb": "6a8c96",
+  "roof_rgb": null,
+  "terrace_rgb": "878684",
+  "frame": "graphite"
+ },
+ "views": 12
+}

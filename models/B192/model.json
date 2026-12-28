@@ -1,0 +1,77 @@
+{
+ "id": "B192",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-assembly-gables",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   12,
+   -8,
+   20,
+   16,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   0,
+   16,
+   32,
+   24,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   8,
+   6,
+   16,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 43,
+  "edges": 71,
+  "triangles": 90,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   32.0,
+   9.0
+  ],
+  "volume_m3": 4976.0,
+  "genus": 1,
+  "layout_signature": "c5d10856c7279a434173a15c3a4258ddf4731c326519757a737a4811a8a04865",
+  "graph_components": 1,
+  "graph_wl": "383cb3326e242be26c3109b0b7ad7182"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 122,
+  "facade": "ashlar",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.19,
+  "wall_rgb": "a79f96",
+  "glass_rgb": "587983",
+  "roof_rgb": "536a6f",
+  "terrace_rgb": "8d8b7f",
+  "frame": "graphite"
+ },
+ "views": 12
+}

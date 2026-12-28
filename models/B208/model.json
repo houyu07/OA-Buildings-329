@@ -1,0 +1,77 @@
+{
+ "id": "B208",
+ "split": "val",
+ "family": "flat_roof",
+ "name": "arc-studios-4",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   15,
+   9,
+   "flat",
+   0
+  ],
+  [
+   12,
+   6,
+   24,
+   21,
+   12,
+   "flat",
+   0
+  ],
+  [
+   24,
+   12,
+   36,
+   27,
+   15,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   36,
+   12,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 31,
+  "edges": 48,
+  "triangles": 62,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   27.0,
+   15.0
+  ],
+  "volume_m3": 7344.0,
+  "genus": 0,
+  "layout_signature": "564f02ad1fd8c8ec16dadaca3f05793fc249220bf3bd3f9ca2fb97a3af8c96d8",
+  "graph_components": 1,
+  "graph_wl": "d5a217135d0b623834095d2f4754a42f"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 147,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.51,
+  "wall_rgb": "b09676",
+  "glass_rgb": "4c6974",
+  "roof_rgb": null,
+  "terrace_rgb": "b0ab93",
+  "frame": "light"
+ },
+ "views": 13
+}
