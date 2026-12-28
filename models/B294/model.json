@@ -1,0 +1,86 @@
+{
+ "id": "B294",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-vintners-hipwings",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   4,
+   -8,
+   12,
+   8,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   20,
+   0,
+   28,
+   20,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   12,
+   -8,
+   20,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   12,
+   8,
+   20,
+   20,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 63,
+  "triangles": 84,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   28.0,
+   9.0
+  ],
+  "volume_m3": 3600.0,
+  "genus": 0,
+  "layout_signature": "167666d83a02e720553d11ed8fed9aa292c7f98b3f8293b7c56fb34675091434",
+  "graph_components": 1,
+  "graph_wl": "7ffa6626ac928d67d47a5c5a7c9783a7"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 59,
+  "facade": "ashlar",
+  "pitched": "tile",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.73,
+  "wall_rgb": "bbb59d",
+  "glass_rgb": "56718a",
+  "roof_rgb": "685857",
+  "terrace_rgb": "8a8887",
+  "frame": "light"
+ },
+ "views": 12
+}

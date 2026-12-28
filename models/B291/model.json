@@ -1,0 +1,77 @@
+{
+ "id": "B291",
+ "split": "val",
+ "family": "complex_pitched",
+ "name": "ridge-printing-hipwings",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   24,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   10,
+   0,
+   20,
+   24,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   0,
+   -10,
+   28,
+   0,
+   12,
+   "gable_x",
+   3
+  ],
+  [
+   20,
+   0,
+   28,
+   14,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 43,
+  "triangles": 52,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.088235,
+  "extent_m": [
+   28.0,
+   34.0,
+   15.0
+  ],
+  "volume_m3": 7616.0,
+  "genus": 0,
+  "layout_signature": "12bc6655b0ca55748489e2757d99490132868394a99771066b7f04b84e4c63fa",
+  "graph_components": 1,
+  "graph_wl": "6ea8dc5ad9132d932ccc21d7fc51314f"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 155,
+  "facade": "rainscreen",
+  "pitched": "pantile",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.62,
+  "wall_rgb": "506d7b",
+  "glass_rgb": "8daaba",
+  "roof_rgb": "4b626e",
+  "terrace_rgb": "9b9182",
+  "frame": "light"
+ },
+ "views": 13
+}

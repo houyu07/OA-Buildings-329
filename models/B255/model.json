@@ -1,0 +1,77 @@
+{
+ "id": "B255",
+ "split": "val",
+ "family": "simple_pitched",
+ "name": "archive-lodge",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   20,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   0,
+   -6,
+   12,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   -4,
+   4,
+   0,
+   10,
+   9,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   16,
+   10,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 55,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.115385,
+  "extent_m": [
+   20.0,
+   26.0,
+   9.0
+  ],
+  "volume_m3": 2376.0,
+  "genus": 0,
+  "layout_signature": "a3623a34615a612e96b7a7997fd3b6d8870179c58207c641f314eb0dd7cb4661",
+  "graph_components": 1,
+  "graph_wl": "2f564fb75e374cd3ed418b9b714e213f"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 63,
+  "facade": "stucco",
+  "pitched": "shingle",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.33,
+  "wall_rgb": "d3c19c",
+  "glass_rgb": "5a8089",
+  "roof_rgb": "a8583e",
+  "terrace_rgb": "92927e",
+  "frame": "bronze"
+ },
+ "views": 13
+}

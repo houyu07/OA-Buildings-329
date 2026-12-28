@@ -1,0 +1,77 @@
+{
+ "id": "B265",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "laboratory",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   15,
+   9,
+   "flat",
+   0
+  ],
+  [
+   3,
+   3,
+   10,
+   12,
+   12,
+   "flat",
+   0
+  ],
+  [
+   13,
+   3,
+   20,
+   12,
+   12,
+   "flat",
+   0
+  ],
+  [
+   23,
+   3,
+   30,
+   12,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   15.0,
+   12.0
+  ],
+  "volume_m3": 4617.0,
+  "genus": 0,
+  "layout_signature": "b3c80e0b1a91d11f1a56492fcc07940e85843f6fadfa61b70c2c51b94d0fda50",
+  "graph_components": 3,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 107,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.41,
+  "wall_rgb": "b3977e",
+  "glass_rgb": "54697b",
+  "roof_rgb": null,
+  "terrace_rgb": "869396",
+  "frame": "light"
+ },
+ "views": 13
+}

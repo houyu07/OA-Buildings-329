@@ -1,0 +1,77 @@
+{
+ "id": "B276",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-choir-gables",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   12,
+   -8,
+   20,
+   16,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   0,
+   -6,
+   6,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   26,
+   -6,
+   32,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 41,
+  "edges": 66,
+  "triangles": 82,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   24.0,
+   9.0
+  ],
+  "volume_m3": 3128.0,
+  "genus": 0,
+  "layout_signature": "5a6ddf90e040ea529dde008e7f61d412e1c721d03c03f666efd1186f672f19d4",
+  "graph_components": 1,
+  "graph_wl": "b8432a866fefe0d69eb26b924ffdd637"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 87,
+  "facade": "ashlar",
+  "pitched": "slate",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.07,
+  "wall_rgb": "b0ad95",
+  "glass_rgb": "527488",
+  "roof_rgb": "6c615a",
+  "terrace_rgb": "b4a296",
+  "frame": "graphite"
+ },
+ "views": 12
+}

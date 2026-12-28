@@ -1,0 +1,77 @@
+{
+ "id": "B256",
+ "split": "val",
+ "family": "complex_pitched",
+ "name": "ridge-ridge-row-gables",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   10,
+   9,
+   "gable_x",
+   3
+  ],
+  [
+   6,
+   10,
+   30,
+   20,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   12,
+   20,
+   36,
+   30,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   10,
+   6,
+   20,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 33,
+  "edges": 51,
+  "triangles": 62,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   30.0,
+   12.0
+  ],
+  "volume_m3": 6300.0,
+  "genus": 0,
+  "layout_signature": "c67055519c4fd2f625563539cb6e2655139126287ab7150dad811933793c1e2e",
+  "graph_components": 1,
+  "graph_wl": "e08dae38042feb686590a71f0416c11e"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 118,
+  "facade": "clapboard",
+  "pitched": "tile",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.85,
+  "wall_rgb": "cdc2a1",
+  "glass_rgb": "547080",
+  "roof_rgb": "934735",
+  "terrace_rgb": "7e918e",
+  "frame": "light"
+ },
+ "views": 12
+}

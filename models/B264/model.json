@@ -1,0 +1,77 @@
+{
+ "id": "B264",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "ridge-customs-gables",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   -10,
+   0,
+   0,
+   10,
+   12,
+   "pyramid",
+   3
+  ],
+  [
+   30,
+   0,
+   40,
+   10,
+   12,
+   "pyramid",
+   3
+  ],
+  [
+   10,
+   -12,
+   20,
+   0,
+   9,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 54,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.06,
+  "extent_m": [
+   50.0,
+   22.0,
+   15.0
+  ],
+  "volume_m3": 6110.0,
+  "genus": 0,
+  "layout_signature": "6561bc7b291394992915a11e8e86f293f84bd8dbbf1f5a50f22b14449d6f32a9",
+  "graph_components": 1,
+  "graph_wl": "72ed58cc42d5f2b582e169ec69f8736c"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 145,
+  "facade": "rainscreen",
+  "pitched": "pantile",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.17,
+  "wall_rgb": "bc875b",
+  "glass_rgb": "506f82",
+  "roof_rgb": "685a4f",
+  "terrace_rgb": "8a8787",
+  "frame": "light"
+ },
+ "views": 13
+}

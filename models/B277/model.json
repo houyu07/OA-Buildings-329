@@ -1,0 +1,86 @@
+{
+ "id": "B277",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "open-atrium-4",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   6,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   21,
+   30,
+   27,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   6,
+   9,
+   21,
+   15,
+   "flat",
+   0
+  ],
+  [
+   21,
+   6,
+   30,
+   21,
+   12,
+   "flat",
+   0
+  ],
+  [
+   9,
+   12,
+   21,
+   18,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 56,
+  "triangles": 82,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   27.0,
+   15.0
+  ],
+  "volume_m3": 7317.0,
+  "genus": 2,
+  "layout_signature": "9e0a90c8f48cc8c7f09c513fe69684363221b55387c0c936a9a1a98a1a02b8f0",
+  "graph_components": 1,
+  "graph_wl": "6cfe7aeee12b7efcc30928739467fd87"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 175,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.87,
+  "wall_rgb": "bfb091",
+  "glass_rgb": "557385",
+  "roof_rgb": null,
+  "terrace_rgb": "92887f",
+  "frame": "graphite"
+ },
+ "views": 12
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B281",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "walled-villa-5",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   9,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   15,
+   12,
+   24,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   24,
+   6,
+   30,
+   18,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 43,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   24.0,
+   12.0
+  ],
+  "volume_m3": 5076.0,
+  "genus": 0,
+  "layout_signature": "9df1a6de13f599651f8d5e870c9272eabfd63d64a1e6415f2b95aa44f5565b28",
+  "graph_components": 1,
+  "graph_wl": "0d851f171ca8c5790955a419cc377d8a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 175,
+  "facade": "stucco",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.52,
+  "wall_rgb": "bfbfa7",
+  "glass_rgb": "4f6580",
+  "roof_rgb": null,
+  "terrace_rgb": "878b86",
+  "frame": "bronze"
+ },
+ "views": 12
+}

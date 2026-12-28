@@ -1,0 +1,77 @@
+{
+ "id": "B279",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-east-studios-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   24,
+   -6,
+   32,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   32,
+   -6,
+   38,
+   6,
+   3,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   12,
+   18,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 46,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 4752.0,
+  "genus": 0,
+  "layout_signature": "c0a1994b8d85a58482a6abd573cf5f2dd94d85633452682a49cb667334ea346e",
+  "graph_components": 1,
+  "graph_wl": "79f76d49968b98a85e186cadf92faf96"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 105,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.3,
+  "wall_rgb": "a66448",
+  "glass_rgb": "6c899c",
+  "roof_rgb": "6b504b",
+  "terrace_rgb": "a0a597",
+  "frame": "bronze"
+ },
+ "views": 12
+}

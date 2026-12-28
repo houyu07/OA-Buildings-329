@@ -1,0 +1,77 @@
+{
+ "id": "B268",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "ridge-garden-hiphall",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   12,
+   4,
+   20,
+   22,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   0,
+   18,
+   32,
+   26,
+   9,
+   "hip_x",
+   3
+  ],
+  [
+   0,
+   8,
+   6,
+   18,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 58,
+  "triangles": 72,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   26.0,
+   12.0
+  ],
+  "volume_m3": 5340.0,
+  "genus": 1,
+  "layout_signature": "0d0918c3db94dea99890905c9eb492af1e7f1a1c835bfdfe5a8c2b52a16d44f2",
+  "graph_components": 1,
+  "graph_wl": "85e01371d3c8c11a9829d4dfa300b882"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 138,
+  "facade": "ashlar",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 3.01,
+  "wall_rgb": "b0a990",
+  "glass_rgb": "587786",
+  "roof_rgb": "706561",
+  "terrace_rgb": "8a9a9b",
+  "frame": "light"
+ },
+ "views": 12
+}

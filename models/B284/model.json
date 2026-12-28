@@ -1,0 +1,77 @@
+{
+ "id": "B284",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-spine-hipwings",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   4,
+   -8,
+   12,
+   16,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   20,
+   -8,
+   28,
+   16,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   12,
+   -6,
+   20,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 52,
+  "edges": 91,
+  "triangles": 102,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.0625,
+  "extent_m": [
+   32.0,
+   24.0,
+   9.0
+  ],
+  "volume_m3": 3984.0,
+  "genus": 0,
+  "layout_signature": "dd7fd17bb524fe9d4f0e933cb0b5da1ab2e69375e57c2a105fcdf92b2083220b",
+  "graph_components": 1,
+  "graph_wl": "72ebb9cc26e4569521d361e17d94c2c2"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 107,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.65,
+  "wall_rgb": "b2684f",
+  "glass_rgb": "678592",
+  "roof_rgb": "654f4b",
+  "terrace_rgb": "7c7a7a",
+  "frame": "light"
+ },
+ "views": 12
+}

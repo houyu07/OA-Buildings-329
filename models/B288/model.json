@@ -1,0 +1,77 @@
+{
+ "id": "B288",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "court-twin-courts",
+ "parts": [
+  [
+   0,
+   0,
+   34,
+   10,
+   9,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   -14,
+   8,
+   0,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   13,
+   -10,
+   21,
+   0,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   26,
+   -14,
+   34,
+   0,
+   6,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 57,
+  "triangles": 70,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.088235,
+  "extent_m": [
+   34.0,
+   24.0,
+   12.0
+  ],
+  "volume_m3": 5850.0,
+  "genus": 0,
+  "layout_signature": "ce238c915d3afe8e89027a79ec2d1d8bddd7378040ec17b85c7b554277b0ddd0",
+  "graph_components": 1,
+  "graph_wl": "8a43204c073310e61d98594e21bc5e7a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 152,
+  "facade": "cedar",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.53,
+  "wall_rgb": "a56b3f",
+  "glass_rgb": "556d7c",
+  "roof_rgb": "516268",
+  "terrace_rgb": "839095",
+  "frame": "bronze"
+ },
+ "views": 12
+}

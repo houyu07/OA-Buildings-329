@@ -1,0 +1,77 @@
+{
+ "id": "B275",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "pyramid-lookout",
+ "parts": [
+  [
+   0,
+   0,
+   16,
+   16,
+   9,
+   "pyramid",
+   5
+  ],
+  [
+   0,
+   -6,
+   16,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   -12,
+   12,
+   -6,
+   3,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   4,
+   0,
+   12,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 29,
+  "edges": 46,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   22.0,
+   28.0,
+   14.0
+  ],
+  "volume_m3": 3738.6667,
+  "genus": 0,
+  "layout_signature": "586f13594821995f768528d4924e1c6938319675e3c61888607d43438de70f33",
+  "graph_components": 1,
+  "graph_wl": "90773fd8f1112675d84e5cc70888bf80"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 76,
+  "facade": "stucco",
+  "pitched": "shingle",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.33,
+  "wall_rgb": "c9cbbc",
+  "glass_rgb": "607f98",
+  "roof_rgb": "4f666d",
+  "terrace_rgb": "928e85",
+  "frame": "graphite"
+ },
+ "views": 13
+}

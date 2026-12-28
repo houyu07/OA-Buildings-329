@@ -1,0 +1,95 @@
+{
+ "id": "B274",
+ "split": "train",
+ "family": "multi_block",
+ "name": "station-pavilions",
+ "parts": [
+  [
+   0,
+   0,
+   46,
+   14,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   14,
+   16,
+   32,
+   18,
+   "flat",
+   0
+  ],
+  [
+   30,
+   14,
+   42,
+   32,
+   27,
+   "flat",
+   0
+  ],
+  [
+   16,
+   20,
+   30,
+   32,
+   9,
+   "hip_x",
+   4
+  ],
+  [
+   18,
+   -10,
+   28,
+   0,
+   15,
+   "flat",
+   0
+  ],
+  [
+   30,
+   14,
+   42,
+   22,
+   33,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 48,
+  "edges": 77,
+  "triangles": 104,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.086957,
+  "extent_m": [
+   46.0,
+   42.0,
+   33.0
+  ],
+  "volume_m3": 17436.32,
+  "genus": 1,
+  "layout_signature": "2853c1bb1103f78a5dc1644c98349aad5e3ec57769b97949c2001955ef765ce5",
+  "graph_components": 1,
+  "graph_wl": "e4e9e4b4f9723f80f875817742623118"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 509,
+  "facade": "ashlar",
+  "pitched": "seam",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.55,
+  "wall_rgb": "b7b08e",
+  "glass_rgb": "4c6b76",
+  "roof_rgb": "926344",
+  "terrace_rgb": "87807d",
+  "frame": "light"
+ },
+ "views": 12
+}

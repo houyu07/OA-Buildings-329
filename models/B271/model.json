@@ -1,0 +1,77 @@
+{
+ "id": "B271",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "annex-overlook-house",
+ "parts": [
+  [
+   0,
+   0,
+   14,
+   24,
+   9,
+   "hip_y",
+   3
+  ],
+  [
+   0,
+   -6,
+   14,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   14,
+   2,
+   24,
+   14,
+   6,
+   "flat",
+   0
+  ],
+  [
+   14,
+   14,
+   20,
+   30,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 29,
+  "edges": 46,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   24.0,
+   36.0,
+   12.0
+  ],
+  "volume_m3": 4690.0,
+  "genus": 0,
+  "layout_signature": "538899c63c81c554d55b41857cd5aa6fdeda48c802a96a9c5f9828e49b96c43c",
+  "graph_components": 1,
+  "graph_wl": "6eaca4c4f6c89ddd6cfda79742d15c83"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 91,
+  "facade": "stucco",
+  "pitched": "pantile",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.12,
+  "wall_rgb": "d2c195",
+  "glass_rgb": "50767e",
+  "roof_rgb": "a55433",
+  "terrace_rgb": "7e7e79",
+  "frame": "light"
+ },
+ "views": 12
+}

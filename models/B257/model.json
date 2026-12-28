@@ -1,0 +1,95 @@
+{
+ "id": "B257",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "twin-terraced-wings",
+ "parts": [
+  [
+   0,
+   0,
+   36,
+   10,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   10,
+   10,
+   28,
+   12,
+   "flat",
+   0
+  ],
+  [
+   26,
+   10,
+   36,
+   20,
+   18,
+   "flat",
+   0
+  ],
+  [
+   10,
+   18,
+   18,
+   28,
+   9,
+   "flat",
+   0
+  ],
+  [
+   14,
+   0,
+   22,
+   14,
+   15,
+   "flat",
+   0
+  ],
+  [
+   26,
+   20,
+   36,
+   26,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 44,
+  "edges": 67,
+  "triangles": 92,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   28.0,
+   18.0
+  ],
+  "volume_m3": 8580.0,
+  "genus": 0,
+  "layout_signature": "91c40552359e6a828a012fa4fb9afe8270fcd070b23d01d005f6849ddf0f495b",
+  "graph_components": 1,
+  "graph_wl": "58eef5ff5d1b48aaf041a4a05f27330b"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 217,
+  "facade": "brick",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.83,
+  "wall_rgb": "9e5e53",
+  "glass_rgb": "74979e",
+  "roof_rgb": null,
+  "terrace_rgb": "b4a296",
+  "frame": "graphite"
+ },
+ "views": 12
+}

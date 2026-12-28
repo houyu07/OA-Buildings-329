@@ -1,0 +1,104 @@
+{
+ "id": "B278",
+ "split": "test",
+ "family": "multi_block",
+ "name": "cascade-harbour",
+ "parts": [
+  [
+   0,
+   0,
+   16,
+   36,
+   6,
+   "flat",
+   0
+  ],
+  [
+   16,
+   0,
+   40,
+   12,
+   9,
+   "flat",
+   0
+  ],
+  [
+   16,
+   24,
+   34,
+   36,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   36,
+   "flat",
+   0
+  ],
+  [
+   4,
+   18,
+   16,
+   32,
+   27,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   40,
+   12,
+   21,
+   "flat",
+   0
+  ],
+  [
+   34,
+   24,
+   44,
+   36,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 44,
+  "edges": 67,
+  "triangles": 96,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.068182,
+  "extent_m": [
+   44.0,
+   36.0,
+   36.0
+  ],
+  "volume_m3": 20664.0,
+  "genus": 0,
+  "layout_signature": "77c1843c1acb1d66013fafd49ba3487cc1c5f892617d336a0058b4e253163934",
+  "graph_components": 1,
+  "graph_wl": "7da8e0a102834eeb4d6f935b50698fc9"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 589,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.96,
+  "wall_rgb": "455164",
+  "glass_rgb": "7e8fa8",
+  "roof_rgb": null,
+  "terrace_rgb": "93897d",
+  "frame": "light"
+ },
+ "views": 12
+}

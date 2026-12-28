@@ -1,0 +1,77 @@
+{
+ "id": "B254",
+ "split": "train",
+ "family": "multi_block",
+ "name": "studio-lanes-5",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   36,
+   15,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   42,
+   12,
+   9,
+   "flat",
+   0
+  ],
+  [
+   12,
+   24,
+   42,
+   36,
+   12,
+   "flat",
+   0
+  ],
+  [
+   30,
+   0,
+   42,
+   12,
+   18,
+   "pyramid",
+   4
+  ]
+ ],
+ "geometry": {
+  "vertices": 25,
+  "edges": 40,
+  "triangles": 58,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   36.0,
+   22.0
+  ],
+  "volume_m3": 15528.0,
+  "genus": 0,
+  "layout_signature": "564b1c4a46e7187e76b084ddc384a45c4a78b188b10cfff791d67a06ecb61f98",
+  "graph_components": 1,
+  "graph_wl": "88989dda5047e2bdb868563b1da646a4"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 267,
+  "facade": "glass",
+  "pitched": "folded_metal",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.83,
+  "wall_rgb": "456162",
+  "glass_rgb": "72a0a0",
+  "roof_rgb": "5d716f",
+  "terrace_rgb": "8c8684",
+  "frame": "light"
+ },
+ "views": 13
+}

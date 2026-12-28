@@ -1,0 +1,77 @@
+{
+ "id": "B283",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-rotated-elbow-gable",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "gable_x",
+   4
+  ],
+  [
+   16,
+   12,
+   30,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   24,
+   4,
+   30,
+   12,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   -6,
+   0,
+   6,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 29,
+  "edges": 44,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   26.0,
+   13.0
+  ],
+  "volume_m3": 4344.0,
+  "genus": 0,
+  "layout_signature": "80e9805c408aa1d100bc19ed315d43bafa19dec9f44d94db294e08895fe1f109",
+  "graph_components": 1,
+  "graph_wl": "4f899bb40774cf395f6db31207679c17"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 113,
+  "facade": "rainscreen",
+  "pitched": "pantile",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.66,
+  "wall_rgb": "995545",
+  "glass_rgb": "72939b",
+  "roof_rgb": "4e535d",
+  "terrace_rgb": "807f76",
+  "frame": "graphite"
+ },
+ "views": 12
+}

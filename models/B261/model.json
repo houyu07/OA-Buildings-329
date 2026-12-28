@@ -1,0 +1,86 @@
+{
+ "id": "B261",
+ "split": "val",
+ "family": "flat_roof",
+ "name": "courtyard-steps",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   10,
+   15,
+   "flat",
+   0
+  ],
+  [
+   0,
+   10,
+   10,
+   20,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   20,
+   10,
+   30,
+   9,
+   "flat",
+   0
+  ],
+  [
+   20,
+   10,
+   30,
+   30,
+   12,
+   "flat",
+   0
+  ],
+  [
+   10,
+   10,
+   20,
+   15,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   30.0,
+   15.0
+  ],
+  "volume_m3": 9300.0,
+  "genus": 0,
+  "layout_signature": "383283f3d75121c2aa548c41b2af013c7a0f38bc3616e0b7652d3710981aa70e",
+  "graph_components": 1,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 201,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.38,
+  "wall_rgb": "a5b2a6",
+  "glass_rgb": "526d76",
+  "roof_rgb": null,
+  "terrace_rgb": "b8ab9d",
+  "frame": "graphite"
+ },
+ "views": 12
+}

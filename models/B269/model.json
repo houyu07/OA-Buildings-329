@@ -1,0 +1,78 @@
+{
+ "id": "B269",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "sheltered-bay",
+ "parts": [
+  [
+   0,
+   0,
+   28,
+   10,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   10,
+   7,
+   22,
+   9,
+   "flat",
+   0
+  ],
+  [
+   21,
+   10,
+   28,
+   22,
+   9,
+   "flat",
+   0
+  ],
+  [
+   7,
+   16,
+   21,
+   22,
+   9,
+   "flat",
+   0,
+   6
+  ]
+ ],
+ "geometry": {
+  "vertices": 20,
+  "edges": 30,
+  "triangles": 48,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   28.0,
+   22.0,
+   9.0
+  ],
+  "volume_m3": 4284.0,
+  "genus": 1,
+  "layout_signature": "6a566000dac518fe79c2ddb2719c4d2cb62cd635d016964e44dd76e22a072edc",
+  "graph_components": 1,
+  "graph_wl": "5f06b139acae712dcea8a46d9c65cb18"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 135,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.85,
+  "wall_rgb": "b29276",
+  "glass_rgb": "4c6170",
+  "roof_rgb": null,
+  "terrace_rgb": "b1a599",
+  "frame": "light"
+ },
+ "views": 12
+}

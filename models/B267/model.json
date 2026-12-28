@@ -1,0 +1,86 @@
+{
+ "id": "B267",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-market-porches-gable",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "gable_x",
+   4
+  ],
+  [
+   0,
+   -8,
+   8,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   16,
+   -8,
+   24,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   12,
+   10,
+   16,
+   3,
+   "flat",
+   0
+  ],
+  [
+   14,
+   12,
+   20,
+   16,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 57,
+  "triangles": 74,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.125,
+  "extent_m": [
+   24.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 4080.0,
+  "genus": 0,
+  "layout_signature": "942a4073ed22f8e2b3ed55881b92a0820e4b4df69d802a839eee5e32336a9a0e",
+  "graph_components": 1,
+  "graph_wl": "49cb939b6f6482d7fff6592353ae2035"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 105,
+  "facade": "clapboard",
+  "pitched": "pantile",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.73,
+  "wall_rgb": "cabca0",
+  "glass_rgb": "546d7c",
+  "roof_rgb": "934837",
+  "terrace_rgb": "aba28d",
+  "frame": "graphite"
+ },
+ "views": 12
+}

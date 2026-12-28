@@ -1,0 +1,86 @@
+{
+ "id": "B266",
+ "split": "val",
+ "family": "multi_block",
+ "name": "paired-crowns",
+ "parts": [
+  [
+   0,
+   0,
+   40,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   16,
+   20,
+   27,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   40,
+   20,
+   27,
+   "flat",
+   0
+  ],
+  [
+   4,
+   4,
+   12,
+   16,
+   33,
+   "flat",
+   0
+  ],
+  [
+   28,
+   4,
+   36,
+   16,
+   33,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 64,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.15,
+  "extent_m": [
+   40.0,
+   20.0,
+   33.0
+  ],
+  "volume_m3": 19392.0,
+  "genus": 0,
+  "layout_signature": "701e18adf9c523d66c617f7e615bf45f5a83835b6476a862ef8719ec9f5738bf",
+  "graph_components": 3,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 415,
+  "facade": "stucco",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.5,
+  "wall_rgb": "c8c6b7",
+  "glass_rgb": "5f7f95",
+  "roof_rgb": null,
+  "terrace_rgb": "aa9f8c",
+  "frame": "graphite"
+ },
+ "views": 13
+}

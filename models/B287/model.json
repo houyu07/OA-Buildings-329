@@ -1,0 +1,77 @@
+{
+ "id": "B287",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-coach-yard-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   -8,
+   0,
+   0,
+   12,
+   3,
+   "shed_x",
+   3
+  ],
+  [
+   -8,
+   -8,
+   4,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   12,
+   -8,
+   24,
+   0,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 23,
+  "edges": 35,
+  "triangles": 44,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   20.0,
+   13.0
+  ],
+  "volume_m3": 4464.0,
+  "genus": 0,
+  "layout_signature": "77c0ef6ebf553397091cba3e19266f027896474dc368807568bdff7dee915a93",
+  "graph_components": 1,
+  "graph_wl": "998b6a26d6543406ba219d20c231bb91"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 107,
+  "facade": "rainscreen",
+  "pitched": "folded_metal",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.74,
+  "wall_rgb": "c08c60",
+  "glass_rgb": "4f6f80",
+  "roof_rgb": "6e645a",
+  "terrace_rgb": "a8aca1",
+  "frame": "graphite"
+ },
+ "views": 12
+}

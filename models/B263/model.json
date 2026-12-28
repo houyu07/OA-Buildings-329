@@ -1,0 +1,86 @@
+{
+ "id": "B263",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-bowling-green-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   0,
+   12,
+   24,
+   18,
+   3,
+   "flat",
+   0
+  ],
+  [
+   0,
+   18,
+   8,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   16,
+   18,
+   24,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   0,
+   0,
+   12,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 31,
+  "edges": 49,
+  "triangles": 62,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 4392.0,
+  "genus": 0,
+  "layout_signature": "ff48a22213922e025fcb7160f0d089e0d161091bb2f8fd6ee501cce58060a1a3",
+  "graph_components": 1,
+  "graph_wl": "26983c4b563089669e7b7638022df84f"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 125,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.73,
+  "wall_rgb": "bd8564",
+  "glass_rgb": "5a7a88",
+  "roof_rgb": "894434",
+  "terrace_rgb": "8f8e7d",
+  "frame": "light"
+ },
+ "views": 12
+}

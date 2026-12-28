@@ -1,0 +1,95 @@
+{
+ "id": "B289",
+ "split": "train",
+ "family": "multi_block",
+ "name": "library-and-archives",
+ "parts": [
+  [
+   0,
+   0,
+   18,
+   34,
+   9,
+   "flat",
+   0
+  ],
+  [
+   18,
+   12,
+   40,
+   26,
+   6,
+   "flat",
+   0
+  ],
+  [
+   28,
+   0,
+   40,
+   32,
+   15,
+   "gable_y",
+   4
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   24,
+   "flat",
+   0
+  ],
+  [
+   6,
+   22,
+   18,
+   34,
+   18,
+   "flat",
+   0
+  ],
+  [
+   -8,
+   12,
+   0,
+   22,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 47,
+  "edges": 72,
+  "triangles": 94,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.0625,
+  "extent_m": [
+   48.0,
+   34.0,
+   24.0
+  ],
+  "volume_m3": 17292.0,
+  "genus": 0,
+  "layout_signature": "9fcb5d1455b72565a9d9d433c039a2b4dc09b438061f6dbdc93f9313f4d3d98d",
+  "graph_components": 1,
+  "graph_wl": "de23d1644182d8b82c4d0065a355a272"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 386,
+  "facade": "ashlar",
+  "pitched": "shingle",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.24,
+  "wall_rgb": "cbb39b",
+  "glass_rgb": "63808c",
+  "roof_rgb": "685146",
+  "terrace_rgb": "899294",
+  "frame": "light"
+ },
+ "views": 12
+}

@@ -1,0 +1,86 @@
+{
+ "id": "B258",
+ "split": "test",
+ "family": "multi_block",
+ "name": "courtyard-hotel-6",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   30,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   30,
+   0,
+   42,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   18,
+   30,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   -9,
+   30,
+   9,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 40,
+  "triangles": 52,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   39.0,
+   24.0
+  ],
+  "volume_m3": 27810.0,
+  "genus": 0,
+  "layout_signature": "950745d48645316d34503289be59a9dd17e2df1ba07704e676c3e0e5dbd22f63",
+  "graph_components": 1,
+  "graph_wl": "32f1846bef4700fadbc324b862c1f85e"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 623,
+  "facade": "stucco",
+  "pitched": null,
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.23,
+  "wall_rgb": "c6cbb3",
+  "glass_rgb": "66849a",
+  "roof_rgb": null,
+  "terrace_rgb": "b4ac97",
+  "frame": "graphite"
+ },
+ "views": 12
+}

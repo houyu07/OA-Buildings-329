@@ -1,0 +1,77 @@
+{
+ "id": "B262",
+ "split": "train",
+ "family": "multi_block",
+ "name": "campus-lawn-1",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   12,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   12,
+   36,
+   18,
+   "flat",
+   0
+  ],
+  [
+   30,
+   12,
+   42,
+   36,
+   18,
+   "flat",
+   0
+  ],
+  [
+   15,
+   12,
+   27,
+   30,
+   24,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 50,
+  "triangles": 62,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   36.0,
+   24.0
+  ],
+  "volume_m3": 21600.0,
+  "genus": 0,
+  "layout_signature": "090fe71f0553402770cb2ffbba8b32aa048ff25377fe1ad58f7d3e29c1509903",
+  "graph_components": 1,
+  "graph_wl": "fe33ed507ee9e421fe09a79ae9c0579e"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 483,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.19,
+  "wall_rgb": "c3b199",
+  "glass_rgb": "526e79",
+  "roof_rgb": null,
+  "terrace_rgb": "9ba09b",
+  "frame": "light"
+ },
+ "views": 12
+}

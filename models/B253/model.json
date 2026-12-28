@@ -1,0 +1,77 @@
+{
+ "id": "B253",
+ "split": "val",
+ "family": "flat_roof",
+ "name": "forked-hall-5",
+ "parts": [
+  [
+   0,
+   9,
+   36,
+   18,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   9,
+   27,
+   9,
+   "flat",
+   0
+  ],
+  [
+   27,
+   0,
+   36,
+   27,
+   15,
+   "flat",
+   0
+  ],
+  [
+   27,
+   9,
+   42,
+   18,
+   21,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 40,
+  "edges": 60,
+  "triangles": 78,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   42.0,
+   27.0,
+   21.0
+  ],
+  "volume_m3": 9639.0,
+  "genus": 0,
+  "layout_signature": "cfd84bfab3206ce0333ff6d27f1f0ec19f209058a4e4d08a6e7e85b226bd8eea",
+  "graph_components": 1,
+  "graph_wl": "fc553126eddbc815b89011d2c3d63b62"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 199,
+  "facade": "brick",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 4.01,
+  "wall_rgb": "af694d",
+  "glass_rgb": "6f8da0",
+  "roof_rgb": null,
+  "terrace_rgb": "989689",
+  "frame": "bronze"
+ },
+ "views": 12
+}

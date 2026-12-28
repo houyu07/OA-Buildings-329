@@ -1,0 +1,86 @@
+{
+ "id": "B286",
+ "split": "train",
+ "family": "multi_block",
+ "name": "market-yard-3",
+ "parts": [
+  [
+   0,
+   0,
+   48,
+   12,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   12,
+   30,
+   18,
+   "flat",
+   0
+  ],
+  [
+   18,
+   12,
+   30,
+   30,
+   12,
+   "flat",
+   0
+  ],
+  [
+   36,
+   12,
+   48,
+   30,
+   18,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   24,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 35,
+  "edges": 54,
+  "triangles": 68,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.0625,
+  "extent_m": [
+   48.0,
+   30.0,
+   24.0
+  ],
+  "volume_m3": 17712.0,
+  "genus": 0,
+  "layout_signature": "a8b42b6729d6a2ed9f1a253cf1773afeb1d90aaefafde516ec8ca55ac4cef4fd",
+  "graph_components": 1,
+  "graph_wl": "0ad8e1f44a980798a2ab314505607747"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 423,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.97,
+  "wall_rgb": "b8b49e",
+  "glass_rgb": "587a89",
+  "roof_rgb": null,
+  "terrace_rgb": "95877d",
+  "frame": "bronze"
+ },
+ "views": 13
+}

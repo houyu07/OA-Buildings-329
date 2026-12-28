@@ -1,0 +1,86 @@
+{
+ "id": "B270",
+ "split": "train",
+ "family": "multi_block",
+ "name": "harbour-exchange",
+ "parts": [
+  [
+   0,
+   0,
+   38,
+   26,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   26,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   14,
+   38,
+   26,
+   18,
+   "flat",
+   0
+  ],
+  [
+   22,
+   0,
+   38,
+   10,
+   27,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   34,
+   10,
+   33,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 45,
+  "triangles": 62,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.105263,
+  "extent_m": [
+   38.0,
+   26.0,
+   33.0
+  ],
+  "volume_m3": 19740.0,
+  "genus": 0,
+  "layout_signature": "c1c0869a8f45dbe39dcd3d2e40be9cebdba313c70a221f8c187b8fc865be4a00",
+  "graph_components": 1,
+  "graph_wl": "9c051f8a3951e3688b406aa0db58b5ad"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 407,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.2,
+  "wall_rgb": "a2b0af",
+  "glass_rgb": "4d7475",
+  "roof_rgb": null,
+  "terrace_rgb": "b2a690",
+  "frame": "light"
+ },
+ "views": 13
+}

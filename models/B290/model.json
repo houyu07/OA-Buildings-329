@@ -1,0 +1,77 @@
+{
+ "id": "B290",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-basin-court-gable",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "gable_x",
+   4
+  ],
+  [
+   -6,
+   -6,
+   30,
+   18,
+   3,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   -6,
+   0,
+   6,
+   6,
+   "flat",
+   0
+  ],
+  [
+   24,
+   6,
+   30,
+   18,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 49,
+  "triangles": 66,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 5328.0,
+  "genus": 0,
+  "layout_signature": "66ff40d06d341b634b26a74d41fcf990f3a704330d1b071250c5f5aadf7c843e",
+  "graph_components": 1,
+  "graph_wl": "fea72057241662b2f3937cd309f9f81f"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 97,
+  "facade": "ashlar",
+  "pitched": "slate",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.4,
+  "wall_rgb": "aca98f",
+  "glass_rgb": "507486",
+  "roof_rgb": "665855",
+  "terrace_rgb": "8b8581",
+  "frame": "bronze"
+ },
+ "views": 12
+}

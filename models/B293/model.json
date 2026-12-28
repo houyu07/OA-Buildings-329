@@ -1,0 +1,77 @@
+{
+ "id": "B293",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "annex-lake-cabins",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   26,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   10,
+   4,
+   22,
+   10,
+   3,
+   "flat",
+   0
+  ],
+  [
+   10,
+   16,
+   22,
+   22,
+   3,
+   "flat",
+   0
+  ],
+  [
+   16,
+   0,
+   22,
+   4,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 33,
+  "edges": 52,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.115385,
+  "extent_m": [
+   22.0,
+   26.0,
+   9.0
+  ],
+  "volume_m3": 2476.0,
+  "genus": 0,
+  "layout_signature": "fcd33ea087da8efd096f889c195552ca1fb5acfbda5f28fccbae6071a3e7713e",
+  "graph_components": 1,
+  "graph_wl": "72116a2c38c80e050bc76c2b7f61d264"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 61,
+  "facade": "cedar",
+  "pitched": "shingle",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.55,
+  "wall_rgb": "a0683b",
+  "glass_rgb": "4f6473",
+  "roof_rgb": "566870",
+  "terrace_rgb": "b1a497",
+  "frame": "graphite"
+ },
+ "views": 12
+}
