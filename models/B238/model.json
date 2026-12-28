@@ -1,0 +1,77 @@
+{
+ "id": "B238",
+ "split": "train",
+ "family": "multi_block",
+ "name": "botanic-halls-4",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   30,
+   6,
+   "flat",
+   0
+  ],
+  [
+   3,
+   3,
+   15,
+   15,
+   18,
+   "pyramid",
+   6
+  ],
+  [
+   27,
+   15,
+   39,
+   27,
+   18,
+   "pyramid",
+   6
+  ],
+  [
+   18,
+   6,
+   24,
+   24,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 56,
+  "triangles": 64,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   42.0,
+   30.0,
+   24.0
+  ],
+  "volume_m3": 12888.0,
+  "genus": 0,
+  "layout_signature": "1c6337b486c33f22dc6cbd248f78c4242ecf1113bf434ebf5899c3c1f10cde90",
+  "graph_components": 4,
+  "graph_wl": "6f413fd26215cb66053a112c9ee1d2a8"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 343,
+  "facade": "glass",
+  "pitched": "tile",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.57,
+  "wall_rgb": "435a5e",
+  "glass_rgb": "6a9699",
+  "roof_rgb": "637e78",
+  "terrace_rgb": "a8a6a3",
+  "frame": "light"
+ },
+ "views": 13
+}

@@ -1,0 +1,95 @@
+{
+ "id": "B233",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "stepped-entrance-court",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   32,
+   9,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   30,
+   10,
+   12,
+   "flat",
+   0
+  ],
+  [
+   20,
+   10,
+   30,
+   24,
+   15,
+   "flat",
+   0
+  ],
+  [
+   0,
+   24,
+   16,
+   32,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   8,
+   0,
+   18,
+   12,
+   "flat",
+   0
+  ],
+  [
+   20,
+   0,
+   30,
+   10,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 41,
+  "edges": 63,
+  "triangles": 84,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   32.0,
+   18.0
+  ],
+  "volume_m3": 9228.0,
+  "genus": 0,
+  "layout_signature": "99958e48c70b7e24e87af6d2ea535d3225bcd8aa8df9ead1f0b97483bb42a186",
+  "graph_components": 1,
+  "graph_wl": "fdda21d853b7bfd62a41e8b885cdd4bf"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 295,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.42,
+  "wall_rgb": "485365",
+  "glass_rgb": "738ea8",
+  "roof_rgb": null,
+  "terrace_rgb": "888585",
+  "frame": "graphite"
+ },
+ "views": 12
+}

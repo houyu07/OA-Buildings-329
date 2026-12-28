@@ -1,0 +1,77 @@
+{
+ "id": "B245",
+ "split": "test",
+ "family": "flat_roof",
+ "name": "conference-hall",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   20,
+   9,
+   "flat",
+   0
+  ],
+  [
+   4,
+   4,
+   26,
+   16,
+   15,
+   "flat",
+   0
+  ],
+  [
+   8,
+   8,
+   22,
+   12,
+   18,
+   "flat",
+   0
+  ],
+  [
+   10,
+   -6,
+   20,
+   0,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   26.0,
+   18.0
+  ],
+  "volume_m3": 7512.0,
+  "genus": 0,
+  "layout_signature": "d1d82c34cd69ddee62ee60e25f3485de2a29fb1286147975cec7750da89f8382",
+  "graph_components": 3,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 139,
+  "facade": "rainscreen",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.53,
+  "wall_rgb": "4f6e78",
+  "glass_rgb": "8baeb4",
+  "roof_rgb": null,
+  "terrace_rgb": "9b8f7e",
+  "frame": "graphite"
+ },
+ "views": 12
+}

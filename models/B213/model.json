@@ -1,0 +1,77 @@
+{
+ "id": "B213",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "bank-corner-6",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   12,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   12,
+   30,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   18,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   9,
+   0,
+   21,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 25,
+  "edges": 39,
+  "triangles": 46,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.166667,
+  "extent_m": [
+   36.0,
+   30.0,
+   18.0
+  ],
+  "volume_m3": 8208.0,
+  "genus": 0,
+  "layout_signature": "3e31a7f6bfa7591e45e1b20038b99df9d1b810a99ba5b485de7da4414ef0d07c",
+  "graph_components": 1,
+  "graph_wl": "c9b406e7a23a68277e06a749256dc3b5"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 241,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.42,
+  "wall_rgb": "a3a098",
+  "glass_rgb": "587a89",
+  "roof_rgb": null,
+  "terrace_rgb": "a0a397",
+  "frame": "light"
+ },
+ "views": 13
+}

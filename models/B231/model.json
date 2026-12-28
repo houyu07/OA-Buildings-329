@@ -1,0 +1,77 @@
+{
+ "id": "B231",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "hall-quay-office-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   -8,
+   -4,
+   0,
+   16,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -8,
+   4,
+   0,
+   10,
+   15,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   30,
+   6,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 53,
+  "triangles": 66,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.052632,
+  "extent_m": [
+   38.0,
+   20.0,
+   15.0
+  ],
+  "volume_m3": 4668.0,
+  "genus": 0,
+  "layout_signature": "3b194b739d4db9d38ac4d71ea3b7f76afd5b94248835e9ea6e42d07ed9a8ba87",
+  "graph_components": 1,
+  "graph_wl": "093952c81609e94f87afcedd82ea710f"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 138,
+  "facade": "cedar",
+  "pitched": "pantile",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.69,
+  "wall_rgb": "aa6e4b",
+  "glass_rgb": "536f73",
+  "roof_rgb": "505e67",
+  "terrace_rgb": "a7aa9e",
+  "frame": "light"
+ },
+ "views": 12
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B212",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "court-sloped-yard",
+ "parts": [
+  [
+   0,
+   0,
+   26,
+   10,
+   9,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   10,
+   10,
+   26,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   16,
+   10,
+   26,
+   30,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   -10,
+   0,
+   0,
+   18,
+   3,
+   "shed_x",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 52,
+  "triangles": 62,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   30.0,
+   12.0
+  ],
+  "volume_m3": 6190.0,
+  "genus": 0,
+  "layout_signature": "0a585e370e5bd316715334df3120edc9d5efe9603403632d748a829dfd7e60e7",
+  "graph_components": 1,
+  "graph_wl": "5fab1e7c951e72c4012241914072a012"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 129,
+  "facade": "ashlar",
+  "pitched": "slate",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.81,
+  "wall_rgb": "b6ac99",
+  "glass_rgb": "567487",
+  "roof_rgb": "6c5d53",
+  "terrace_rgb": "979385",
+  "frame": "graphite"
+ },
+ "views": 12
+}

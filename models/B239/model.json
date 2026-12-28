@@ -1,0 +1,77 @@
+{
+ "id": "B239",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-wraparound-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   -6,
+   -6,
+   0,
+   18,
+   3,
+   "flat",
+   0
+  ],
+  [
+   0,
+   -6,
+   12,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   18,
+   18,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 20,
+  "edges": 30,
+  "triangles": 42,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 4140.0,
+  "genus": 0,
+  "layout_signature": "62cbea9693dc7adf22199a53b17f33ce45bb250f18e767ca1be45c477b74137b",
+  "graph_components": 1,
+  "graph_wl": "e686741d2b2d539815fc0f436a81a1d5"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 93,
+  "facade": "clapboard",
+  "pitched": "tile",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.12,
+  "wall_rgb": "bcb5a6",
+  "glass_rgb": "57718a",
+  "roof_rgb": "86463a",
+  "terrace_rgb": "80837a",
+  "frame": "graphite"
+ },
+ "views": 12
+}

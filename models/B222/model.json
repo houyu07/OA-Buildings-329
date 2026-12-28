@@ -1,0 +1,86 @@
+{
+ "id": "B222",
+ "split": "test",
+ "family": "multi_block",
+ "name": "market-yard-4",
+ "parts": [
+  [
+   0,
+   0,
+   48,
+   12,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   12,
+   30,
+   18,
+   "flat",
+   0
+  ],
+  [
+   18,
+   12,
+   30,
+   30,
+   12,
+   "flat",
+   0
+  ],
+  [
+   36,
+   12,
+   48,
+   30,
+   18,
+   "flat",
+   0
+  ],
+  [
+   0,
+   30,
+   30,
+   39,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 60,
+  "triangles": 82,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.0625,
+  "extent_m": [
+   48.0,
+   39.0,
+   18.0
+  ],
+  "volume_m3": 17982.0,
+  "genus": 1,
+  "layout_signature": "3b79ef32b7b5f9bc2012cc10b8318c7fa489670d9630e91f5e16c69834ffcc06",
+  "graph_components": 1,
+  "graph_wl": "04b88d812500db3202f55589dc2338f0"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 318,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.89,
+  "wall_rgb": "989a9d",
+  "glass_rgb": "4e677b",
+  "roof_rgb": null,
+  "terrace_rgb": "8f867b",
+  "frame": "light"
+ },
+ "views": 12
+}

@@ -1,0 +1,86 @@
+{
+ "id": "B223",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "hall-cloister-garden-hip",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "hip_x",
+   4
+  ],
+  [
+   0,
+   -14,
+   6,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   6,
+   -14,
+   24,
+   -8,
+   3,
+   "flat",
+   0
+  ],
+  [
+   18,
+   -8,
+   24,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   8,
+   12,
+   16,
+   18,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 33,
+  "edges": 52,
+  "triangles": 74,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   24.0,
+   32.0,
+   13.0
+  ],
+  "volume_m3": 4224.0,
+  "genus": 1,
+  "layout_signature": "3c7ae696788444a463d610abf1bec458b15f3c29f286d3f2f87031799b24c445",
+  "graph_components": 1,
+  "graph_wl": "fb64c507fd39df46043381d28ebc526c"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 114,
+  "facade": "cedar",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.8,
+  "wall_rgb": "aa805e",
+  "glass_rgb": "547e87",
+  "roof_rgb": "56545e",
+  "terrace_rgb": "928c7d",
+  "frame": "bronze"
+ },
+ "views": 12
+}

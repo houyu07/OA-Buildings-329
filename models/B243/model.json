@@ -1,0 +1,77 @@
+{
+ "id": "B243",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "pyramid-estate",
+ "parts": [
+  [
+   0,
+   0,
+   16,
+   16,
+   9,
+   "pyramid",
+   5
+  ],
+  [
+   -8,
+   -4,
+   0,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   16,
+   -4,
+   24,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   -8,
+   12,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 37,
+  "edges": 60,
+  "triangles": 70,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   28.0,
+   14.0
+  ],
+  "volume_m3": 5226.6667,
+  "genus": 0,
+  "layout_signature": "88179dd18ecf9c09bd815715211bf343028a46dbdddb858a2d9a6b918c54f976",
+  "graph_components": 1,
+  "graph_wl": "b6cfa535264e03bc2fa1b87a76805d59"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 120,
+  "facade": "cedar",
+  "pitched": "tile",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.79,
+  "wall_rgb": "b4846a",
+  "glass_rgb": "577887",
+  "roof_rgb": "4e545c",
+  "terrace_rgb": "ada9a0",
+  "frame": "light"
+ },
+ "views": 13
+}

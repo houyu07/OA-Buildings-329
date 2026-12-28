@@ -1,0 +1,77 @@
+{
+ "id": "B219",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "sunroom",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   12,
+   6,
+   "pyramid",
+   4
+  ],
+  [
+   -6,
+   2,
+   0,
+   10,
+   3,
+   "shed_x",
+   2
+  ],
+  [
+   2,
+   -6,
+   10,
+   0,
+   3,
+   "shed_y",
+   2
+  ],
+  [
+   12,
+   4,
+   16,
+   8,
+   4,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 33,
+  "edges": 52,
+  "triangles": 62,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.090909,
+  "extent_m": [
+   22.0,
+   18.0,
+   10.0
+  ],
+  "volume_m3": 1504.0,
+  "genus": 0,
+  "layout_signature": "fb97fc40702741559408f5f85c75ea2f758e413077b501dad67a0466c88e525f",
+  "graph_components": 1,
+  "graph_wl": "e6457344ea02f51ceea53a1981af4605"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 45,
+  "facade": "ashlar",
+  "pitched": "folded_metal",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.64,
+  "wall_rgb": "c5b797",
+  "glass_rgb": "536b7a",
+  "roof_rgb": "9c6248",
+  "terrace_rgb": "a8aa9c",
+  "frame": "graphite"
+ },
+ "views": 12
+}

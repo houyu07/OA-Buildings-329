@@ -1,0 +1,77 @@
+{
+ "id": "B235",
+ "split": "val",
+ "family": "simple_pitched",
+ "name": "hall-manor-terraces-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   0,
+   -12,
+   8,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   -12,
+   0,
+   6,
+   3,
+   "flat",
+   0
+  ],
+  [
+   8,
+   -6,
+   16,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 39,
+  "triangles": 50,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 4212.0,
+  "genus": 0,
+  "layout_signature": "752d7cbc50232d2a9dbf10678858930a2be0eb39eca28c267abf95684a4959dd",
+  "graph_components": 1,
+  "graph_wl": "766befc659e4c5646f21c512df0b7064"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 86,
+  "facade": "ashlar",
+  "pitched": "slate",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.55,
+  "wall_rgb": "bab08e",
+  "glass_rgb": "51707a",
+  "roof_rgb": "956041",
+  "terrace_rgb": "837f82",
+  "frame": "graphite"
+ },
+ "views": 12
+}

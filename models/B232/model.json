@@ -1,0 +1,77 @@
+{
+ "id": "B232",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "court-high-cloister",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   12,
+   12,
+   "hip_x",
+   4
+  ],
+  [
+   0,
+   -16,
+   10,
+   0,
+   6,
+   "gable_y",
+   4
+  ],
+  [
+   22,
+   -16,
+   32,
+   0,
+   6,
+   "gable_y",
+   4
+  ],
+  [
+   6,
+   -22,
+   26,
+   -16,
+   3,
+   "hip_x",
+   2
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 62,
+  "triangles": 78,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.088235,
+  "extent_m": [
+   32.0,
+   34.0,
+   16.0
+  ],
+  "volume_m3": 8308.0,
+  "genus": 1,
+  "layout_signature": "07cad0ff825eb7010ad832dd938c958c0068e2b3271a90ac89d8dec621e70ba7",
+  "graph_components": 1,
+  "graph_wl": "fc912c3ad352b7af70b359868e151d99"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 128,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.96,
+  "wall_rgb": "c0875a",
+  "glass_rgb": "657d8c",
+  "roof_rgb": "8d4134",
+  "terrace_rgb": "929181",
+  "frame": "bronze"
+ },
+ "views": 12
+}

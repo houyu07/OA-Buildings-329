@@ -1,0 +1,86 @@
+{
+ "id": "B230",
+ "split": "val",
+ "family": "multi_block",
+ "name": "diagonal-plaza-4",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   24,
+   9,
+   "flat",
+   0
+  ],
+  [
+   18,
+   12,
+   42,
+   36,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   27,
+   "flat",
+   0
+  ],
+  [
+   30,
+   24,
+   42,
+   36,
+   21,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   24,
+   12,
+   15,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 29,
+  "edges": 44,
+  "triangles": 66,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   42.0,
+   36.0,
+   27.0
+  ],
+  "volume_m3": 14904.0,
+  "genus": 0,
+  "layout_signature": "8f17e9bbc2862b4cfa7b317ff8eccf8303e970035964c90a83baf042d1b457f2",
+  "graph_components": 1,
+  "graph_wl": "ab549ceaf09e82ac7194f54f778b9eb7"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 411,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.51,
+  "wall_rgb": "b9a98e",
+  "glass_rgb": "496a7f",
+  "roof_rgb": null,
+  "terrace_rgb": "8e8982",
+  "frame": "bronze"
+ },
+ "views": 13
+}

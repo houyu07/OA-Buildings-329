@@ -1,0 +1,86 @@
+{
+ "id": "B250",
+ "split": "train",
+ "family": "multi_block",
+ "name": "gateway-mall-1",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   30,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   30,
+   21,
+   "flat",
+   0
+  ],
+  [
+   12,
+   18,
+   42,
+   30,
+   15,
+   "flat",
+   0
+  ],
+  [
+   30,
+   0,
+   42,
+   12,
+   27,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   36,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 39,
+  "triangles": 58,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   42.0,
+   30.0,
+   36.0
+  ],
+  "volume_m3": 21384.0,
+  "genus": 0,
+  "layout_signature": "97247598405f212b6feef20ca3bc44f028080249c10dac1aed62743e2fd55a1b",
+  "graph_components": 1,
+  "graph_wl": "abe837eb3c4582d08ab12e4a776b1474"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 466,
+  "facade": "brick",
+  "pitched": null,
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.18,
+  "wall_rgb": "b0846b",
+  "glass_rgb": "507a76",
+  "roof_rgb": null,
+  "terrace_rgb": "849193",
+  "frame": "graphite"
+ },
+ "views": 13
+}

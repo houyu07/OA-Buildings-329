@@ -1,0 +1,68 @@
+{
+ "id": "B240",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "court-staggered-port",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   24,
+   6,
+   "gable_y",
+   4
+  ],
+  [
+   10,
+   8,
+   22,
+   30,
+   9,
+   "hip_y",
+   4
+  ],
+  [
+   10,
+   -4,
+   32,
+   8,
+   6,
+   "gable_x",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 29,
+  "edges": 47,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.088235,
+  "extent_m": [
+   32.0,
+   34.0,
+   13.0
+  ],
+  "volume_m3": 6708.0,
+  "genus": 0,
+  "layout_signature": "7750b018853e6d037a889416b3ede090ffba07c570b1e3feeab349905372650b",
+  "graph_components": 1,
+  "graph_wl": "034ad5e4fff04157eb28f31ecd91fdfe"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 93,
+  "facade": "ashlar",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.93,
+  "wall_rgb": "a7a193",
+  "glass_rgb": "5d7d88",
+  "roof_rgb": "596c6a",
+  "terrace_rgb": "b5a392",
+  "frame": "bronze"
+ },
+ "views": 12
+}

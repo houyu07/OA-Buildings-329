@@ -1,0 +1,77 @@
+{
+ "id": "B244",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "court-lane-houses",
+ "parts": [
+  [
+   0,
+   0,
+   8,
+   24,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   8,
+   6,
+   16,
+   30,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   16,
+   0,
+   24,
+   24,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   24,
+   6,
+   32,
+   30,
+   6,
+   "gable_y",
+   3
+  ]
+ ],
+ "geometry": {
+  "vertices": 40,
+  "edges": 63,
+  "triangles": 76,
+  "min_edge_m": 5.0,
+  "min_edge_relative": 0.15625,
+  "extent_m": [
+   32.0,
+   30.0,
+   9.0
+  ],
+  "volume_m3": 5760.0,
+  "genus": 0,
+  "layout_signature": "7bb0b66128f168fedfde17958e0a2bd3b8fcaef7ee1717bfdd0b2f5ee3729613",
+  "graph_components": 1,
+  "graph_wl": "7de4569100d1f319de4c5fdbdc536bf7"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 83,
+  "facade": "clapboard",
+  "pitched": "pantile",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.5,
+  "wall_rgb": "8fa9a4",
+  "glass_rgb": "516873",
+  "roof_rgb": "525f6c",
+  "terrace_rgb": "7f7e77",
+  "frame": "graphite"
+ },
+ "views": 12
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B249",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "civic-stair-4",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   21,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   21,
+   0,
+   30,
+   30,
+   18,
+   "flat",
+   0
+  ],
+  [
+   0,
+   18,
+   12,
+   30,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 25,
+  "edges": 38,
+  "triangles": 48,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   30.0,
+   18.0
+  ],
+  "volume_m3": 10044.0,
+  "genus": 0,
+  "layout_signature": "fbf5a34c738319222bc8dce422b426cc8edd8f5a9812126772577e7e4d1e6571",
+  "graph_components": 1,
+  "graph_wl": "e49a1bc1f17e00598fab4194d11c214b"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 203,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 3.17,
+  "wall_rgb": "969e9f",
+  "glass_rgb": "566e7f",
+  "roof_rgb": null,
+  "terrace_rgb": "8b8681",
+  "frame": "bronze"
+ },
+ "views": 13
+}

@@ -1,0 +1,86 @@
+{
+ "id": "B220",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-abbey-hiphall",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   0,
+   -8,
+   8,
+   16,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   24,
+   -14,
+   32,
+   4,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   12,
+   4,
+   20,
+   16,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   8,
+   -8,
+   18,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 39,
+  "edges": 64,
+  "triangles": 82,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   30.0,
+   9.0
+  ],
+  "volume_m3": 4472.0,
+  "genus": 0,
+  "layout_signature": "b52357c444a6079e9f185b72b0989da324f140eed487ca309b7340cf960ee4b7",
+  "graph_components": 1,
+  "graph_wl": "7ba42f365df77eb5911986eb38ae9364"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 113,
+  "facade": "ashlar",
+  "pitched": "tile",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.76,
+  "wall_rgb": "c7af9a",
+  "glass_rgb": "657c92",
+  "roof_rgb": "62473f",
+  "terrace_rgb": "9a8e83",
+  "frame": "light"
+ },
+ "views": 12
+}

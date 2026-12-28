@@ -1,0 +1,77 @@
+{
+ "id": "B216",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "court-corner-basilica",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   30,
+   9,
+   "gable_y",
+   4
+  ],
+  [
+   -12,
+   6,
+   0,
+   18,
+   6,
+   "hip_x",
+   4
+  ],
+  [
+   12,
+   18,
+   26,
+   30,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   12,
+   0,
+   20,
+   10,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 54,
+  "triangles": 68,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   30.0,
+   13.0
+  ],
+  "volume_m3": 6550.56,
+  "genus": 0,
+  "layout_signature": "0889e058ebbc3522bf81ba4b3efd86066c53597f2e44e368fa8e9737c0a2a578",
+  "graph_components": 1,
+  "graph_wl": "bd0ed4cf1b93999e0c6c8c6fecc79f88"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 115,
+  "facade": "rainscreen",
+  "pitched": "folded_metal",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.23,
+  "wall_rgb": "be845b",
+  "glass_rgb": "4d687a",
+  "roof_rgb": "6b5b59",
+  "terrace_rgb": "938a7d",
+  "frame": "graphite"
+ },
+ "views": 12
+}

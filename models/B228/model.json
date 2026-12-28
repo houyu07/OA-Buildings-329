@@ -1,0 +1,77 @@
+{
+ "id": "B228",
+ "split": "val",
+ "family": "complex_pitched",
+ "name": "court-brick-kilns",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   8,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   8,
+   24,
+   16,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   -12,
+   0,
+   0,
+   24,
+   9,
+   "hip_y",
+   4
+  ],
+  [
+   12,
+   -8,
+   24,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 46,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   32.0,
+   13.0
+  ],
+  "volume_m3": 6240.0,
+  "genus": 0,
+  "layout_signature": "5b451df7ad59d3a37d845d01aecf707ad7bd080e9897e3e97285c8620ebafc43",
+  "graph_components": 1,
+  "graph_wl": "23d972bcd1b80da6731203d1dd1d87e2"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 105,
+  "facade": "ashlar",
+  "pitched": "pantile",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 3.08,
+  "wall_rgb": "b9b293",
+  "glass_rgb": "52717b",
+  "roof_rgb": "8d5639",
+  "terrace_rgb": "83857b",
+  "frame": "bronze"
+ },
+ "views": 13
+}

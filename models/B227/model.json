@@ -1,0 +1,77 @@
+{
+ "id": "B227",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "hall-offset-villa-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   -8,
+   6,
+   0,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   24,
+   -6,
+   30,
+   6,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   -4,
+   12,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 52,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   24.0,
+   13.0
+  ],
+  "volume_m3": 4272.0,
+  "genus": 0,
+  "layout_signature": "2cf55ea99cfde96726f1d7bef17f0e96d542dae15c5348bd29566bb2e4ea24ab",
+  "graph_components": 1,
+  "graph_wl": "af69f95f14905785df54c278f78e95ab"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 119,
+  "facade": "clapboard",
+  "pitched": "shingle",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.07,
+  "wall_rgb": "8fa4a1",
+  "glass_rgb": "5b6d83",
+  "roof_rgb": "505c69",
+  "terrace_rgb": "7e868a",
+  "frame": "bronze"
+ },
+ "views": 12
+}

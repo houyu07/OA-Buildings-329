@@ -1,0 +1,77 @@
+{
+ "id": "B226",
+ "split": "test",
+ "family": "multi_block",
+ "name": "ice-rink-3",
+ "parts": [
+  [
+   0,
+   0,
+   36,
+   18,
+   12,
+   "gable_x",
+   6
+  ],
+  [
+   0,
+   18,
+   36,
+   30,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   18,
+   12,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   -9,
+   24,
+   0,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 27,
+  "edges": 41,
+  "triangles": 50,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.076923,
+  "extent_m": [
+   36.0,
+   39.0,
+   24.0
+  ],
+  "volume_m3": 16740.0,
+  "genus": 0,
+  "layout_signature": "7151076b02f38e7615241810a7a0937520d9349d89ba2d2b318f72cf8e26a249",
+  "graph_components": 1,
+  "graph_wl": "add5e0f715c66b346577e2254aaa20ca"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 206,
+  "facade": "stucco",
+  "pitched": "pantile",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.65,
+  "wall_rgb": "b6b8a3",
+  "glass_rgb": "56718d",
+  "roof_rgb": "734e43",
+  "terrace_rgb": "adaea0",
+  "frame": "light"
+ },
+ "views": 13
+}

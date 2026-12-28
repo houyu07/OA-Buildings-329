@@ -1,0 +1,77 @@
+{
+ "id": "B214",
+ "split": "train",
+ "family": "multi_block",
+ "name": "block-and-hall-6",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   24,
+   27,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   42,
+   24,
+   12,
+   "gable_y",
+   6
+  ],
+  [
+   -9,
+   6,
+   0,
+   18,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 39,
+  "triangles": 52,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.117647,
+  "extent_m": [
+   51.0,
+   24.0,
+   27.0
+  ],
+  "volume_m3": 17928.0,
+  "genus": 0,
+  "layout_signature": "602c18f76d116d60c31e209f0e8c2d93c3feb1c35779ee03bbe11a5a2b9e3ba1",
+  "graph_components": 1,
+  "graph_wl": "7101f963720a215ec9f4d65d6d5eb437"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 305,
+  "facade": "rainscreen",
+  "pitched": "pantile",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.51,
+  "wall_rgb": "5c7b89",
+  "glass_rgb": "98b7be",
+  "roof_rgb": "48616b",
+  "terrace_rgb": "a3a19d",
+  "frame": "light"
+ },
+ "views": 12
+}

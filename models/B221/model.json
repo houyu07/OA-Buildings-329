@@ -1,0 +1,86 @@
+{
+ "id": "B221",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "atrium-steps-4",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   9,
+   24,
+   15,
+   "flat",
+   0
+  ],
+  [
+   21,
+   0,
+   30,
+   24,
+   15,
+   "flat",
+   0
+  ],
+  [
+   9,
+   15,
+   21,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   21,
+   18,
+   36,
+   24,
+   21,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 39,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   24.0,
+   21.0
+  ],
+  "volume_m3": 9936.0,
+  "genus": 0,
+  "layout_signature": "b35b0c9f79f9b769dd29a2a3ef4d2e3c037f4b6907d2f9605841e6ccb2d1d026",
+  "graph_components": 1,
+  "graph_wl": "abe837eb3c4582d08ab12e4a776b1474"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 213,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.62,
+  "wall_rgb": "b4ac98",
+  "glass_rgb": "537683",
+  "roof_rgb": null,
+  "terrace_rgb": "879797",
+  "frame": "bronze"
+ },
+ "views": 13
+}

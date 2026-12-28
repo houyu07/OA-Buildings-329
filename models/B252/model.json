@@ -1,0 +1,77 @@
+{
+ "id": "B252",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "pilgrims-hall",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   24,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   -8,
+   7,
+   18,
+   17,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   2,
+   -4,
+   8,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   0,
+   24,
+   10,
+   34,
+   9,
+   "pyramid",
+   4
+  ]
+ ],
+ "geometry": {
+  "vertices": 42,
+  "edges": 71,
+  "triangles": 84,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.052632,
+  "extent_m": [
+   26.0,
+   38.0,
+   13.0
+  ],
+  "volume_m3": 4155.3333,
+  "genus": 0,
+  "layout_signature": "1169b919a55d6e7f53cede899564035edaf72e8f4ebdf1d718cf958bbcfab55a",
+  "graph_components": 1,
+  "graph_wl": "779c00afab484912697428b1a3aca3be"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 107,
+  "facade": "stucco",
+  "pitched": "slate",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.64,
+  "wall_rgb": "d1ba93",
+  "glass_rgb": "567382",
+  "roof_rgb": "a2482c",
+  "terrace_rgb": "918878",
+  "frame": "graphite"
+ },
+ "views": 12
+}

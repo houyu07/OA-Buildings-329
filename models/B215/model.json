@@ -1,0 +1,77 @@
+{
+ "id": "B215",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "annex-split-yard",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   24,
+   6,
+   "gable_y",
+   4
+  ],
+  [
+   -8,
+   -6,
+   0,
+   12,
+   3,
+   "flat",
+   0
+  ],
+  [
+   12,
+   10,
+   22,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   18,
+   -4,
+   22,
+   10,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 46,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   30.0,
+   10.0
+  ],
+  "volume_m3": 3744.0,
+  "genus": 0,
+  "layout_signature": "9e5449c111c76f7ac3db8c93e0b17e1ad9240123142f0bbabbb4021c6314b991",
+  "graph_components": 1,
+  "graph_wl": "035b186cb65ffd4b12a03480d435b399"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 68,
+  "facade": "stucco",
+  "pitched": "tile",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.57,
+  "wall_rgb": "babea3",
+  "glass_rgb": "526c83",
+  "roof_rgb": "785951",
+  "terrace_rgb": "b09e93",
+  "frame": "light"
+ },
+ "views": 13
+}

@@ -1,0 +1,86 @@
+{
+ "id": "B224",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-chapters-hiphall",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   10,
+   9,
+   "hip_x",
+   3
+  ],
+  [
+   0,
+   10,
+   10,
+   28,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   20,
+   10,
+   30,
+   28,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   10,
+   20,
+   20,
+   28,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   8,
+   -6,
+   22,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 64,
+  "triangles": 84,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.088235,
+  "extent_m": [
+   30.0,
+   34.0,
+   12.0
+  ],
+  "volume_m3": 6626.4,
+  "genus": 1,
+  "layout_signature": "2eaecb8068020b24a2ad0b9c2ad1aee92152ce3a3e63cc426e4eeda2fc810387",
+  "graph_components": 1,
+  "graph_wl": "ba6ec2e9fb57f0161417a97fae008cfd"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 124,
+  "facade": "cedar",
+  "pitched": "slate",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 3.05,
+  "wall_rgb": "a76e46",
+  "glass_rgb": "4e6274",
+  "roof_rgb": "586b74",
+  "terrace_rgb": "829697",
+  "frame": "bronze"
+ },
+ "views": 12
+}

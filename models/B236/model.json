@@ -1,0 +1,77 @@
+{
+ "id": "B236",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "court-gable-stair",
+ "parts": [
+  [
+   0,
+   0,
+   28,
+   10,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   0,
+   10,
+   20,
+   20,
+   9,
+   "gable_x",
+   3
+  ],
+  [
+   0,
+   20,
+   12,
+   30,
+   12,
+   "gable_x",
+   3
+  ],
+  [
+   20,
+   10,
+   28,
+   20,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 48,
+  "triangles": 58,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   28.0,
+   30.0,
+   15.0
+  ],
+  "volume_m3": 6010.0,
+  "genus": 0,
+  "layout_signature": "8180fcc4d03fda827693f978fe3e11bc6be3a1cfadfce4e67d364f87abeeabc0",
+  "graph_components": 1,
+  "graph_wl": "bb3d6bf24f79ed9998504ff38238ff84"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 101,
+  "facade": "cedar",
+  "pitched": "tile",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.52,
+  "wall_rgb": "9e644a",
+  "glass_rgb": "80a1ac",
+  "roof_rgb": "534345",
+  "terrace_rgb": "8b8371",
+  "frame": "light"
+ },
+ "views": 12
+}

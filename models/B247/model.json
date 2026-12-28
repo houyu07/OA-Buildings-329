@@ -1,0 +1,77 @@
+{
+ "id": "B247",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "annex-library-hall",
+ "parts": [
+  [
+   0,
+   0,
+   14,
+   24,
+   6,
+   "hip_y",
+   5
+  ],
+  [
+   -12,
+   6,
+   0,
+   18,
+   3,
+   "flat",
+   0
+  ],
+  [
+   14,
+   0,
+   22,
+   24,
+   3,
+   "flat",
+   0
+  ],
+  [
+   22,
+   8,
+   28,
+   16,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 51,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.075,
+  "extent_m": [
+   40.0,
+   24.0,
+   11.0
+  ],
+  "volume_m3": 3988.6667,
+  "genus": 0,
+  "layout_signature": "3c38fc61e7a16f1a3f428e6aa714d4a47ac8dcb575b498f08aad77f045c245ee",
+  "graph_components": 1,
+  "graph_wl": "c58f52d078cf493789c48ff1159ec548"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 64,
+  "facade": "ashlar",
+  "pitched": "slate",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.48,
+  "wall_rgb": "a89d95",
+  "glass_rgb": "5c7b88",
+  "roof_rgb": "617871",
+  "terrace_rgb": "a99f8c",
+  "frame": "light"
+ },
+ "views": 12
+}

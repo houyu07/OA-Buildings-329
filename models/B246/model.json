@@ -1,0 +1,77 @@
+{
+ "id": "B246",
+ "split": "train",
+ "family": "multi_block",
+ "name": "atlas-house-6",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   30,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   27,
+   "flat",
+   0
+  ],
+  [
+   18,
+   18,
+   30,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   9,
+   30,
+   30,
+   39,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 43,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.076923,
+  "extent_m": [
+   30.0,
+   39.0,
+   27.0
+  ],
+  "volume_m3": 15120.0,
+  "genus": 0,
+  "layout_signature": "d9f64952eef86d22d7e0a794a17905dfe82a58bb858c060771b435ce21749c5a",
+  "graph_components": 1,
+  "graph_wl": "4e00c0beba90806ac9801f74899b2b34"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 266,
+  "facade": "brick",
+  "pitched": null,
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.49,
+  "wall_rgb": "955b50",
+  "glass_rgb": "7b9fa9",
+  "roof_rgb": null,
+  "terrace_rgb": "a5a09c",
+  "frame": "bronze"
+ },
+ "views": 13
+}
