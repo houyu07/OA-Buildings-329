@@ -1,0 +1,61 @@
+{
+ "id": "B082",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "stepped-ridges",
+ "parts": [
+  [
+   0,
+   0,
+   20,
+   10,
+   9,
+   "hip_x",
+   3
+  ],
+  [
+   3,
+   -8,
+   17,
+   0,
+   6,
+   "hip_x",
+   2
+  ],
+  [
+   6,
+   -14,
+   14,
+   -8,
+   3,
+   "gable_x",
+   2
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 49,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.125,
+  "extent_m": [
+   20.0,
+   24.0,
+   12.0
+  ],
+  "volume_m3": 3004.6667,
+  "genus": 0,
+  "layout_signature": "26d2155df6c90cc723eb7d90b838d212447146d3713903960c3af170214d0dad",
+  "graph_components": 1,
+  "graph_wl": "71f44795eb442a9aa31d44af3d6b8e94"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 75,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

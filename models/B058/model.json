@@ -1,0 +1,70 @@
+{
+ "id": "B058",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "promenade",
+ "parts": [
+  [
+   0,
+   0,
+   8,
+   14,
+   6,
+   "flat",
+   0
+  ],
+  [
+   8,
+   0,
+   16,
+   18,
+   9,
+   "flat",
+   0
+  ],
+  [
+   16,
+   0,
+   24,
+   22,
+   12,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   32,
+   26,
+   15,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 39,
+  "triangles": 52,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   26.0,
+   15.0
+  ],
+  "volume_m3": 7200.0,
+  "genus": 0,
+  "layout_signature": "65d34bc8972899a2165158dffb69b85bbf2bf4587dcab14014b76285b9fef565",
+  "graph_components": 1,
+  "graph_wl": "abe837eb3c4582d08ab12e4a776b1474"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 241,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

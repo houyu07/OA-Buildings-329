@@ -1,0 +1,79 @@
+{
+ "id": "B073",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "inner-garden",
+ "parts": [
+  [
+   0,
+   0,
+   28,
+   8,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   20,
+   28,
+   28,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   8,
+   8,
+   20,
+   9,
+   "flat",
+   0
+  ],
+  [
+   20,
+   8,
+   28,
+   20,
+   9,
+   "flat",
+   0
+  ],
+  [
+   8,
+   -5,
+   20,
+   0,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 62,
+  "min_edge_m": 5.0,
+  "min_edge_relative": 0.151515,
+  "extent_m": [
+   28.0,
+   33.0,
+   9.0
+  ],
+  "volume_m3": 6120.0,
+  "genus": 1,
+  "layout_signature": "c8361a1b1b8e43c1815bac55c0397ce85da8b696a37c8e0a55170d871d92cf4a",
+  "graph_components": 2,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 175,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

@@ -1,0 +1,71 @@
+{
+ "id": "B055",
+ "split": "train",
+ "family": "interconnected",
+ "name": "roof-passage",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   21,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   26,
+   14,
+   21,
+   "flat",
+   0,
+   15
+  ],
+  [
+   26,
+   3,
+   38,
+   11,
+   33,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 52,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   14.0,
+   33.0
+  ],
+  "volume_m3": 9816.0,
+  "genus": 0,
+  "layout_signature": "38b4c7c751d10e6414320574cbe30a8448c48fd81d1d9568f9ab8d82a2fdaf94",
+  "graph_components": 1,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 319,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

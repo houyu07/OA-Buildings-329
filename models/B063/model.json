@@ -1,0 +1,61 @@
+{
+ "id": "B063",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "ziggurat",
+ "parts": [
+  [
+   0,
+   0,
+   26,
+   26,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   4,
+   22,
+   22,
+   12,
+   "flat",
+   0
+  ],
+  [
+   8,
+   8,
+   18,
+   18,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 44,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.230769,
+  "extent_m": [
+   26.0,
+   26.0,
+   18.0
+  ],
+  "volume_m3": 6600.0,
+  "genus": 0,
+  "layout_signature": "9e732e2c30dd49cdc6df65c44f66172a4c68ce263c9c758da275064f58d318c3",
+  "graph_components": 3,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 151,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

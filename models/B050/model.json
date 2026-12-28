@@ -1,0 +1,81 @@
+{
+ "id": "B050",
+ "split": "train",
+ "family": "interconnected",
+ "name": "cross-campus",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   13,
+   22,
+   25,
+   34,
+   24,
+   "flat",
+   0
+  ],
+  [
+   16,
+   10,
+   22,
+   22,
+   18,
+   "flat",
+   0,
+   15
+  ]
+ ],
+ "geometry": {
+  "vertices": 40,
+  "edges": 60,
+  "triangles": 76,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   34.0,
+   30.0
+  ],
+  "volume_m3": 13500.0,
+  "genus": 0,
+  "layout_signature": "2e53139e8a341653e1b665067fd372b17e508cc9771b2e7b05549535af1d833c",
+  "graph_components": 4,
+  "graph_wl": "fc553126eddbc815b89011d2c3d63b62"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 698,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

@@ -1,0 +1,70 @@
+{
+ "id": "B067",
+ "split": "val",
+ "family": "complex_pitched",
+ "name": "farmstead",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   22,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   5,
+   12,
+   24,
+   22,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   14,
+   6,
+   21,
+   12,
+   3,
+   "flat",
+   0
+  ],
+  [
+   -5,
+   0,
+   0,
+   8,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 31,
+  "edges": 48,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.103448,
+  "extent_m": [
+   29.0,
+   22.0,
+   9.0
+  ],
+  "volume_m3": 2971.0,
+  "genus": 0,
+  "layout_signature": "0401275ae90b263868a80ede3aeabf8d1602bcafbc6842518ce99bd048ea96a3",
+  "graph_components": 1,
+  "graph_wl": "c4b75bed32e394c1d4ca0812d6b24706"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 65,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

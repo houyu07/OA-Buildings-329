@@ -1,0 +1,79 @@
+{
+ "id": "B084",
+ "split": "train",
+ "family": "multi_block",
+ "name": "residential-court",
+ "parts": [
+  [
+   0,
+   0,
+   36,
+   32,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   11,
+   32,
+   21,
+   "flat",
+   0
+  ],
+  [
+   25,
+   0,
+   36,
+   32,
+   21,
+   "flat",
+   0
+  ],
+  [
+   11,
+   21,
+   25,
+   32,
+   21,
+   "flat",
+   0
+  ],
+  [
+   11,
+   0,
+   25,
+   8,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 20,
+  "edges": 30,
+  "triangles": 46,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.166667,
+  "extent_m": [
+   36.0,
+   32.0,
+   21.0
+  ],
+  "volume_m3": 20454.0,
+  "genus": 0,
+  "layout_signature": "33611dbc320b243d6febbdfcf5e842e1b6a24602d1dcefb55db0e2e5afa4ec3b",
+  "graph_components": 1,
+  "graph_wl": "5f06b139acae712dcea8a46d9c65cb18"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 423,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

@@ -1,0 +1,80 @@
+{
+ "id": "B065",
+ "split": "train",
+ "family": "interconnected",
+ "name": "urban-gate",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   18,
+   "flat",
+   0,
+   12
+  ],
+  [
+   0,
+   0,
+   38,
+   14,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   7,
+   36,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 64,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.157895,
+  "extent_m": [
+   38.0,
+   14.0,
+   36.0
+  ],
+  "volume_m3": 11760.0,
+  "genus": 1,
+  "layout_signature": "5ee3cdb695b9b7f0f11b80f6656a92085970d4aef345c6f20b75367cf032ea91",
+  "graph_components": 2,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 379,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

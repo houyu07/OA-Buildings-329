@@ -1,0 +1,70 @@
+{
+ "id": "B077",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "brickworks",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   24,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   10,
+   4,
+   20,
+   24,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   20,
+   8,
+   30,
+   24,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   10,
+   0,
+   20,
+   4,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 40,
+  "triangles": 50,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   24.0,
+   9.0
+  ],
+  "volume_m3": 4620.0,
+  "genus": 0,
+  "layout_signature": "ebb41088ab6abd2e12a07522fd4d36bfe257a3a4ef17eec1423ea8af9642296a",
+  "graph_components": 1,
+  "graph_wl": "aae7ff00c56a4cd4e4f30923210f3abc"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 74,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

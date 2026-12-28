@@ -1,0 +1,61 @@
+{
+ "id": "B056",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "terrace-lodge",
+ "parts": [
+  [
+   0,
+   0,
+   18,
+   10,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   3,
+   -6,
+   15,
+   0,
+   3,
+   "shed_y",
+   2
+  ],
+  [
+   5,
+   10,
+   13,
+   15,
+   4,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 41,
+  "triangles": 48,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   18.0,
+   21.0,
+   9.0
+  ],
+  "volume_m3": 1748.0,
+  "genus": 0,
+  "layout_signature": "2d1b3c8b83401dac6392dbe0e766ae8cb277201813ee3a6514f3b71c112da5b8",
+  "graph_components": 1,
+  "graph_wl": "dac7ef37a5400c4128b85ea7251d5eb5"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 38,
+  "facade": "lime",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

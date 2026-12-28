@@ -1,0 +1,70 @@
+{
+ "id": "B078",
+ "split": "test",
+ "family": "flat_roof",
+ "name": "waterside-school",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   8,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   8,
+   8,
+   22,
+   12,
+   "flat",
+   0
+  ],
+  [
+   22,
+   8,
+   30,
+   22,
+   9,
+   "flat",
+   0
+  ],
+  [
+   10,
+   -6,
+   20,
+   0,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 39,
+  "triangles": 52,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   28.0,
+   12.0
+  ],
+  "volume_m3": 5592.0,
+  "genus": 0,
+  "layout_signature": "bebb021b6890d7c7eb5c6f757d4c9a7a8774edb26d886c73c371c91612c07bd8",
+  "graph_components": 1,
+  "graph_wl": "abe837eb3c4582d08ab12e4a776b1474"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 191,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

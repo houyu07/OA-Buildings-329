@@ -1,0 +1,70 @@
+{
+ "id": "B061",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "animal-hospital",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   20,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   -5,
+   0,
+   0,
+   20,
+   4,
+   "flat",
+   0
+  ],
+  [
+   -5,
+   20,
+   7,
+   24,
+   4,
+   "flat",
+   0
+  ],
+  [
+   12,
+   6,
+   17,
+   14,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 39,
+  "triangles": 48,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   22.0,
+   24.0,
+   9.0
+  ],
+  "volume_m3": 2512.0,
+  "genus": 0,
+  "layout_signature": "a426d2ebdaf8d2e71d2de975f17a271e28e79e0aa1c081b3dd31d8bf51b9d6eb",
+  "graph_components": 1,
+  "graph_wl": "403d7379c434cd36cf962caeab0283e5"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 44,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

@@ -1,0 +1,79 @@
+{
+ "id": "B079",
+ "split": "train",
+ "family": "multi_block",
+ "name": "assembly-block",
+ "parts": [
+  [
+   0,
+   0,
+   36,
+   30,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   30,
+   18,
+   "flat",
+   0
+  ],
+  [
+   12,
+   18,
+   36,
+   30,
+   15,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   36,
+   12,
+   27,
+   "flat",
+   0
+  ],
+  [
+   0,
+   18,
+   12,
+   30,
+   30,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 39,
+  "triangles": 50,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.166667,
+  "extent_m": [
+   36.0,
+   30.0,
+   30.0
+  ],
+  "volume_m3": 19008.0,
+  "genus": 0,
+  "layout_signature": "b246186f801a79a753cdf47fbf20535a36612ce9ebc346df706b9a035723b8e5",
+  "graph_components": 1,
+  "graph_wl": "abe837eb3c4582d08ab12e4a776b1474"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 427,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

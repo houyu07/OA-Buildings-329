@@ -1,0 +1,61 @@
+{
+ "id": "B047",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "carriage-yard",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   22,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   20,
+   0,
+   30,
+   22,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   10,
+   12,
+   20,
+   22,
+   4,
+   "gable_x",
+   2
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 45,
+  "triangles": 50,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.066667,
+  "extent_m": [
+   30.0,
+   22.0,
+   9.0
+  ],
+  "volume_m3": 3700.0,
+  "genus": 0,
+  "layout_signature": "0976a33ffd5ade17e3f794e7e76d70d1b6fe13fd7a3fa758fc106de90e3168b4",
+  "graph_components": 1,
+  "graph_wl": "fffaa6409cd95857f368cd0d71c715a8"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 74,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

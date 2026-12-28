@@ -1,0 +1,61 @@
+{
+ "id": "B052",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "village-library",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   4,
+   -7,
+   10,
+   4,
+   6,
+   "gable_y",
+   1.8
+  ],
+  [
+   14,
+   -7,
+   20,
+   4,
+   6,
+   "gable_y",
+   1.8
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 47,
+  "triangles": 56,
+  "min_edge_m": 3.49857,
+  "min_edge_relative": 0.145774,
+  "extent_m": [
+   24.0,
+   17.0,
+   9.0
+  ],
+  "volume_m3": 2390.4,
+  "genus": 0,
+  "layout_signature": "075af8c0d80009d209a616ea57781e5481e932a0ede77943f3034eeb5a1d0231",
+  "graph_components": 1,
+  "graph_wl": "feaab4b98da23fcb50e8ebb58bd771d0"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 57,
+  "facade": "lime",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

@@ -1,0 +1,70 @@
+{
+ "id": "B043",
+ "split": "test",
+ "family": "flat_roof",
+ "name": "bent-gallery",
+ "parts": [
+  [
+   0,
+   0,
+   20,
+   10,
+   9,
+   "flat",
+   0
+  ],
+  [
+   10,
+   10,
+   20,
+   20,
+   9,
+   "flat",
+   0
+  ],
+  [
+   10,
+   20,
+   30,
+   30,
+   9,
+   "flat",
+   0
+  ],
+  [
+   20,
+   10,
+   25,
+   20,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 33,
+  "triangles": 44,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   30.0,
+   9.0
+  ],
+  "volume_m3": 4800.0,
+  "genus": 0,
+  "layout_signature": "be807b5be129aed4a104edeb9d752ef1a4f0f557a9e2427b5413dc45bcf4067b",
+  "graph_components": 1,
+  "graph_wl": "a4a2603cbca56d6cbc6709a77a454b7b"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 133,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

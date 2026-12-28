@@ -1,0 +1,79 @@
+{
+ "id": "B059",
+ "split": "train",
+ "family": "multi_block",
+ "name": "stacked-offices",
+ "parts": [
+  [
+   0,
+   0,
+   36,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   14,
+   24,
+   18,
+   "flat",
+   0
+  ],
+  [
+   22,
+   0,
+   36,
+   24,
+   18,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   14,
+   12,
+   30,
+   "flat",
+   0
+  ],
+  [
+   22,
+   12,
+   36,
+   24,
+   30,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 52,
+  "min_edge_m": 8.0,
+  "min_edge_relative": 0.222222,
+  "extent_m": [
+   36.0,
+   24.0,
+   30.0
+  ],
+  "volume_m3": 17280.0,
+  "genus": 0,
+  "layout_signature": "b08790806dcead989b8a6527f9106682455c16cda4259a73c1c9b4912bc74c76",
+  "graph_components": 1,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 455,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

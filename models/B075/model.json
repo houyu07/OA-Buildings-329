@@ -1,0 +1,81 @@
+{
+ "id": "B075",
+ "split": "train",
+ "family": "interconnected",
+ "name": "research-decks",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   26,
+   14,
+   12,
+   "flat",
+   0,
+   9
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   24,
+   "flat",
+   0,
+   21
+  ],
+  [
+   0,
+   -6,
+   12,
+   0,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 54,
+  "triangles": 76,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   20.0,
+   30.0
+  ],
+  "volume_m3": 10848.0,
+  "genus": 1,
+  "layout_signature": "f764c430aaaf6f70852162b68afd4e456345100ccd56d2dd8059d05d6c77d3bd",
+  "graph_components": 2,
+  "graph_wl": "64af3f6f495ff6d2bf71434d51c93ffa"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 355,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

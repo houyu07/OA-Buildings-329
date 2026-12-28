@@ -1,0 +1,61 @@
+{
+ "id": "B081",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "barn-with-silo",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   20,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   12,
+   12,
+   18,
+   18,
+   12,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   4,
+   0,
+   20,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 40,
+  "triangles": 50,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   24.0,
+   20.0,
+   12.0
+  ],
+  "volume_m3": 2520.0,
+  "genus": 0,
+  "layout_signature": "d98fd326bc4d7aeeb61bac5950c6eb0414cfc879f417caf05c94318d843904ee",
+  "graph_components": 1,
+  "graph_wl": "24ecc8bbffb7a01d1fc4adf5a1eb245f"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 71,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

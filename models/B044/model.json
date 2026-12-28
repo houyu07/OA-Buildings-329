@@ -1,0 +1,70 @@
+{
+ "id": "B044",
+ "split": "val",
+ "family": "multi_block",
+ "name": "station-tower",
+ "parts": [
+  [
+   0,
+   0,
+   40,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   3,
+   3,
+   19,
+   15,
+   30,
+   "flat",
+   0
+  ],
+  [
+   7,
+   3,
+   15,
+   15,
+   36,
+   "flat",
+   0
+  ],
+  [
+   25,
+   0,
+   40,
+   18,
+   15,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 56,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   40.0,
+   18.0,
+   36.0
+  ],
+  "volume_m3": 11934.0,
+  "genus": 0,
+  "layout_signature": "e6ab0a2b056c70ad74d4d7ac6474eae4038eefb82515797cd98eb860c8ce5c87",
+  "graph_components": 2,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 333,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

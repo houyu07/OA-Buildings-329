@@ -1,0 +1,70 @@
+{
+ "id": "B074",
+ "split": "test",
+ "family": "multi_block",
+ "name": "port-complex",
+ "parts": [
+  [
+   0,
+   0,
+   48,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   3,
+   16,
+   15,
+   24,
+   "flat",
+   0
+  ],
+  [
+   32,
+   3,
+   44,
+   15,
+   24,
+   "flat",
+   0
+  ],
+  [
+   18,
+   -6,
+   30,
+   18,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 54,
+  "triangles": 68,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.125,
+  "extent_m": [
+   48.0,
+   24.0,
+   24.0
+  ],
+  "volume_m3": 12528.0,
+  "genus": 0,
+  "layout_signature": "742ca2c65bfdc81d1ebf6874632d97359b7863a6429d15f8012e25ef13c11bc3",
+  "graph_components": 3,
+  "graph_wl": "64af3f6f495ff6d2bf71434d51c93ffa"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 501,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

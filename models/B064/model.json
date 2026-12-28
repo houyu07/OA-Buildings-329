@@ -1,0 +1,79 @@
+{
+ "id": "B064",
+ "split": "train",
+ "family": "multi_block",
+ "name": "observation-block",
+ "parts": [
+  [
+   0,
+   0,
+   38,
+   26,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   4,
+   18,
+   22,
+   27,
+   "flat",
+   0
+  ],
+  [
+   7,
+   7,
+   15,
+   19,
+   33,
+   "flat",
+   0
+  ],
+  [
+   22,
+   4,
+   34,
+   16,
+   18,
+   "flat",
+   0
+  ],
+  [
+   22,
+   16,
+   34,
+   22,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 54,
+  "triangles": 80,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.157895,
+  "extent_m": [
+   38.0,
+   26.0,
+   33.0
+  ],
+  "volume_m3": 13956.0,
+  "genus": 0,
+  "layout_signature": "7c5b934e9dba4863db1c46350e1508d40acf72df670e9b891c9c014ed565b61f",
+  "graph_components": 4,
+  "graph_wl": "64af3f6f495ff6d2bf71434d51c93ffa"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 499,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

@@ -1,0 +1,70 @@
+{
+ "id": "B054",
+ "split": "train",
+ "family": "multi_block",
+ "name": "atrium-hotel",
+ "parts": [
+  [
+   0,
+   0,
+   36,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   3,
+   3,
+   13,
+   21,
+   30,
+   "flat",
+   0
+  ],
+  [
+   23,
+   3,
+   33,
+   21,
+   30,
+   "flat",
+   0
+  ],
+  [
+   13,
+   7,
+   23,
+   17,
+   12,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 60,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.111111,
+  "extent_m": [
+   36.0,
+   24.0,
+   30.0
+  ],
+  "volume_m3": 14424.0,
+  "genus": 0,
+  "layout_signature": "8d4919c14b67113a8203a912302caecf221aa020692702a8b3e7c26dc91bdc76",
+  "graph_components": 2,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 407,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

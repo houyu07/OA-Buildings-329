@@ -1,0 +1,61 @@
+{
+ "id": "B072",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "mountain-hotel",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   12,
+   9,
+   "hip_x",
+   3
+  ],
+  [
+   4,
+   -9,
+   12,
+   5,
+   9,
+   "gable_y",
+   2
+  ],
+  [
+   18,
+   -9,
+   26,
+   5,
+   9,
+   "gable_y",
+   2
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 49,
+  "triangles": 56,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.133333,
+  "extent_m": [
+   30.0,
+   21.0,
+   12.0
+  ],
+  "volume_m3": 5169.3333,
+  "genus": 0,
+  "layout_signature": "2c43e4c5f70a509157ccb9c1a7826f303c09d4cb3a03362e5181af5fd3b8b1e5",
+  "graph_components": 1,
+  "graph_wl": "6c883c3456dfb56b97478ef48e8f5730"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 119,
+  "facade": "lime",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

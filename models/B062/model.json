@@ -1,0 +1,70 @@
+{
+ "id": "B062",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "roofed-quadrangle",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   8,
+   6,
+   "gable_x",
+   2
+  ],
+  [
+   0,
+   20,
+   30,
+   28,
+   6,
+   "gable_x",
+   2
+  ],
+  [
+   0,
+   4,
+   8,
+   24,
+   6,
+   "gable_y",
+   2
+  ],
+  [
+   22,
+   4,
+   30,
+   24,
+   6,
+   "gable_y",
+   2
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 48,
+  "triangles": 62,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.133333,
+  "extent_m": [
+   30.0,
+   28.0,
+   8.0
+  ],
+  "volume_m3": 4746.6667,
+  "genus": 1,
+  "layout_signature": "56ea7e99c024c08263a9ae2425c6cdf4f0a1421572e2280ed0957e7a132269ca",
+  "graph_components": 1,
+  "graph_wl": "1fa833e068b9b82a134eb780828ea12d"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 111,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

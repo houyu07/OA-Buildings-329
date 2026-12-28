@@ -1,0 +1,70 @@
+{
+ "id": "B053",
+ "split": "test",
+ "family": "flat_roof",
+ "name": "city-hall",
+ "parts": [
+  [
+   0,
+   0,
+   26,
+   16,
+   9,
+   "flat",
+   0
+  ],
+  [
+   8,
+   -4,
+   18,
+   20,
+   15,
+   "flat",
+   0
+  ],
+  [
+   4,
+   16,
+   8,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   18,
+   16,
+   22,
+   20,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 64,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.115385,
+  "extent_m": [
+   26.0,
+   24.0,
+   15.0
+  ],
+  "volume_m3": 6096.0,
+  "genus": 0,
+  "layout_signature": "f52fb04e46069e3fbefcfa31d0f6e52ae5751bfc6bcd23480d3a2d5859e7c845",
+  "graph_components": 1,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 217,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

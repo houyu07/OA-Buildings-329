@@ -1,0 +1,61 @@
+{
+ "id": "B046",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "split-level-cottage",
+ "parts": [
+  [
+   0,
+   0,
+   16,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   16,
+   0,
+   22,
+   10,
+   4,
+   "flat",
+   0
+  ],
+  [
+   22,
+   2,
+   26,
+   8,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 33,
+  "triangles": 40,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.076923,
+  "extent_m": [
+   26.0,
+   10.0,
+   9.0
+  ],
+  "volume_m3": 1512.0,
+  "genus": 0,
+  "layout_signature": "2b388bd1fd44bce558a3096119eab3f9236924afb639c84ce9e89439d0bf8a97",
+  "graph_components": 1,
+  "graph_wl": "87d85609d28d6ca57b8eca1b59c29d97"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 35,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

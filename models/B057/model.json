@@ -1,0 +1,61 @@
+{
+ "id": "B057",
+ "split": "val",
+ "family": "complex_pitched",
+ "name": "crossing-hall",
+ "parts": [
+  [
+   0,
+   0,
+   26,
+   10,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   8,
+   -9,
+   18,
+   19,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   8,
+   0,
+   18,
+   10,
+   12,
+   "pyramid",
+   4
+  ]
+ ],
+ "geometry": {
+  "vertices": 37,
+  "edges": 64,
+  "triangles": 70,
+  "min_edge_m": 5.83095,
+  "min_edge_relative": 0.208248,
+  "extent_m": [
+   26.0,
+   28.0,
+   16.0
+  ],
+  "volume_m3": 3883.3333,
+  "genus": 0,
+  "layout_signature": "9ceeaeef9cb86046543cec020d8813b4473a93024df809694fc166a3952e3253",
+  "graph_components": 1,
+  "graph_wl": "eca29084cc57d049f7e7b24d9e5d1875"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 99,
+  "facade": "panel",
+  "pitched": "seam",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

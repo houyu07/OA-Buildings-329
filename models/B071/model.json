@@ -1,0 +1,61 @@
+{
+ "id": "B071",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "depot-office",
+ "parts": [
+  [
+   0,
+   0,
+   20,
+   12,
+   6,
+   "gable_x",
+   3
+  ],
+  [
+   -6,
+   -3,
+   0,
+   15,
+   9,
+   "flat",
+   0
+  ],
+  [
+   20,
+   4,
+   26,
+   12,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 37,
+  "triangles": 46,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   18.0,
+   9.0
+  ],
+  "volume_m3": 2916.0,
+  "genus": 0,
+  "layout_signature": "0a8f5731971c11b9dfac7719936b7c5e1fae395cfb2c56c5d965fa31a171dd94",
+  "graph_components": 1,
+  "graph_wl": "604d683abc9d794d2a1007c0c844021c"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 72,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

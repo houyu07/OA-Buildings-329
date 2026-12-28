@@ -1,0 +1,79 @@
+{
+ "id": "B069",
+ "split": "test",
+ "family": "multi_block",
+ "name": "parade-ground",
+ "parts": [
+  [
+   0,
+   0,
+   40,
+   10,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   10,
+   12,
+   32,
+   12,
+   "flat",
+   0
+  ],
+  [
+   28,
+   10,
+   40,
+   32,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   22,
+   12,
+   32,
+   24,
+   "flat",
+   0
+  ],
+  [
+   28,
+   22,
+   40,
+   32,
+   24,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 46,
+  "triangles": 66,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.075,
+  "extent_m": [
+   40.0,
+   32.0,
+   24.0
+  ],
+  "volume_m3": 12816.0,
+  "genus": 0,
+  "layout_signature": "db65e29a861dc477037c66897037de6b6b4f7d5bffb43c1871ca4f2bb820c763",
+  "graph_components": 1,
+  "graph_wl": "5ad91e96882457543b493c3c18d379c0"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 525,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

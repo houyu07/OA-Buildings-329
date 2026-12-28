@@ -1,0 +1,71 @@
+{
+ "id": "B060",
+ "split": "test",
+ "family": "interconnected",
+ "name": "lateral-gallery",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   6,
+   38,
+   20,
+   24,
+   "flat",
+   0
+  ],
+  [
+   12,
+   6,
+   26,
+   14,
+   15,
+   "flat",
+   0,
+   12
+  ],
+  [
+   -5,
+   0,
+   0,
+   14,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.069767,
+  "extent_m": [
+   43.0,
+   20.0,
+   30.0
+  ],
+  "volume_m3": 10038.0,
+  "genus": 0,
+  "layout_signature": "d21376ea500ce06c140f5d75f78555084025e502dd013257d352892902a2d11d",
+  "graph_components": 1,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 339,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

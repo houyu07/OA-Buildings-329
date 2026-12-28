@@ -1,0 +1,61 @@
+{
+ "id": "B048",
+ "split": "train",
+ "family": "flat_roof",
+ "name": "raked-podium",
+ "parts": [
+  [
+   0,
+   0,
+   30,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   4,
+   26,
+   16,
+   12,
+   "flat",
+   0
+  ],
+  [
+   8,
+   8,
+   22,
+   16,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 44,
+  "min_edge_m": 4.0,
+  "min_edge_relative": 0.133333,
+  "extent_m": [
+   30.0,
+   20.0,
+   18.0
+  ],
+  "volume_m3": 5856.0,
+  "genus": 0,
+  "layout_signature": "e5b80704e2edda4f6a05157f14c79173d5b5fec821611c2015a9c34fa1a84b90",
+  "graph_components": 2,
+  "graph_wl": "f517252203abe09adb173686eaed5179"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 211,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

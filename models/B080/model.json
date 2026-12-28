@@ -1,0 +1,81 @@
+{
+ "id": "B080",
+ "split": "test",
+ "family": "interconnected",
+ "name": "corner-chain",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   26,
+   0,
+   38,
+   14,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   26,
+   10,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   26,
+   28,
+   38,
+   42,
+   24,
+   "flat",
+   0
+  ],
+  [
+   29,
+   14,
+   35,
+   28,
+   15,
+   "flat",
+   0,
+   12
+  ]
+ ],
+ "geometry": {
+  "vertices": 40,
+  "edges": 60,
+  "triangles": 76,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.071429,
+  "extent_m": [
+   38.0,
+   42.0,
+   30.0
+  ],
+  "volume_m3": 14112.0,
+  "genus": 0,
+  "layout_signature": "4adc0a83f1b78f59e68755fac1a33039ed2f263a66f2e67043e598c5232dca52",
+  "graph_components": 5,
+  "graph_wl": "fc553126eddbc815b89011d2c3d63b62"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 715,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

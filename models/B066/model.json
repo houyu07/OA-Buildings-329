@@ -1,0 +1,61 @@
+{
+ "id": "B066",
+ "split": "val",
+ "family": "simple_pitched",
+ "name": "field-centre",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   20,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   -6,
+   2,
+   0,
+   9,
+   3,
+   "flat",
+   0
+  ],
+  [
+   10,
+   12,
+   16,
+   18,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 41,
+  "triangles": 48,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.090909,
+  "extent_m": [
+   22.0,
+   20.0,
+   9.0
+  ],
+  "volume_m3": 1684.0,
+  "genus": 0,
+  "layout_signature": "3c07908fb705d8cbb70530c667b5320964a077a3c75d1f241f816ca0c0ebcbd3",
+  "graph_components": 1,
+  "graph_wl": "bbc44b6ae436b85fd80473647215fb8d"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 47,
+  "facade": "lime",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}

@@ -1,0 +1,79 @@
+{
+ "id": "B049",
+ "split": "test",
+ "family": "multi_block",
+ "name": "apartment-square",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   32,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   18,
+   "flat",
+   0
+  ],
+  [
+   0,
+   20,
+   12,
+   32,
+   24,
+   "flat",
+   0
+  ],
+  [
+   20,
+   0,
+   32,
+   12,
+   24,
+   "flat",
+   0
+  ],
+  [
+   20,
+   20,
+   32,
+   32,
+   18,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 66,
+  "min_edge_m": 8.0,
+  "min_edge_relative": 0.25,
+  "extent_m": [
+   32.0,
+   32.0,
+   24.0
+  ],
+  "volume_m3": 14784.0,
+  "genus": 0,
+  "layout_signature": "33ed43adbd2838864493e1fb4b85037a7a31c622fa170818023246527995a1af",
+  "graph_components": 1,
+  "graph_wl": "b15bd1e51598e5a815680684921a1c13"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 407,
+  "facade": "panel",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 13
+}

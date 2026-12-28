@@ -1,0 +1,72 @@
+{
+ "id": "B045",
+ "split": "train",
+ "family": "interconnected",
+ "name": "elbow-link",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   14,
+   30,
+   "flat",
+   0
+  ],
+  [
+   24,
+   22,
+   36,
+   36,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   4,
+   33,
+   10,
+   18,
+   "flat",
+   0,
+   15
+  ],
+  [
+   27,
+   10,
+   33,
+   22,
+   18,
+   "flat",
+   0,
+   15
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 52,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   36.0,
+   30.0
+  ],
+  "volume_m3": 10170.0,
+  "genus": 0,
+  "layout_signature": "537b5e5dac23a0c43a85d3906fc42a86a916bca7f473e5c7c19869c1bd858035",
+  "graph_components": 3,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 518,
+  "facade": "glass",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false
+ },
+ "views": 12
+}
