@@ -1,0 +1,86 @@
+{
+ "id": "B328",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "annex-orchard-court",
+ "parts": [
+  [
+   0,
+   0,
+   14,
+   28,
+   9,
+   "gable_y",
+   4
+  ],
+  [
+   -8,
+   8,
+   0,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   14,
+   0,
+   26,
+   10,
+   3,
+   "flat",
+   0
+  ],
+  [
+   14,
+   18,
+   26,
+   28,
+   3,
+   "flat",
+   0
+  ],
+  [
+   20,
+   10,
+   26,
+   18,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 55,
+  "triangles": 80,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.088235,
+  "extent_m": [
+   34.0,
+   28.0,
+   13.0
+  ],
+  "volume_m3": 5896.0,
+  "genus": 1,
+  "layout_signature": "00aa00f6866f0e5ffea76f1c1d36945a210171b334a3683e5633d952f43ccef4",
+  "graph_components": 1,
+  "graph_wl": "f10728e9faaa9287f4ac953131847df8"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 127,
+  "facade": "ashlar",
+  "pitched": "tile",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.95,
+  "wall_rgb": "b1a396",
+  "glass_rgb": "5a7a86",
+  "roof_rgb": "6c665b",
+  "terrace_rgb": "849091",
+  "frame": "light"
+ },
+ "views": 12
+}

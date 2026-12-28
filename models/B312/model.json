@@ -1,0 +1,86 @@
+{
+ "id": "B312",
+ "split": "train",
+ "family": "multi_block",
+ "name": "gateway-mall-3",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   30,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   30,
+   21,
+   "flat",
+   0
+  ],
+  [
+   12,
+   18,
+   42,
+   30,
+   15,
+   "flat",
+   0
+  ],
+  [
+   30,
+   0,
+   42,
+   12,
+   27,
+   "flat",
+   0
+  ],
+  [
+   12,
+   0,
+   24,
+   12,
+   15,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 60,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   42.0,
+   30.0,
+   27.0
+  ],
+  "volume_m3": 20520.0,
+  "genus": 0,
+  "layout_signature": "e071907d97a77bce66ce9f941c487e5bdaa5428620facbbc3ee4183b9b4fdca7",
+  "graph_components": 1,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 431,
+  "facade": "rainscreen",
+  "pitched": null,
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.06,
+  "wall_rgb": "91553f",
+  "glass_rgb": "719396",
+  "roof_rgb": null,
+  "terrace_rgb": "8c8586",
+  "frame": "light"
+ },
+ "views": 13
+}

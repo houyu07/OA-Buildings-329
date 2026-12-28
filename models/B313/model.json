@@ -1,0 +1,77 @@
+{
+ "id": "B313",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "wine-cellar",
+ "parts": [
+  [
+   0,
+   0,
+   22,
+   12,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   -6,
+   -3,
+   0,
+   15,
+   3,
+   "flat",
+   0
+  ],
+  [
+   22,
+   0,
+   27,
+   12,
+   4,
+   "flat",
+   0
+  ],
+  [
+   7,
+   12,
+   15,
+   18,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 51,
+  "triangles": 64,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.060606,
+  "extent_m": [
+   33.0,
+   21.0,
+   9.0
+  ],
+  "volume_m3": 2616.0,
+  "genus": 0,
+  "layout_signature": "4838763293de773275a877529c4fb62d4473cff2b54a5808fbf10bf01070caf6",
+  "graph_components": 1,
+  "graph_wl": "ab102902d61a1a6da33e3b6656a006fe"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 46,
+  "facade": "brick",
+  "pitched": "pantile",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.92,
+  "wall_rgb": "a36144",
+  "glass_rgb": "658a9b",
+  "roof_rgb": "5f4142",
+  "terrace_rgb": "9b9080",
+  "frame": "bronze"
+ },
+ "views": 13
+}

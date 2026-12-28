@@ -1,0 +1,68 @@
+{
+ "id": "B325",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "sawmill",
+ "parts": [
+  [
+   0,
+   0,
+   16,
+   22,
+   6,
+   "shed_x",
+   4
+  ],
+  [
+   16,
+   2,
+   22,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   6,
+   -5,
+   16,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 33,
+  "triangles": 42,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.074074,
+  "extent_m": [
+   22.0,
+   27.0,
+   10.0
+  ],
+  "volume_m3": 3614.0,
+  "genus": 0,
+  "layout_signature": "1bea3ce6c90cd6ad65a0bb39f30ce3e14be39a89f6e4298df4c390e209f29c38",
+  "graph_components": 1,
+  "graph_wl": "3a79e8973a1df7882546c1ea8989af82"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 71,
+  "facade": "clapboard",
+  "pitched": "shingle",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.26,
+  "wall_rgb": "cfbea8",
+  "glass_rgb": "506c80",
+  "roof_rgb": "924231",
+  "terrace_rgb": "8c9a96",
+  "frame": "light"
+ },
+ "views": 13
+}

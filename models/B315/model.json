@@ -1,0 +1,77 @@
+{
+ "id": "B315",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-loggia-gable",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "gable_x",
+   4
+  ],
+  [
+   -4,
+   -6,
+   28,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   -4,
+   0,
+   0,
+   6,
+   3,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   28,
+   6,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 33,
+  "triangles": 46,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   18.0,
+   13.0
+  ],
+  "volume_m3": 3888.0,
+  "genus": 0,
+  "layout_signature": "466afc50aa0fca261912a272d8e169d9e3c1b1fab0c7f2166cf2784c54e6a122",
+  "graph_components": 1,
+  "graph_wl": "68b0a4cf0146b66dda5c0bf4a39aa3a5"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 82,
+  "facade": "ashlar",
+  "pitched": "folded_metal",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.01,
+  "wall_rgb": "b6aa98",
+  "glass_rgb": "5a7489",
+  "roof_rgb": "645b55",
+  "terrace_rgb": "8b887a",
+  "frame": "light"
+ },
+ "views": 12
+}

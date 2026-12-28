@@ -1,0 +1,77 @@
+{
+ "id": "B327",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "pyramid-sunken-garden",
+ "parts": [
+  [
+   0,
+   0,
+   16,
+   16,
+   9,
+   "pyramid",
+   5
+  ],
+  [
+   -6,
+   -6,
+   22,
+   22,
+   3,
+   "flat",
+   0
+  ],
+  [
+   -6,
+   0,
+   0,
+   16,
+   6,
+   "flat",
+   0
+  ],
+  [
+   16,
+   0,
+   22,
+   16,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 25,
+  "edges": 40,
+  "triangles": 58,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   28.0,
+   28.0,
+   14.0
+  ],
+  "volume_m3": 4890.6667,
+  "genus": 0,
+  "layout_signature": "c2c8709f851dc30637b4979c634d7f80e79d0f665532a75bd3dfba79b7c4aa7e",
+  "graph_components": 1,
+  "graph_wl": "00b296dfe35b2e058c3a582c0b77cbbf"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 77,
+  "facade": "brick",
+  "pitched": "tile",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.37,
+  "wall_rgb": "b88158",
+  "glass_rgb": "607b83",
+  "roof_rgb": "8f4536",
+  "terrace_rgb": "acaea3",
+  "frame": "graphite"
+ },
+ "views": 13
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B307",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "hall-river-steps-gable",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "gable_x",
+   4
+  ],
+  [
+   24,
+   0,
+   30,
+   16,
+   6,
+   "flat",
+   0
+  ],
+  [
+   30,
+   4,
+   36,
+   16,
+   3,
+   "flat",
+   0
+  ],
+  [
+   6,
+   12,
+   18,
+   16,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 31,
+  "edges": 47,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   16.0,
+   13.0
+  ],
+  "volume_m3": 4104.0,
+  "genus": 0,
+  "layout_signature": "bcbc00258efc3b4afd7561aedb45860ce4e689a718ec6ff24f3f105b2e3aaa67",
+  "graph_components": 1,
+  "graph_wl": "205d6d2d2d250fb8fd450594fb922952"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 91,
+  "facade": "stucco",
+  "pitched": "shingle",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.11,
+  "wall_rgb": "c8a185",
+  "glass_rgb": "536b79",
+  "roof_rgb": "854e43",
+  "terrace_rgb": "899295",
+  "frame": "light"
+ },
+ "views": 12
+}

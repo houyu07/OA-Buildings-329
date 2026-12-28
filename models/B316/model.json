@@ -1,0 +1,77 @@
+{
+ "id": "B316",
+ "split": "test",
+ "family": "multi_block",
+ "name": "mills-end-3",
+ "parts": [
+  [
+   0,
+   0,
+   12,
+   36,
+   21,
+   "flat",
+   0
+  ],
+  [
+   12,
+   12,
+   36,
+   24,
+   12,
+   "flat",
+   0
+  ],
+  [
+   36,
+   0,
+   48,
+   36,
+   15,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   33,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 52,
+  "min_edge_m": 12.0,
+  "min_edge_relative": 0.25,
+  "extent_m": [
+   48.0,
+   36.0,
+   33.0
+  ],
+  "volume_m3": 20736.0,
+  "genus": 0,
+  "layout_signature": "e820de3d76f70115a5a789b02bf64ed0a57b104ef715d45b532f8a21533c42ce",
+  "graph_components": 1,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 383,
+  "facade": "ashlar",
+  "pitched": null,
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.47,
+  "wall_rgb": "b8b092",
+  "glass_rgb": "4f6b7d",
+  "roof_rgb": null,
+  "terrace_rgb": "918b7d",
+  "frame": "bronze"
+ },
+ "views": 12
+}

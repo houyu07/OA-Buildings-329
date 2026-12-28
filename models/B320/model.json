@@ -1,0 +1,95 @@
+{
+ "id": "B320",
+ "split": "val",
+ "family": "multi_block",
+ "name": "three-gable-square",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   20,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   10,
+   30,
+   15,
+   "gable_y",
+   4
+  ],
+  [
+   16,
+   0,
+   26,
+   24,
+   9,
+   "gable_y",
+   4
+  ],
+  [
+   32,
+   0,
+   42,
+   30,
+   18,
+   "gable_y",
+   4
+  ],
+  [
+   10,
+   20,
+   16,
+   30,
+   12,
+   "flat",
+   0
+  ],
+  [
+   30,
+   -8,
+   38,
+   0,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 51,
+  "edges": 78,
+  "triangles": 112,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.047619,
+  "extent_m": [
+   42.0,
+   38.0,
+   22.0
+  ],
+  "volume_m3": 16476.0,
+  "genus": 0,
+  "layout_signature": "793b71119eeeff3cf59b3ae184a3d5b5bf38b5aad7fb38e982e2e4d54defb3f2",
+  "graph_components": 1,
+  "graph_wl": "a61a75954b54dc57ef03dd06109c1e9c"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 285,
+  "facade": "glass",
+  "pitched": "seam",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.65,
+  "wall_rgb": "3d595d",
+  "glass_rgb": "6d939a",
+  "roof_rgb": "657a7d",
+  "terrace_rgb": "859298",
+  "frame": "graphite"
+ },
+ "views": 12
+}

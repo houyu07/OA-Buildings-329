@@ -1,0 +1,77 @@
+{
+ "id": "B296",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "pyramid-guesthouse",
+ "parts": [
+  [
+   0,
+   0,
+   16,
+   16,
+   9,
+   "pyramid",
+   5
+  ],
+  [
+   -8,
+   -8,
+   0,
+   8,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   -8,
+   8,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   8,
+   16,
+   16,
+   22,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 25,
+  "edges": 40,
+  "triangles": 48,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   24.0,
+   30.0,
+   14.0
+  ],
+  "volume_m3": 4026.6667,
+  "genus": 0,
+  "layout_signature": "c5c19756c4e63925c244150e4c1c5e8952bb30cc090aec595fcc2ed89840af8e",
+  "graph_components": 1,
+  "graph_wl": "f21f8765ca3960f82e9098e8d7997e28"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 99,
+  "facade": "clapboard",
+  "pitched": "folded_metal",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.63,
+  "wall_rgb": "b1b0a3",
+  "glass_rgb": "546f82",
+  "roof_rgb": "87433c",
+  "terrace_rgb": "b4a992",
+  "frame": "bronze"
+ },
+ "views": 12
+}

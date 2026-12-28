@@ -1,0 +1,77 @@
+{
+ "id": "B319",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "pyramid-parsonage",
+ "parts": [
+  [
+   0,
+   0,
+   16,
+   16,
+   9,
+   "pyramid",
+   5
+  ],
+  [
+   -8,
+   0,
+   0,
+   16,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -8,
+   0,
+   0,
+   8,
+   15,
+   "flat",
+   0
+  ],
+  [
+   16,
+   0,
+   22,
+   8,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 39,
+  "triangles": 46,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   30.0,
+   16.0,
+   15.0
+  ],
+  "volume_m3": 4362.6667,
+  "genus": 0,
+  "layout_signature": "588d255f09d0db9a39f29a209c44bbead5c34c8db5d980f9576b8466b8e156f0",
+  "graph_components": 1,
+  "graph_wl": "ee6bab2f96507a0fab727b76bcdcc7a1"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 92,
+  "facade": "ashlar",
+  "pitched": "tile",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.5,
+  "wall_rgb": "c3b399",
+  "glass_rgb": "48616e",
+  "roof_rgb": "905c3f",
+  "terrace_rgb": "908474",
+  "frame": "light"
+ },
+ "views": 13
+}

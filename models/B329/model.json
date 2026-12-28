@@ -1,0 +1,77 @@
+{
+ "id": "B329",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "annex-courtyard-atelier",
+ "parts": [
+  [
+   0,
+   0,
+   26,
+   10,
+   6,
+   "gable_x",
+   4
+  ],
+  [
+   6,
+   -12,
+   12,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   18,
+   -12,
+   26,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   6,
+   -18,
+   26,
+   -12,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 40,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   26.0,
+   28.0,
+   10.0
+  ],
+  "volume_m3": 3232.0,
+  "genus": 1,
+  "layout_signature": "1d64cdd635aec62a5108dcdf14a41997cdeda4d5531352a67ec5ee44b7e178ea",
+  "graph_components": 1,
+  "graph_wl": "95673768e5b66ea33fe9f0fcacedb771"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 73,
+  "facade": "ashlar",
+  "pitched": "slate",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.39,
+  "wall_rgb": "b1a390",
+  "glass_rgb": "516b7f",
+  "roof_rgb": "685e58",
+  "terrace_rgb": "9c9e94",
+  "frame": "graphite"
+ },
+ "views": 13
+}

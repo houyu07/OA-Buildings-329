@@ -1,0 +1,77 @@
+{
+ "id": "B295",
+ "split": "train",
+ "family": "multi_block",
+ "name": "ice-rink-4",
+ "parts": [
+  [
+   0,
+   0,
+   36,
+   18,
+   12,
+   "gable_x",
+   6
+  ],
+  [
+   0,
+   18,
+   36,
+   30,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   18,
+   12,
+   30,
+   24,
+   "flat",
+   0
+  ],
+  [
+   36,
+   6,
+   48,
+   24,
+   15,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 29,
+  "edges": 45,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.0625,
+  "extent_m": [
+   48.0,
+   30.0,
+   24.0
+  ],
+  "volume_m3": 19008.0,
+  "genus": 0,
+  "layout_signature": "b6b31eeba4eda9de07d01798af329f7729cee96e5fdaa3ccac051e7dbc39ad7a",
+  "graph_components": 1,
+  "graph_wl": "a0982c9b54e5c88ecc45db297f0f15e1"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 378,
+  "facade": "panel",
+  "pitched": "pantile",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.34,
+  "wall_rgb": "b08675",
+  "glass_rgb": "516f7d",
+  "roof_rgb": "645648",
+  "terrace_rgb": "908677",
+  "frame": "graphite"
+ },
+ "views": 12
+}

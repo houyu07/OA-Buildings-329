@@ -1,0 +1,77 @@
+{
+ "id": "B304",
+ "split": "train",
+ "family": "multi_block",
+ "name": "block-and-hall-2",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   0,
+   12,
+   24,
+   27,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   42,
+   24,
+   12,
+   "gable_y",
+   6
+  ],
+  [
+   0,
+   0,
+   12,
+   12,
+   36,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 33,
+  "triangles": 44,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   42.0,
+   24.0,
+   36.0
+  ],
+  "volume_m3": 17280.0,
+  "genus": 0,
+  "layout_signature": "9178943ae2fe35cf26d24820f822acb549399645591980d562fef8a43e08fb31",
+  "graph_components": 1,
+  "graph_wl": "411118cb4ef8d2b94f76f19b7b8e9917"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 453,
+  "facade": "glass",
+  "pitched": "pantile",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "storey",
+  "window_spacing_m": 2.43,
+  "wall_rgb": "445467",
+  "glass_rgb": "718da0",
+  "roof_rgb": "575e6c",
+  "terrace_rgb": "aea792",
+  "frame": "graphite"
+ },
+ "views": 13
+}

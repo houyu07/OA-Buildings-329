@@ -1,0 +1,77 @@
+{
+ "id": "B300",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "ridge-twin-cross-hiphall",
+ "parts": [
+  [
+   0,
+   0,
+   32,
+   8,
+   6,
+   "hip_x",
+   3
+  ],
+  [
+   0,
+   -10,
+   8,
+   18,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   24,
+   -10,
+   32,
+   18,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   8,
+   12,
+   24,
+   18,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 34,
+  "edges": 55,
+  "triangles": 82,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   28.0,
+   9.0
+  ],
+  "volume_m3": 4640.0,
+  "genus": 1,
+  "layout_signature": "fd34ac22c92679de8522b3473512d5c74349a573745f2ba64eb06e86c416c822",
+  "graph_components": 1,
+  "graph_wl": "71c6e85444e17ef8f6bd45ddbebd2247"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 97,
+  "facade": "brick",
+  "pitched": "slate",
+  "horizontal": "membrane",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.39,
+  "wall_rgb": "c58662",
+  "glass_rgb": "5e7c82",
+  "roof_rgb": "8b3d2f",
+  "terrace_rgb": "9ca295",
+  "frame": "bronze"
+ },
+ "views": 12
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B311",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-gatehouse-hip",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "hip_x",
+   4
+  ],
+  [
+   -6,
+   0,
+   0,
+   12,
+   15,
+   "flat",
+   0
+  ],
+  [
+   24,
+   0,
+   30,
+   12,
+   15,
+   "flat",
+   0
+  ],
+  [
+   6,
+   -4,
+   18,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 41,
+  "triangles": 52,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.083333,
+  "extent_m": [
+   36.0,
+   16.0,
+   15.0
+  ],
+  "volume_m3": 5376.0,
+  "genus": 0,
+  "layout_signature": "45613ac0847437863dfb5d71856e6f00534d19a6fa3829d2a6ce6071691829a0",
+  "graph_components": 1,
+  "graph_wl": "849c67c86ecd1b1af8f023e565470e26"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 174,
+  "facade": "brick",
+  "pitched": "seam",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.62,
+  "wall_rgb": "a25c3e",
+  "glass_rgb": "6b8a9e",
+  "roof_rgb": "6b4949",
+  "terrace_rgb": "928a79",
+  "frame": "light"
+ },
+ "views": 12
+}

@@ -1,0 +1,86 @@
+{
+ "id": "B321",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-wash-house-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   0,
+   -6,
+   8,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   8,
+   -6,
+   16,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   16,
+   -6,
+   24,
+   0,
+   3,
+   "flat",
+   0
+  ],
+  [
+   8,
+   12,
+   16,
+   20,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 58,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.115385,
+  "extent_m": [
+   24.0,
+   26.0,
+   13.0
+  ],
+  "volume_m3": 4128.0,
+  "genus": 0,
+  "layout_signature": "1ee82deb84fd13e9873be4c065472587eee8fdaca264f9147bbc10e89e4c50de",
+  "graph_components": 1,
+  "graph_wl": "c9a40aeacb3c69a5cd702cecab9d0f98"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 104,
+  "facade": "stucco",
+  "pitched": "shingle",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "casement",
+  "window_spacing_m": 2.93,
+  "wall_rgb": "bfc3af",
+  "glass_rgb": "536887",
+  "roof_rgb": "77524a",
+  "terrace_rgb": "9c8e80",
+  "frame": "bronze"
+ },
+ "views": 12
+}

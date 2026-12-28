@@ -1,0 +1,77 @@
+{
+ "id": "B309",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "hall-through-hall-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   8,
+   -8,
+   16,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   12,
+   20,
+   18,
+   3,
+   "flat",
+   0
+  ],
+  [
+   8,
+   18,
+   16,
+   22,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 32,
+  "edges": 48,
+  "triangles": 60,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   24.0,
+   30.0,
+   13.0
+  ],
+  "volume_m3": 3936.0,
+  "genus": 0,
+  "layout_signature": "d9427a47c816005838dff73de5038419ea19e915beef711c8851753cda51d898",
+  "graph_components": 1,
+  "graph_wl": "cc7b9a7a6a1c81ee9b61ef54294d802e"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 104,
+  "facade": "cedar",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.77,
+  "wall_rgb": "bb8055",
+  "glass_rgb": "647b89",
+  "roof_rgb": "5a6967",
+  "terrace_rgb": "837e7c",
+  "frame": "bronze"
+ },
+ "views": 12
+}

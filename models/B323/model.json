@@ -1,0 +1,86 @@
+{
+ "id": "B323",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "hall-librarian-house-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   -8,
+   0,
+   0,
+   12,
+   6,
+   "flat",
+   0
+  ],
+  [
+   -8,
+   12,
+   8,
+   18,
+   6,
+   "flat",
+   0
+  ],
+  [
+   8,
+   12,
+   16,
+   18,
+   3,
+   "flat",
+   0
+  ],
+  [
+   16,
+   12,
+   24,
+   18,
+   6,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 22,
+  "edges": 33,
+  "triangles": 50,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.09375,
+  "extent_m": [
+   32.0,
+   18.0,
+   13.0
+  ],
+  "volume_m3": 4752.0,
+  "genus": 0,
+  "layout_signature": "f49414791775763afe4e8f844414684a8818dd5dc9e53fe6c37098c8d86232d1",
+  "graph_components": 1,
+  "graph_wl": "aab546068becee2542a1fa98a75a0410"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 97,
+  "facade": "cedar",
+  "pitched": "slate",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.25,
+  "wall_rgb": "a3673f",
+  "glass_rgb": "4f6a73",
+  "roof_rgb": "58696e",
+  "terrace_rgb": "898584",
+  "frame": "bronze"
+ },
+ "views": 12
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B303",
+ "split": "test",
+ "family": "complex_pitched",
+ "name": "ridge-sawmill-hipwings",
+ "parts": [
+  [
+   0,
+   0,
+   28,
+   10,
+   9,
+   "gable_x",
+   4
+  ],
+  [
+   0,
+   10,
+   28,
+   20,
+   9,
+   "gable_x",
+   4
+  ],
+  [
+   28,
+   0,
+   38,
+   20,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   0,
+   -6,
+   12,
+   0,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 26,
+  "edges": 41,
+  "triangles": 50,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.078947,
+  "extent_m": [
+   38.0,
+   26.0,
+   13.0
+  ],
+  "volume_m3": 7826.0,
+  "genus": 0,
+  "layout_signature": "368c59c5cb38a842b2f23de6cd9350e9c9d5900e9e7df77c9b4463751f4d6fce",
+  "graph_components": 1,
+  "graph_wl": "62ab9333c65fb6ca94193e50e961ea8a"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 109,
+  "facade": "ashlar",
+  "pitched": "shingle",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "crosslight",
+  "window_spacing_m": 3.22,
+  "wall_rgb": "b5ac90",
+  "glass_rgb": "4c6e7c",
+  "roof_rgb": "8f5c3e",
+  "terrace_rgb": "948779",
+  "frame": "light"
+ },
+ "views": 13
+}

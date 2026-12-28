@@ -1,0 +1,77 @@
+{
+ "id": "B326",
+ "split": "test",
+ "family": "simple_pitched",
+ "name": "hall-conservatory-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   4,
+   -8,
+   20,
+   0,
+   3,
+   "shed_y",
+   3
+  ],
+  [
+   -6,
+   0,
+   0,
+   12,
+   6,
+   "flat",
+   0
+  ],
+  [
+   24,
+   2,
+   30,
+   10,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 56,
+  "min_edge_m": 2.0,
+  "min_edge_relative": 0.055556,
+  "extent_m": [
+   36.0,
+   20.0,
+   13.0
+  ],
+  "volume_m3": 4320.0,
+  "genus": 0,
+  "layout_signature": "13963b509e4d40758cce46524f1146d015713f73e20fdf4ad17cd449c1d1b565",
+  "graph_components": 1,
+  "graph_wl": "a11e959265bdfbcc53c95422a1e6bb88"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 101,
+  "facade": "rainscreen",
+  "pitched": "shingle",
+  "horizontal": "paver",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.75,
+  "wall_rgb": "955e43",
+  "glass_rgb": "6d8b96",
+  "roof_rgb": "485451",
+  "terrace_rgb": "8c8b7d",
+  "frame": "bronze"
+ },
+ "views": 12
+}

@@ -1,0 +1,77 @@
+{
+ "id": "B297",
+ "split": "train",
+ "family": "complex_pitched",
+ "name": "court-west-court",
+ "parts": [
+  [
+   0,
+   0,
+   10,
+   28,
+   6,
+   "gable_y",
+   3
+  ],
+  [
+   18,
+   0,
+   28,
+   28,
+   6,
+   "hip_y",
+   3
+  ],
+  [
+   10,
+   10,
+   18,
+   18,
+   9,
+   "gable_x",
+   3
+  ],
+  [
+   10,
+   22,
+   18,
+   28,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 61,
+  "triangles": 80,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.107143,
+  "extent_m": [
+   28.0,
+   28.0,
+   12.0
+  ],
+  "volume_m3": 4966.0,
+  "genus": 1,
+  "layout_signature": "8ad2d7c054705a0d97f7b12018edfe857e48ed49338852675e6b6764c2ce5b54",
+  "graph_components": 1,
+  "graph_wl": "a0d0ed8e862afafb3423a64f11e3f2ce"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 133,
+  "facade": "clapboard",
+  "pitched": "shingle",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.63,
+  "wall_rgb": "8b9eb4",
+  "glass_rgb": "50677c",
+  "roof_rgb": "405262",
+  "terrace_rgb": "948b77",
+  "frame": "light"
+ },
+ "views": 12
+}

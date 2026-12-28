@@ -1,0 +1,77 @@
+{
+ "id": "B302",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-back-to-back-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   4,
+   12,
+   10,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   14,
+   12,
+   20,
+   24,
+   6,
+   "flat",
+   0
+  ],
+  [
+   0,
+   24,
+   24,
+   30,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 36,
+  "edges": 56,
+  "triangles": 72,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.1,
+  "extent_m": [
+   24.0,
+   30.0,
+   13.0
+  ],
+  "volume_m3": 4464.0,
+  "genus": 1,
+  "layout_signature": "35303f847dbe4a206d6f49951c8258002dbb4e2861e44d16dede99a0f99310a6",
+  "graph_components": 1,
+  "graph_wl": "8571ce595c723526bd47ddb734c72bf1"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 102,
+  "facade": "clapboard",
+  "pitched": "tile",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "triptych",
+  "window_spacing_m": 3.55,
+  "wall_rgb": "c3b69d",
+  "glass_rgb": "5a7687",
+  "roof_rgb": "964835",
+  "terrace_rgb": "938e7e",
+  "frame": "bronze"
+ },
+ "views": 12
+}

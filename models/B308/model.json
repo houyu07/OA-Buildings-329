@@ -1,0 +1,77 @@
+{
+ "id": "B308",
+ "split": "val",
+ "family": "multi_block",
+ "name": "campus-lawn-6",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   12,
+   12,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   12,
+   36,
+   18,
+   "flat",
+   0
+  ],
+  [
+   30,
+   12,
+   42,
+   36,
+   18,
+   "flat",
+   0
+  ],
+  [
+   12,
+   18,
+   24,
+   30,
+   9,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 30,
+  "edges": 46,
+  "triangles": 58,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   42.0,
+   36.0,
+   18.0
+  ],
+  "volume_m3": 17712.0,
+  "genus": 0,
+  "layout_signature": "fc97816a95d533a7bde47c60d15f8ed141b321df372d880e32c5c2e88dbb4910",
+  "graph_components": 1,
+  "graph_wl": "3be31fd7ff8d6f208af1db74a61c9d70"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 321,
+  "facade": "spandrel",
+  "pitched": null,
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "ribbon",
+  "window_spacing_m": 3.67,
+  "wall_rgb": "b8987e",
+  "glass_rgb": "4c636d",
+  "roof_rgb": null,
+  "terrace_rgb": "a2a4a2",
+  "frame": "bronze"
+ },
+ "views": 12
+}

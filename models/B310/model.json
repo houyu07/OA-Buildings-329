@@ -1,0 +1,77 @@
+{
+ "id": "B310",
+ "split": "train",
+ "family": "multi_block",
+ "name": "headquarters-2",
+ "parts": [
+  [
+   0,
+   0,
+   42,
+   30,
+   6,
+   "flat",
+   0
+  ],
+  [
+   3,
+   3,
+   15,
+   27,
+   30,
+   "flat",
+   0
+  ],
+  [
+   27,
+   3,
+   39,
+   27,
+   24,
+   "flat",
+   0
+  ],
+  [
+   3,
+   3,
+   15,
+   15,
+   39,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 52,
+  "min_edge_m": 6.0,
+  "min_edge_relative": 0.142857,
+  "extent_m": [
+   42.0,
+   30.0,
+   39.0
+  ],
+  "volume_m3": 20952.0,
+  "genus": 0,
+  "layout_signature": "98cd7c94c8301cfcab9b7ca6f674847ec6c6c369028bb151f632f9823d10df45",
+  "graph_components": 3,
+  "graph_wl": "046f3345be8d8824be2e7b0dc5219ffb"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 395,
+  "facade": "brick",
+  "pitched": null,
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.53,
+  "wall_rgb": "a96044",
+  "glass_rgb": "668299",
+  "roof_rgb": null,
+  "terrace_rgb": "898580",
+  "frame": "light"
+ },
+ "views": 13
+}

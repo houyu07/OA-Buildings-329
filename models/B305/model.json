@@ -1,0 +1,77 @@
+{
+ "id": "B305",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-courtyard-school-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   0,
+   12,
+   6,
+   26,
+   6,
+   "flat",
+   0
+  ],
+  [
+   18,
+   12,
+   24,
+   26,
+   6,
+   "flat",
+   0
+  ],
+  [
+   6,
+   20,
+   18,
+   26,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 24,
+  "edges": 36,
+  "triangles": 54,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.115385,
+  "extent_m": [
+   24.0,
+   26.0,
+   13.0
+  ],
+  "volume_m3": 4392.0,
+  "genus": 1,
+  "layout_signature": "00dd6e72ab4aac251e2cb47084fca958766bff685d95f8be2026df8aaa8655ff",
+  "graph_components": 1,
+  "graph_wl": "4b8c707d339af4e5f4e4e40ee6c92f81"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 144,
+  "facade": "ashlar",
+  "pitched": "seam",
+  "horizontal": "deck",
+  "structural": false,
+  "window_style": "sash",
+  "window_spacing_m": 2.54,
+  "wall_rgb": "bbad90",
+  "glass_rgb": "546c7e",
+  "roof_rgb": "8f5c41",
+  "terrace_rgb": "8a827e",
+  "frame": "bronze"
+ },
+ "views": 13
+}

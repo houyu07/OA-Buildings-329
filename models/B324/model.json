@@ -1,0 +1,77 @@
+{
+ "id": "B324",
+ "split": "train",
+ "family": "simple_pitched",
+ "name": "hall-park-keeper-shed",
+ "parts": [
+  [
+   0,
+   0,
+   24,
+   12,
+   9,
+   "shed_y",
+   4
+  ],
+  [
+   4,
+   -6,
+   20,
+   0,
+   6,
+   "flat",
+   0
+  ],
+  [
+   4,
+   -10,
+   10,
+   -6,
+   3,
+   "flat",
+   0
+  ],
+  [
+   14,
+   -10,
+   20,
+   -6,
+   3,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 28,
+  "edges": 42,
+  "triangles": 56,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.125,
+  "extent_m": [
+   24.0,
+   22.0,
+   13.0
+  ],
+  "volume_m3": 3888.0,
+  "genus": 0,
+  "layout_signature": "b11ee1400df5f5eb5123856ef6d57f6beb5119c032ce7130b1ceaf2395ebea97",
+  "graph_components": 1,
+  "graph_wl": "d79d156dcb6e4a358af90350556ed93b"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 91,
+  "facade": "cedar",
+  "pitched": "pantile",
+  "horizontal": "flagstone",
+  "structural": false,
+  "window_style": "clerestory",
+  "window_spacing_m": 3.06,
+  "wall_rgb": "aa6e47",
+  "glass_rgb": "4c6973",
+  "roof_rgb": "53636e",
+  "terrace_rgb": "938d84",
+  "frame": "bronze"
+ },
+ "views": 12
+}

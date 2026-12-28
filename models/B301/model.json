@@ -1,0 +1,77 @@
+{
+ "id": "B301",
+ "split": "train",
+ "family": "multi_block",
+ "name": "museum-row-4",
+ "parts": [
+  [
+   0,
+   0,
+   48,
+   12,
+   9,
+   "flat",
+   0
+  ],
+  [
+   0,
+   12,
+   12,
+   36,
+   12,
+   "gable_y",
+   3
+  ],
+  [
+   36,
+   12,
+   48,
+   36,
+   12,
+   "gable_y",
+   3
+  ],
+  [
+   18,
+   -6,
+   30,
+   12,
+   24,
+   "flat",
+   0
+  ]
+ ],
+ "geometry": {
+  "vertices": 38,
+  "edges": 58,
+  "triangles": 76,
+  "min_edge_m": 3.0,
+  "min_edge_relative": 0.0625,
+  "extent_m": [
+   48.0,
+   42.0,
+   24.0
+  ],
+  "volume_m3": 16848.0,
+  "genus": 0,
+  "layout_signature": "402c85bb5cb49018a5652d664515f681e683c6374ded7867dfafe044efbfb80f",
+  "graph_components": 1,
+  "graph_wl": "2594c696a07ad9f6e5f9c8405669bf72"
+ },
+ "texture_details": {
+  "doors": 1,
+  "windows": 375,
+  "facade": "panel",
+  "pitched": "slate",
+  "horizontal": "terrace",
+  "structural": false,
+  "window_style": "transom",
+  "window_spacing_m": 2.99,
+  "wall_rgb": "bec1be",
+  "glass_rgb": "607e8f",
+  "roof_rgb": "616a6a",
+  "terrace_rgb": "949087",
+  "frame": "light"
+ },
+ "views": 12
+}
